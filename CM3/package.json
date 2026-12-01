@@ -1,0 +1,18 @@
+{
+  "name": "mobileai-3-kotlin-et-ia-slidev",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Programmation Mobile et IA - Kotlin et IA (MIAGE - Université Côte d'Azur)",
+  "scripts": {
+    "dev": "slidev --open",
+    "start": "slidev",
+    "build": "slidev build",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.11.0",
+    "@slidev/theme-default": "^0.25.0",
+    "vue": "^3.5.13"
+  }
+}

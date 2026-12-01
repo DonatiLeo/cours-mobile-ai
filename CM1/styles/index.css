@@ -1,0 +1,509 @@
+/* ==========================================================================
+   MobileAI-1 — Kotlin Slidev Theme
+   Faithful to MobileAI-1.pptx (colors, fonts, slideMaster2 background,
+   CodeSnap window cards) with full Light & Dark Mode support.
+   ========================================================================== */
+
+:root {
+  --ppt-bg: #ffffff;
+  --ppt-wave: #ddeaf6;
+  --ppt-text: #111827;
+  --ppt-muted: #4b5563;
+  --ppt-title: #0f172a;
+  --ppt-green: #00b050;
+  --ppt-red: #dc2626;
+  --ppt-indigo: #3f51b5;
+  --ppt-link: #0563c1;
+
+  /* CodeSnap Light card */
+  --codesnap-frame: #b8c4cf;
+  --codesnap-card-bg: #ffffff;
+  --codesnap-header-bg: #f8fafc;
+  --codesnap-border: rgba(148, 163, 184, 0.45);
+  --codesnap-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.18), 0 4px 10px -4px rgba(15, 23, 42, 0.1);
+  --codesnap-lineno: #6e7781;
+
+  --slidev-theme-primary: #4472c4;
+  --slidev-code-background: #ffffff;
+  --slidev-code-foreground: #1f2328;
+  --slidev-code-font-size: 12.5px;
+  --slidev-code-line-height: 1.5;
+  --slidev-code-padding: 12px 16px;
+  --slidev-code-radius: 10px;
+}
+
+html.dark {
+  --ppt-bg: #0f172a;
+  --ppt-wave: #172554;
+  --ppt-text: #e2e8f0;
+  --ppt-muted: #94a3b8;
+  --ppt-title: #f8fafc;
+  --ppt-green: #34d399;
+  --ppt-red: #f87171;
+  --ppt-indigo: #818cf8;
+  --ppt-link: #38bdf8;
+
+  /* CodeSnap Dark card */
+  --codesnap-frame: rgba(30, 41, 59, 0.85);
+  --codesnap-card-bg: #1e1e2e;
+  --codesnap-header-bg: #262637;
+  --codesnap-border: rgba(148, 163, 184, 0.22);
+  --codesnap-shadow: 0 14px 30px -6px rgba(0, 0, 0, 0.55), 0 4px 12px -2px rgba(0, 0, 0, 0.35);
+  --codesnap-lineno: #64748b;
+
+  --slidev-theme-primary: #60a5fa;
+  --slidev-code-background: #1e1e2e;
+  --slidev-code-foreground: #d4d4d4;
+}
+
+/* ---------- Master Background Layer (global-bottom.vue) ---------- */
+.ppt-master-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-color: var(--ppt-bg);
+  overflow: hidden;
+  transition: background-color 0.25s ease;
+}
+
+.ppt-master-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.ppt-wave {
+  fill: var(--ppt-wave);
+  transition: fill 0.25s ease;
+}
+
+html.dark .ppt-wave {
+  opacity: 0.72;
+}
+
+.ppt-logo-tl {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  width: 136px;
+  height: auto;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.16));
+  border-radius: 6px;
+  transition: background-color 0.25s ease, padding 0.25s ease;
+}
+
+.ppt-logo-br {
+  position: absolute;
+  right: 8px;
+  bottom: 7px;
+  width: 162px;
+  height: auto;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.14));
+  border-radius: 5px;
+}
+
+html.dark .ppt-logo-tl,
+html.dark .ppt-logo-br {
+  background: rgba(255, 255, 255, 0.93);
+  padding: 3px 6px;
+}
+
+.ppt-slide-num {
+  position: absolute;
+  right: 182px;
+  bottom: 12px;
+  font-family: 'Calibri', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #888888;
+}
+
+html.dark .ppt-slide-num {
+  color: #94a3b8;
+}
+
+/* ---------- Slide Content Layout & Typography ---------- */
+.slidev-layout {
+  position: relative;
+  z-index: 1;
+  background: transparent !important;
+  color: var(--ppt-text);
+  font-family: 'Calibri', 'Helvetica Neue', Arial, system-ui, -apple-system, sans-serif;
+  padding: 22px 48px 46px 52px !important;
+  font-size: 1.08rem;
+  line-height: 1.42;
+}
+
+/* Right-aligned title matching slideMaster2.xml (avoids top-left logo & wave) */
+.slidev-layout:not(.cover-slide) h1 {
+  text-align: right;
+  font-family: 'Calibri', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 2.15rem !important;
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--ppt-title);
+  margin: 2px 0 18px auto !important;
+  padding-left: 148px;
+  letter-spacing: -0.01em;
+}
+
+.slidev-layout ul {
+  list-style-type: disc;
+  margin-top: 0.25rem;
+  margin-bottom: 0.35rem;
+}
+
+.slidev-layout ul ul {
+  list-style-type: circle;
+  font-size: 0.93em;
+  margin-top: 0.15rem;
+  margin-bottom: 0.2rem;
+}
+
+.slidev-layout ul ul ul {
+  list-style-type: square;
+  font-size: 0.92em;
+}
+
+.slidev-layout li {
+  line-height: 1.45 !important;
+  margin-bottom: 0.3rem;
+}
+
+.slidev-layout a {
+  color: var(--ppt-link);
+  border-bottom: 1px solid currentColor;
+}
+
+/* Inline code */
+.slidev-layout :not(pre) > code {
+  font-family: 'JetBrains Mono', 'Consolas', 'Courier New', monospace;
+  font-size: 0.88em;
+  padding: 0.1em 0.38em;
+  border-radius: 5px;
+  background: rgba(68, 114, 196, 0.1);
+  color: var(--ppt-indigo);
+  font-weight: 500;
+}
+
+html.dark .slidev-layout :not(pre) > code {
+  background: rgba(96, 165, 250, 0.15);
+  color: #93c5fd;
+}
+
+/* ---------- Cover Slide (Slide 1) ---------- */
+.slidev-layout.cover-slide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 36px 56px !important;
+}
+
+.cover-hero {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.cover-title {
+  font-family: 'Calibri', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 3rem !important;
+  font-weight: 600;
+  line-height: 1.15 !important;
+  color: var(--ppt-title);
+  text-align: center !important;
+  padding-left: 0 !important;
+  margin: 0 0 24px 0 !important;
+  z-index: 2;
+}
+
+.cover-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  z-index: 2;
+}
+
+.cover-meta .miage {
+  font-size: 1.65rem;
+  font-weight: 500;
+  color: var(--ppt-title);
+}
+
+.cover-meta .year {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: var(--ppt-muted);
+}
+
+.cover-meta .author {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--ppt-text);
+}
+
+.cover-cube {
+  position: absolute;
+  left: -34px;
+  bottom: -18px;
+  width: 245px;
+  height: 245px;
+  object-fit: contain;
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+  z-index: 1;
+}
+
+/* ---------- PPTX Color Emphasis & Layout Utilities ---------- */
+.ppt-red {
+  color: var(--ppt-red);
+  font-weight: 600;
+}
+
+.ppt-green {
+  color: var(--ppt-green);
+  font-weight: 600;
+}
+
+.ppt-indigo {
+  color: var(--ppt-indigo);
+  font-family: 'JetBrains Mono', 'Consolas', monospace;
+  font-weight: 600;
+}
+
+.ppt-cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.ppt-cols-equal {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.ppt-cols-wide-code {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.28fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.ppt-cols-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  align-items: start;
+}
+
+/* Section / Agenda slides (Slides 2, 6, 15, 28, 33, 50, 76, 84) */
+.agenda-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 8px;
+  align-items: start;
+}
+
+.agenda-left > p {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+}
+
+.agenda-left ol {
+  margin: 0;
+  padding-left: 1.5rem;
+  font-size: 1.08rem;
+}
+
+.agenda-left ol li {
+  margin-bottom: 0.28rem;
+}
+
+.agenda-left ol li.active {
+  color: var(--ppt-green);
+  font-weight: 700;
+}
+
+.agenda-right {
+  background: rgba(255, 255, 255, 0.72);
+  border-left: 4px solid var(--ppt-green);
+  border-radius: 0 10px 10px 0;
+  padding: 14px 18px;
+  color: var(--ppt-green);
+}
+
+html.dark .agenda-right {
+  background: rgba(15, 23, 42, 0.65);
+}
+
+.agenda-right h3 {
+  font-size: 1.25rem !important;
+  font-weight: 700;
+  color: var(--ppt-green);
+  margin: 0 0 8px 0 !important;
+}
+
+.agenda-right ol {
+  list-style-type: lower-alpha;
+  margin: 0;
+  padding-left: 1.4rem;
+  font-size: 1.02rem;
+}
+
+.agenda-right ol li {
+  color: var(--ppt-green);
+  margin-bottom: 0.22rem;
+}
+
+/* ---------- CodeSnap Window Styling for ```kotlin Blocks ---------- */
+.slidev-code-wrapper {
+  position: relative;
+  background: var(--codesnap-card-bg) !important;
+  border: 1px solid var(--codesnap-border);
+  border-radius: 11px !important;
+  box-shadow: var(--codesnap-shadow), 0 0 0 6px rgba(171, 184, 195, 0.28);
+  padding-top: 28px;
+  margin: 6px 0 !important;
+  overflow: hidden;
+}
+
+html.dark .slidev-code-wrapper {
+  box-shadow: var(--codesnap-shadow), 0 0 0 5px rgba(56, 189, 248, 0.12);
+}
+
+/* macOS traffic lights (Red, Yellow, Green) matching CodeSnap in PPTX */
+.slidev-code-wrapper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 28px;
+  background-color: var(--codesnap-header-bg);
+  border-bottom: 1px solid var(--codesnap-border);
+  background-image:
+    radial-gradient(circle at 16px 14px, #ff5f56 5.5px, transparent 6px),
+    radial-gradient(circle at 34px 14px, #ffbd2e 5.5px, transparent 6px),
+    radial-gradient(circle at 52px 14px, #27c93f 5.5px, transparent 6px);
+  background-repeat: no-repeat;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* Optional window title bar (e.g. ```kotlin [let example]) */
+.slidev-code-wrapper .slidev-code-block-title {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 28px;
+  padding: 0 68px !important;
+  justify-content: center;
+  background: transparent !important;
+  box-shadow: none !important;
+  font-size: 12px !important;
+  font-weight: 500;
+  color: var(--ppt-muted) !important;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.slidev-code {
+  background: var(--codesnap-card-bg) !important;
+  border-radius: 0 0 10px 10px !important;
+  padding: 10px 14px !important;
+  font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', 'Menlo', monospace !important;
+  font-size: var(--slidev-code-font-size) !important;
+  line-height: 1.45 !important;
+}
+
+.slidev-code-line-numbers .slidev-code code .line::before {
+  color: var(--codesnap-lineno) !important;
+  margin-right: 1rem !important;
+  width: 1.25rem !important;
+  font-size: 0.9em;
+  user-select: none;
+}
+
+/* Compact modifiers for dense code slides so nothing ever overflows */
+.code-sm {
+  --slidev-code-font-size: 11px;
+}
+.code-sm .slidev-code {
+  padding: 8px 12px !important;
+  line-height: 1.36 !important;
+}
+
+.code-xs {
+  --slidev-code-font-size: 9.6px;
+}
+.code-xs .slidev-code {
+  padding: 6px 10px !important;
+  line-height: 1.28 !important;
+}
+.code-xs .slidev-code-wrapper {
+  padding-top: 22px;
+}
+.code-xs .slidev-code-wrapper::before {
+  height: 22px;
+  background-image:
+    radial-gradient(circle at 14px 11px, #ff5f56 4.5px, transparent 5px),
+    radial-gradient(circle at 29px 11px, #ffbd2e 4.5px, transparent 5px),
+    radial-gradient(circle at 44px 11px, #27c93f 4.5px, transparent 5px);
+}
+
+/* Console / stdout output block (for slides 69, 71, 73, 74, 102, 106) */
+.console-out .slidev-code-wrapper {
+  padding-top: 0 !important;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08) !important;
+  border-left: 3px solid var(--ppt-green) !important;
+  border-radius: 8px !important;
+}
+
+.console-out .slidev-code-wrapper::before {
+  display: none !important;
+}
+
+.console-out .slidev-code-line-numbers .slidev-code code .line::before {
+  display: none !important;
+}
+
+.console-out .slidev-code {
+  padding: 8px 12px !important;
+  font-size: 11.5px !important;
+  line-height: 1.38 !important;
+}
+
+/* Diagrams & Screenshots */
+.ppt-img-card {
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.14);
+  max-height: 360px;
+  width: auto;
+  margin: 0 auto;
+  display: block;
+}
+
+.ppt-diagram-light {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 8px 12px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.12);
+}
+
+html.dark .ppt-diagram-light {
+  background: rgba(255, 255, 255, 0.95);
+}

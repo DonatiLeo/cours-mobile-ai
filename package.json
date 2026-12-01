@@ -1,0 +1,22 @@
+{
+  "name": "cours-mobile-ai-slidev",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Supports de cours Slidev — Programmation Mobile et IA (M2 MIAGE — Université Côte d'Azur / DS4H)",
+  "workspaces": [
+    "CM1",
+    "CM2",
+    "CM3"
+  ],
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "npx vite preview --outDir dist --port 4173 --open"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.11.0",
+    "@slidev/theme-default": "^0.25.0",
+    "vue": "^3.5.13"
+  }
+}

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Programmation Mobile et IA — M2 MIAGE Nice</title>
+  <meta name="description" content="Supports de cours Slidev — Programmation Mobile et IA (M2 MIAGE, Université Côte d'Azur / DS4H) — Leo Donati" />
+  <link rel="icon" href="./logo-uca-ds4h.png" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --wave: #ddeaf6;
+      --text: #111827;
+      --muted: #4b5563;
+      --card: rgba(255, 255, 255, 0.9);
+      --card-border: rgba(148, 163, 184, 0.35);
+      --accent: #4472c4;
+      --green: #00b050;
+      --shadow: 0 10px 28px -8px rgba(15, 23, 42, 0.2);
+      color-scheme: light dark;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not(.light) {
+        --bg: #0f172a; --wave: #172554; --text: #e2e8f0; --muted: #94a3b8;
+        --card: rgba(30, 41, 59, 0.85); --card-border: rgba(148, 163, 184, 0.2);
+        --accent: #60a5fa; --green: #34d399; --shadow: 0 14px 30px -6px rgba(0, 0, 0, 0.55);
+      }
+    }
+    :root.dark {
+      --bg: #0f172a; --wave: #172554; --text: #e2e8f0; --muted: #94a3b8;
+      --card: rgba(30, 41, 59, 0.85); --card-border: rgba(148, 163, 184, 0.2);
+      --accent: #60a5fa; --green: #34d399; --shadow: 0 14px 30px -6px rgba(0, 0, 0, 0.55);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      font-family: Calibri, "Helvetica Neue", Arial, system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      position: relative;
+      overflow-x: hidden;
+      transition: background-color .25s ease, color .25s ease;
+    }
+    .waves { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+    .waves path { fill: var(--wave); transition: fill .25s ease; }
+    .logo-tl { position: absolute; top: 14px; left: 16px; width: 170px; border-radius: 6px; z-index: 2; }
+    .logo-br { position: fixed; bottom: 12px; right: 14px; width: 170px; border-radius: 5px; z-index: 2; }
+    :root.dark .logo-tl, :root.dark .logo-br { background: rgba(255,255,255,.93); padding: 3px 6px; }
+    @media (prefers-color-scheme: dark) {
+      :root:not(.light) .logo-tl, :root:not(.light) .logo-br { background: rgba(255,255,255,.93); padding: 3px 6px; }
+    }
+    .theme-toggle {
+      position: absolute; top: 18px; right: 18px; z-index: 3;
+      border: 1px solid var(--card-border); background: var(--card); color: var(--text);
+      border-radius: 999px; padding: 8px 14px; font-size: 14px; cursor: pointer; box-shadow: var(--shadow);
+    }
+    main { position: relative; z-index: 1; max-width: 1080px; margin: 0 auto; padding: 110px 28px 120px; }
+    header { text-align: right; margin-bottom: 36px; }
+    h1 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 600; margin: 0 0 8px; letter-spacing: -0.01em; }
+    .subtitle { font-size: 1.25rem; color: var(--muted); margin: 0; }
+    .subtitle strong { color: var(--text); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px; }
+    .card {
+      display: flex; flex-direction: column; gap: 12px;
+      background: var(--card); border: 1px solid var(--card-border); border-radius: 16px;
+      padding: 26px 24px; box-shadow: var(--shadow); color: inherit; text-decoration: none;
+      backdrop-filter: blur(6px); transition: transform .18s ease, border-color .18s ease;
+    }
+    .card:hover, .card:focus-visible { transform: translateY(-4px); border-color: var(--accent); outline: none; }
+    .badge {
+      align-self: flex-start; font-size: .85rem; font-weight: 700; letter-spacing: .06em;
+      color: #fff; background: var(--accent); border-radius: 999px; padding: 4px 12px;
+    }
+    .card h2 { margin: 0; font-size: 1.55rem; font-weight: 600; }
+    .card p { margin: 0; color: var(--muted); line-height: 1.45; font-size: 1.02rem; }
+    .card .meta { margin-top: auto; display: flex; justify-content: space-between; align-items: center; font-size: .95rem; }
+    .card .meta span { color: var(--muted); }
+    .card .meta strong { color: var(--accent); }
+    .tips { margin-top: 36px; color: var(--muted); font-size: .98rem; line-height: 1.6; }
+    kbd {
+      font-family: "JetBrains Mono", Consolas, monospace; font-size: .85em;
+      border: 1px solid var(--card-border); border-bottom-width: 2px; border-radius: 5px; padding: 1px 6px; background: var(--card);
+    }
+    footer { margin-top: 28px; font-size: .9rem; color: var(--muted); }
+    footer a { color: var(--accent); }
+  </style>
+  <script>
+    (function () {
+      var saved = localStorage.getItem('portal-color-schema');
+      if (saved === 'dark' || saved === 'light') document.documentElement.classList.add(saved);
+    })();
+  </script>
+</head>
+<body>
+  <svg class="waves" viewBox="0 0 1440 810" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,0 L520.69,0 L501.64,3.42 C228.27,57.12 25.1,211.45 0.78,397.81 L0,405.75 Z" />
+    <g transform="translate(918.66,405) rotate(180,260.35,202.78)">
+      <path d="M0,0 L520.69,0 L501.64,3.41 C228.27,57.09 25.1,211.35 0.78,397.63 L0,405.56 Z" />
+    </g>
+  </svg>
+
+  <img class="logo-tl" src="./logo-uca-ds4h.png" alt="Université Côte d'Azur — DS4H" />
+  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Basculer mode clair / sombre">🌓 Thème</button>
+
+  <main>
+    <header>
+      <h1>Programmation Mobile et IA</h1>
+      <p class="subtitle"><strong>M2 MIAGE</strong> — Université Côte d'Azur / DS4H — 2026-2027 — Leo Donati</p>
+    </header>
+
+    <section class="grid">
+      <a class="card" href="./CM1/">
+        <span class="badge">CM 1</span>
+        <h2>Le Langage Kotlin</h2>
+        <p>Syntaxe, null-safety, fonctions et lambdas, classes et généricité, collections, coroutines, channels et flows.</p>
+        <div class="meta"><span>108 diapositives</span><strong>Ouvrir →</strong></div>
+      </a>
+      <a class="card" href="./CM2/">
+        <span class="badge">CM 2</span>
+        <h2>Android Moderne</h2>
+        <p>Gradle &amp; catalogue de versions, Jetpack Compose &amp; Material 3, état et ViewModel, Navigation 3, Room, Ktor et Koin.</p>
+        <div class="meta"><span>101 diapositives</span><strong>Ouvrir →</strong></div>
+      </a>
+      <a class="card" href="./CM3/">
+        <span class="badge">CM 3</span>
+        <h2>Kotlin et IA</h2>
+        <p>Outils IA, Gemini &amp; Firebase AI Logic, LLM via REST, MCP, agents Koog, Edge AI et ML avec Kotlin.</p>
+        <div class="meta"><span>102 diapositives</span><strong>Ouvrir →</strong></div>
+      </a>
+    </section>
+
+    <p class="tips">
+      Navigation : <kbd>→</kbd> / <kbd>Espace</kbd> diapositive suivante, <kbd>←</kbd> précédente,
+      <kbd>o</kbd> vue d'ensemble, <kbd>f</kbd> plein écran. Le mode sombre se bascule depuis la barre d'outils en bas à gauche de chaque présentation.
+      Cliquez sur le logo en haut à gauche d'une présentation pour revenir à cette page.
+    </p>
+
+    <footer>
+      Supports réalisés avec <a href="https://sli.dev" target="_blank" rel="noopener">Slidev</a>.
+    </footer>
+  </main>
+
+  <img class="logo-br" src="./logo-miage-nice.jpg" alt="MIAGE Nice" />
+
+  <script>
+    document.getElementById('themeToggle').addEventListener('click', function () {
+      var root = document.documentElement;
+      var systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var isDark = root.classList.contains('dark') || (!root.classList.contains('light') && systemDark);
+      root.classList.remove('dark', 'light');
+      var next = isDark ? 'light' : 'dark';
+      root.classList.add(next);
+      localStorage.setItem('portal-color-schema', next);
+    });
+  </script>
+</body>
+</html>
