@@ -1,0 +1,591 @@
+---
+theme: default
+title: QCM 2 — Android Moderne
+titleTemplate: '%s — MIAGE Nice'
+author: Leo Donati
+info: |
+  ## QCM 2 — Android Moderne
+  Auto-évaluation — Chapitre 2 : Android Moderne
+  Cours M2 MIAGE (2026-2027) — Université Côte d'Azur / DS4H
+colorSchema: auto
+aspectRatio: 16/9
+canvasWidth: 960
+lineNumbers: true
+selectable: true
+transition: slide-left
+fonts:
+  sans: Calibri, Helvetica Neue, Arial, sans-serif
+  mono: JetBrains Mono, Fira Code, Consolas, monospace
+  provider: none
+class: cover-slide
+---
+
+<div class="cover-hero">
+  <h1 class="cover-title">
+    QCM 2 — Android Moderne<br />
+    <span style="font-size: 0.55em; font-weight: 400; opacity: 0.85;">30 questions — Auto-évaluation notée sur 20</span>
+  </h1>
+  <div class="mt-6 flex gap-3">
+    <button type="button" class="quiz-btn primary" @click="$slidev.nav.go(2)">
+      Commencer le QCM →
+    </button>
+    <button type="button" class="quiz-btn secondary" @click="$slidev.nav.go(32)">
+      Voir ma note
+    </button>
+  </div>
+  <div class="cover-meta">
+    <div class="miage">MIAGE</div>
+    <div class="year">2026-2027</div>
+    <div class="author">Leo Donati</div>
+  </div>
+</div>
+
+---
+
+# QCM 2 — Question 1
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="1"
+  :total-questions="30"
+  :slide-page="2"
+  id="Compose_Q01_declaratif"
+  category="Jetpack Compose"
+  type="single"
+  :is-html="false"
+  prompt="Qu'est-ce qui caractérise l'approche déclarative de Jetpack Compose ?"
+  options-json="[{&quot;text&quot;:&quot;On décrit ce que l'interface doit être en fonction de l'état, et le framework décide comment la mettre à jour&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;On définit les vues dans des fichiers XML que l'on manipule ensuite depuis le code Kotlin&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;On décrit pas à pas les modifications à appliquer aux vues avec des appels setXXX()&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;On met à jour manuellement l'arbre des vues à chaque changement de données&quot;,&quot;weight&quot;:0}]"
+  feedback="Compose, comme SwiftUI ou React, déclare le résultat attendu et non les étapes : l'UI est une fonction de l'état."
+/>
+
+---
+
+# QCM 2 — Question 2
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="2"
+  :total-questions="30"
+  :slide-page="3"
+  id="Compose_Q02_composable"
+  category="Jetpack Compose"
+  type="multiple"
+  :is-html="true"
+  prompt="Parmi les affirmations suivantes sur une fonction &lt;b&gt;composable&lt;/b&gt;, lesquelles sont vraies ?"
+  options-json="[{&quot;text&quot;:&quot;Sa responsabilité est d'émettre un élément d'interface utilisateur et elle ne renvoie rien (Unit)&quot;,&quot;weight&quot;:33.33333},{&quot;text&quot;:&quot;Elle doit renvoyer un objet View que l'activité ajoute à l'écran&quot;,&quot;weight&quot;:-50},{&quot;text&quot;:&quot;Elle doit obligatoirement être une méthode d'une classe héritant de Activity&quot;,&quot;weight&quot;:-50},{&quot;text&quot;:&quot;Ses paramètres représentent l'état dont dépend l'interface&quot;,&quot;weight&quot;:33.33333},{&quot;text&quot;:&quot;Elle est annotée avec &lt;code&gt;@Composable&lt;/code&gt;&quot;,&quot;weight&quot;:33.33333}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 3
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="3"
+  :total-questions="30"
+  :slide-page="4"
+  id="Compose_Q03_recomposition"
+  category="Jetpack Compose"
+  type="single"
+  :is-html="false"
+  prompt="Dans Jetpack Compose, qu'appelle-t-on la recomposition ?"
+  options-json="[{&quot;text&quot;:&quot;Le redémarrage complet de l'activité après une rotation de l'écran&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La création de la composition lors de la première exécution des composables&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La ré-exécution des composables concernés lorsque l'état qu'ils lisent change, pour produire une nouvelle version de l'UI&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;La compilation incrémentale des fonctions composables par Gradle&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 4
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="4"
+  :total-questions="30"
+  :slide-page="5"
+  id="Compose_Q04_variable_locale"
+  category="Jetpack Compose"
+  type="single"
+  :is-html="true"
+  prompt="Un composable déclare une simple variable locale &lt;code&gt;var compteur = 0&lt;/code&gt; et l'incrémente au clic sur un bouton. Que se passe-t-il ?"
+  options-json="[{&quot;text&quot;:&quot;L'affichage se met correctement à jour à chaque clic&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La valeur est automatiquement sauvegardée dans le ViewModel&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;L'affichage ne se met pas à jour : la variable n'est pas observée par Compose et elle est réinitialisée à chaque recomposition&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Le compilateur refuse de compiler le composable&quot;,&quot;weight&quot;:0}]"
+  feedback="Pour conserver un état il faut à la fois un état observable (mutableStateOf) et le mémoriser dans la composition (remember)."
+/>
+
+---
+
+# QCM 2 — Question 5
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="5"
+  :total-questions="30"
+  :slide-page="6"
+  id="Compose_Q05_remember"
+  category="Jetpack Compose"
+  type="single"
+  :is-html="true"
+  prompt="Dans l'instruction &lt;code&gt;var revenue by remember { mutableStateOf(0) }&lt;/code&gt;, quel est le rôle de &lt;code&gt;remember&lt;/code&gt; ?"
+  options-json="[{&quot;text&quot;:&quot;Sauvegarder la valeur sur le disque pour qu'elle survive à la fermeture de l'application&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Exécuter le calcul de la valeur dans une coroutine en arrière-plan&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Mémoriser la valeur dans la Composition lors de la composition initiale et la restituer lors des recompositions&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Rendre la valeur observable pour déclencher la recomposition&quot;,&quot;weight&quot;:0}]"
+  feedback="C'est mutableStateOf qui rend la valeur observable ; remember la rend persistante entre les recompositions."
+/>
+
+---
+
+# QCM 2 — Question 6
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="6"
+  :total-questions="30"
+  :slide-page="7"
+  id="Compose_Q06_state_hoisting"
+  category="Jetpack Compose"
+  type="single"
+  :is-html="false"
+  prompt="Dans le cadre du « state hoisting » (remontée de l'état), où faut-il héberger un état partagé ?"
+  options-json="[{&quot;text&quot;:&quot;Toujours dans le composable racine passé à setContent&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans chaque composable qui l'utilise, sous forme de copie locale&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans une variable globale (top-level) du fichier Kotlin&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans le plus petit ancêtre commun à tous les composables qui lisent et/ou écrivent cet état&quot;,&quot;weight&quot;:100}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 7
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="7"
+  :total-questions="30"
+  :slide-page="8"
+  id="Compose_Q07_modifier_ordre"
+  category="Jetpack Compose"
+  type="single"
+  :is-html="true"
+  prompt="On compare &lt;code&gt;Modifier.padding(16.dp).clickable { ... }&lt;/code&gt; et &lt;code&gt;Modifier.clickable { ... }.padding(16.dp)&lt;/code&gt;. Quelle affirmation est correcte ?"
+  options-json="[{&quot;text&quot;:&quot;Les deux écritures sont strictement équivalentes&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans le second cas la zone cliquable inclut le padding, dans le premier cas elle ne l'inclut pas&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Dans les deux cas le padding est ignoré car clickable redéfinit la taille&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La première écriture ne compile pas car clickable doit être appelé en premier&quot;,&quot;weight&quot;:0}]"
+  feedback="L'ordre d'appel des fonctions de Modifier est important : chaque modificateur s'applique au résultat du précédent."
+/>
+
+---
+
+# QCM 2 — Question 8
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="8"
+  :total-questions="30"
+  :slide-page="9"
+  id="Compose_Q08_conteneurs"
+  category="Jetpack Compose"
+  type="multiple"
+  :is-html="false"
+  prompt="Parmi ces composables, lesquels sont des conteneurs destinés à placer plusieurs composables à l'intérieur ?"
+  options-json="[{&quot;text&quot;:&quot;Scaffold&quot;,&quot;weight&quot;:33.33333},{&quot;text&quot;:&quot;Text&quot;,&quot;weight&quot;:-50},{&quot;text&quot;:&quot;Icon&quot;,&quot;weight&quot;:-50},{&quot;text&quot;:&quot;Column&quot;,&quot;weight&quot;:33.33333},{&quot;text&quot;:&quot;Row&quot;,&quot;weight&quot;:33.33333}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 9
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="9"
+  :total-questions="30"
+  :slide-page="10"
+  id="VM_Q09_role"
+  category="ViewModel et flux"
+  type="single"
+  :is-html="false"
+  prompt="Quel est l'avantage principal d'un ViewModel par rapport à un état stocké dans un composable avec remember ?"
+  options-json="[{&quot;text&quot;:&quot;Il conserve les données de l'UI lors des changements de configuration (rotation d'écran) et centralise la logique hors de l'UI&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Il permet de dessiner les composants Material plus rapidement&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Il remplace la couche de données et accède directement à la base SQLite&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Il supprime le besoin de recomposition&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 10
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="10"
+  :total-questions="30"
+  :slide-page="11"
+  id="VM_Q10_udf"
+  category="ViewModel et flux"
+  type="single"
+  :is-html="false"
+  prompt="Que signifie le principe UDF (Unidirectional Data Flow) dans une application Compose ?"
+  options-json="[{&quot;text&quot;:&quot;L'UI et le ViewModel modifient librement le même état mutable&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Chaque composable possède sa propre copie modifiable de l'état&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;L'état descend du ViewModel vers l'UI et les événements remontent de l'UI vers le ViewModel&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Les données circulent uniquement de l'UI vers la base de données&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 11
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="11"
+  :total-questions="30"
+  :slide-page="12"
+  id="VM_Q11_ssot_stateflow"
+  category="ViewModel et flux"
+  type="single"
+  :is-html="true"
+  prompt="Dans un ViewModel on trouve :&lt;br&gt;&lt;code&gt;private val _uiState = MutableStateFlow(UiState())&lt;/code&gt;&lt;br&gt;&lt;code&gt;val uiState: StateFlow&amp;lt;UiState&amp;gt; = _uiState.asStateFlow()&lt;/code&gt;&lt;br&gt;Pourquoi cette double déclaration ?"
+  options-json="[{&quot;text&quot;:&quot;Parce qu'un MutableStateFlow ne peut pas être lu par un composable&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour doubler les performances en ayant deux copies de l'état&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour exposer à l'UI un état en lecture seule, seul le ViewModel pouvant le modifier (source unique de vérité)&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Pour permettre à l'UI de modifier l'état sans passer par le ViewModel&quot;,&quot;weight&quot;:0}]"
+  feedback="SSOT : le propriétaire des données expose un type immuable et propose des fonctions pour le modifier."
+/>
+
+---
+
+# QCM 2 — Question 12
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="12"
+  :total-questions="30"
+  :slide-page="13"
+  id="VM_Q12_viewModelScope"
+  category="ViewModel et flux"
+  type="single"
+  :is-html="true"
+  prompt="Pourquoi lance-t-on les traitements longs d'un ViewModel avec &lt;code&gt;viewModelScope.launch { ... }&lt;/code&gt; ?"
+  options-json="[{&quot;text&quot;:&quot;Parce que viewModelScope crée un nouveau thread système pour chaque appel&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour que la coroutine continue de s'exécuter après la fermeture de l'application&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Les coroutines sont liées au cycle de vie du ViewModel et sont automatiquement annulées lorsqu'il est détruit, sans bloquer le thread UI&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Pour exécuter le code de façon synchrone sur le thread principal&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 13
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="13"
+  :total-questions="30"
+  :slide-page="14"
+  id="VM_Q13_flow_vs_suspend"
+  category="ViewModel et flux"
+  type="single"
+  :is-html="false"
+  prompt="Quelle est la différence essentielle entre un Flow et une fonction suspend ?"
+  options-json="[{&quot;text&quot;:&quot;Un Flow peut émettre plusieurs valeurs de manière séquentielle, une fonction suspend ne renvoie qu'une seule valeur&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Une fonction suspend peut émettre plusieurs valeurs, un Flow une seule&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Il n'y a aucune différence, ce sont deux noms pour le même concept&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Un Flow est toujours exécuté sur le thread UI, une fonction suspend jamais&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 14
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="14"
+  :total-questions="30"
+  :slide-page="15"
+  id="VM_Q14_flow_builder"
+  category="ViewModel et flux"
+  type="single"
+  :is-html="true"
+  prompt="Dans le code suivant, quel est le rôle de &lt;code&gt;emit&lt;/code&gt; ?&lt;br&gt;&lt;code&gt;val ticks: Flow&amp;lt;Int&amp;gt; = flow { for (i in 1..3) { delay(1000); emit(i) } }&lt;/code&gt;"
+  options-json="[{&quot;text&quot;:&quot;Terminer immédiatement le flux&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Filtrer les valeurs paires du flux&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Émettre une valeur dans le flux, à destination du consommateur&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Collecter les valeurs du flux et les afficher&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 15
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="15"
+  :total-questions="30"
+  :slide-page="16"
+  id="VM_Q15_collect"
+  category="ViewModel et flux"
+  type="multiple"
+  :is-html="true"
+  prompt="Parmi les affirmations suivantes sur la consommation d'un flux, lesquelles sont vraies ?"
+  options-json="[{&quot;text&quot;:&quot;&lt;code&gt;collect&lt;/code&gt; est une fonction suspendue, elle doit donc être appelée dans une coroutine&quot;,&quot;weight&quot;:33.33333},{&quot;text&quot;:&quot;Appliquer &lt;code&gt;map&lt;/code&gt; sur un flux déclenche immédiatement la lecture de toutes ses valeurs&quot;,&quot;weight&quot;:-50},{&quot;text&quot;:&quot;&lt;code&gt;collect&lt;/code&gt; peut être appelé directement depuis n'importe quelle fonction non suspendue&quot;,&quot;weight&quot;:-50},{&quot;text&quot;:&quot;Des opérateurs intermédiaires comme &lt;code&gt;map&lt;/code&gt; ou &lt;code&gt;filter&lt;/code&gt; transforment le flux sans le consommer&quot;,&quot;weight&quot;:33.33333},{&quot;text&quot;:&quot;Dans un composable, &lt;code&gt;collectAsStateWithLifecycle()&lt;/code&gt; (ou &lt;code&gt;collectAsState()&lt;/code&gt;) convertit un StateFlow en State observé par Compose&quot;,&quot;weight&quot;:33.33333}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 16
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="16"
+  :total-questions="30"
+  :slide-page="17"
+  id="Room_Q16_definition"
+  category="Room"
+  type="single"
+  :is-html="false"
+  prompt="Qu'est-ce que Room ?"
+  options-json="[{&quot;text&quot;:&quot;Un framework HTTP de JetBrains pour appeler des API REST&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Une bibliothèque Jetpack de persistance qui fournit une couche d'abstraction au-dessus de SQLite, avec vérification des requêtes SQL à la compilation&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Une bibliothèque SQL côté serveur conçue pour Ktor&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Une base de données NoSQL hébergée dans le cloud par Google&quot;,&quot;weight&quot;:0}]"
+  feedback="Côté serveur (Ktor) on utilisera plutôt Exposed ; côté client Android on préfère Room."
+/>
+
+---
+
+# QCM 2 — Question 17
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="17"
+  :total-questions="30"
+  :slide-page="18"
+  id="Room_Q17_annotations"
+  category="Room"
+  type="matching"
+  :is-html="false"
+  prompt="Associez chaque annotation Room à son rôle."
+  options-json="{&quot;pairs&quot;:[{&quot;left&quot;:&quot;@Entity&quot;,&quot;right&quot;:&quot;Classe représentant une table de la base&quot;},{&quot;left&quot;:&quot;@Dao&quot;,&quot;right&quot;:&quot;Interface déclarant les méthodes d'accès aux données&quot;},{&quot;left&quot;:&quot;@Database&quot;,&quot;right&quot;:&quot;Classe abstraite servant de point d'entrée et listant les entités&quot;},{&quot;left&quot;:&quot;@Query&quot;,&quot;right&quot;:&quot;Méthode associée à une requête SQL vérifiée à la compilation&quot;}],&quot;rightChoices&quot;:[&quot;Interface déclarant les méthodes d'accès aux données&quot;,&quot;Méthode associée à une requête SQL vérifiée à la compilation&quot;,&quot;Classe abstraite servant de point d'entrée et listant les entités&quot;,&quot;Classe représentant une table de la base&quot;]}"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 18
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="18"
+  :total-questions="30"
+  :slide-page="19"
+  id="Room_Q18_dao_flow"
+  category="Room"
+  type="single"
+  :is-html="true"
+  prompt="Un DAO déclare :&lt;br&gt;&lt;code&gt;@Query(&quot;SELECT * FROM pizza&quot;)&lt;/code&gt;&lt;br&gt;&lt;code&gt;fun getAll(): Flow&amp;lt;List&amp;lt;Pizza&amp;gt;&amp;gt;&lt;/code&gt;&lt;br&gt;Quel est l'intérêt de renvoyer un Flow ?"
+  options-json="[{&quot;text&quot;:&quot;Le Flow permet d'exécuter la requête sur le thread UI sans risque&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Le Flow transforme la requête SQL en appel HTTP&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La requête n'est exécutée qu'une seule fois, au démarrage de l'application&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Room émet automatiquement une nouvelle liste à chaque modification de la table, et l'UI se met à jour de façon réactive&quot;,&quot;weight&quot;:100}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 19
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="19"
+  :total-questions="30"
+  :slide-page="20"
+  id="Room_Q19_suspend"
+  category="Room"
+  type="single"
+  :is-html="true"
+  prompt="Pourquoi déclare-t-on typiquement &lt;code&gt;@Insert suspend fun insert(pizza: Pizza)&lt;/code&gt; avec le mot-clé &lt;code&gt;suspend&lt;/code&gt; ?"
+  options-json="[{&quot;text&quot;:&quot;Pour que l'insertion soit exécutée à la compilation&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour que l'accès à la base ne bloque pas le thread principal et soit appelé depuis une coroutine&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Pour que l'insertion soit annulée automatiquement si elle échoue&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Parce que Room interdit toute fonction non suspendue dans un DAO&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 20
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="20"
+  :total-questions="30"
+  :slide-page="21"
+  id="Room_Q20_architecture"
+  category="Room"
+  type="single"
+  :is-html="false"
+  prompt="Dans l'architecture recommandée, où se place l'accès à la base Room ?"
+  options-json="[{&quot;text&quot;:&quot;Dans la couche de données, comme source de données utilisée par un repository&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Dans le thème Material de l'application&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans l'activité principale, dans la méthode onCreate()&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Directement dans les fonctions composables qui affichent les données&quot;,&quot;weight&quot;:0}]"
+  feedback="Le repository abstrait les sources de données (BD locale, API distante, cache) et sert de source unique de vérité."
+/>
+
+---
+
+# QCM 2 — Question 21
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="21"
+  :total-questions="30"
+  :slide-page="22"
+  id="Ktor_Q21_caracteristiques"
+  category="Ktor"
+  type="multiple"
+  :is-html="false"
+  prompt="Parmi les affirmations suivantes sur Ktor, lesquelles sont vraies ?"
+  options-json="[{&quot;text&quot;:&quot;Il est open source et multiplateforme&quot;,&quot;weight&quot;:33.33333},{&quot;text&quot;:&quot;Il ne fonctionne que côté serveur&quot;,&quot;weight&quot;:-50},{&quot;text&quot;:&quot;C'est un framework JetBrains pour construire des applications asynchrones côté client et côté serveur&quot;,&quot;weight&quot;:33.33333},{&quot;text&quot;:&quot;Il repose sur des threads bloquants plutôt que sur des coroutines&quot;,&quot;weight&quot;:-50},{&quot;text&quot;:&quot;Il est basé sur les coroutines Kotlin&quot;,&quot;weight&quot;:33.33333}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 22
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="22"
+  :total-questions="30"
+  :slide-page="23"
+  id="Ktor_Q22_httpclient"
+  category="Ktor"
+  type="single"
+  :is-html="true"
+  prompt="Avec Ktor côté client, &lt;code&gt;client.get(url)&lt;/code&gt; est une fonction &lt;code&gt;suspend&lt;/code&gt;. Qu'en déduit-on ?"
+  options-json="[{&quot;text&quot;:&quot;Elle ne peut être utilisée que dans un serveur Ktor&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Elle doit être appelée depuis une coroutine (par exemple dans viewModelScope ou dans un repository suspendu)&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Elle peut être appelée directement dans le corps d'une fonction composable&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Elle bloque le thread principal jusqu'à la réception de la réponse&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 23
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="23"
+  :total-questions="30"
+  :slide-page="24"
+  id="Ktor_Q23_content_negotiation"
+  category="Ktor"
+  type="single"
+  :is-html="true"
+  prompt="À quoi sert la configuration suivante d'un &lt;code&gt;HttpClient&lt;/code&gt; Ktor ?&lt;br&gt;&lt;code&gt;install(ContentNegotiation) { json() }&lt;/code&gt;"
+  options-json="[{&quot;text&quot;:&quot;Installer le plugin de sérialisation JSON pour convertir automatiquement les réponses en objets Kotlin (par exemple avec body())&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Activer l'authentification par jeton JWT&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Journaliser (logger) toutes les requêtes HTTP&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Démarrer un serveur HTTP local sur le port 8080&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 24
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="24"
+  :total-questions="30"
+  :slide-page="25"
+  id="Ktor_Q24_architecture"
+  category="Ktor"
+  type="single"
+  :is-html="false"
+  prompt="Dans une application Android bien architecturée, où doivent se trouver les appels réseau Ktor ?"
+  options-json="[{&quot;text&quot;:&quot;Dans les composables, au moment de la recomposition&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans le fichier libs.versions.toml&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans le NavDisplay, à chaque changement d'écran&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans la couche de données (data source distante appelée par un repository)&quot;,&quot;weight&quot;:100}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 25
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="25"
+  :total-questions="30"
+  :slide-page="26"
+  id="Ktor_Q25_serveur"
+  category="Ktor"
+  type="truefalse"
+  :is-html="false"
+  prompt="Ktor côté serveur permet notamment de mettre en place une API RESTful, de créer un site web ou une application WebSocket."
+  options-json="[{&quot;text&quot;:&quot;Vrai&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Faux&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 26
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="26"
+  :total-questions="30"
+  :slide-page="27"
+  id="Nav3_Q26_backstack"
+  category="Navigation 3"
+  type="single"
+  :is-html="false"
+  prompt="Avec Navigation 3, comment provoque-t-on la navigation vers un nouvel écran ?"
+  options-json="[{&quot;text&quot;:&quot;En appelant navController.navigate(\&quot;route/uri\&quot;) avec une chaîne de caractères&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;En démarrant une nouvelle Activity pour chaque écran&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;En modifiant directement le contenu affiché par setContent&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;En ajoutant une clé représentant la destination dans le back stack, ce qui entraîne la recomposition de NavDisplay&quot;,&quot;weight&quot;:100}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 27
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="27"
+  :total-questions="30"
+  :slide-page="28"
+  id="Nav3_Q27_navdisplay"
+  category="Navigation 3"
+  type="single"
+  :is-html="false"
+  prompt="Quel est le rôle de NavDisplay dans Navigation 3 ?"
+  options-json="[{&quot;text&quot;:&quot;C'est la fonction composable qui observe le back stack (liste de clés) et affiche le contenu de l'entrée correspondante&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;C'est une classe qui stocke l'historique sous forme d'URI&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;C'est le plugin Gradle qui génère le graphe de navigation&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;C'est un composant Material qui affiche une barre de navigation en bas de l'écran&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 28
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="28"
+  :total-questions="30"
+  :slide-page="29"
+  id="Nav3_Q28_entryprovider"
+  category="Navigation 3"
+  type="single"
+  :is-html="true"
+  prompt="Dans Navigation 3, quel est le rôle de &lt;code&gt;entryProvider&lt;/code&gt; (avec ses appels &lt;code&gt;entry&amp;lt;Detail&amp;gt; { key -&gt; ... }&lt;/code&gt;) ?"
+  options-json="[{&quot;text&quot;:&quot;Ajouter une clé au back stack pour naviguer&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Associer chaque type de clé à une NavEntry contenant le composable à afficher pour cette destination&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Définir les animations de transition entre les écrans uniquement&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Supprimer la dernière destination du back stack&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 2 — Question 29
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="29"
+  :total-questions="30"
+  :slide-page="30"
+  id="Nav3_Q29_retour"
+  category="Navigation 3"
+  type="single"
+  :is-html="true"
+  prompt="Dans &lt;code&gt;NavDisplay(backStack = backStack, onBack = { ... }, entryProvider = ...)&lt;/code&gt;, quel code placer dans &lt;code&gt;onBack&lt;/code&gt; pour revenir à l'écran précédent ?"
+  options-json="[{&quot;text&quot;:&quot;backStack.removeLastOrNull()&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;backStack.add(Home)&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;backStack.clear()&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;navController.popBackStack(\&quot;home\&quot;)&quot;,&quot;weight&quot;:0}]"
+  feedback="Le développeur possède le back stack : enlever la dernière clé provoque la recomposition et le retour à l'écran précédent."
+/>
+
+---
+
+# QCM 2 — Question 30
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="30"
+  :total-questions="30"
+  :slide-page="31"
+  id="Nav3_Q30_routes_typees"
+  category="Navigation 3"
+  type="single"
+  :is-html="true"
+  prompt="Pourquoi représente-t-on les destinations par des objets ou classes &lt;code&gt;@Serializable&lt;/code&gt; (par ex. &lt;code&gt;data class Detail(val id: Int)&lt;/code&gt;) plutôt que par des chaînes de type URI ?"
+  options-json="[{&quot;text&quot;:&quot;Les routes sont typées : les paramètres sont des attributs vérifiés à la compilation, ce qui évite les textes en dur et les erreurs d'analyse d'URI&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Parce que les chaînes de caractères sont interdites en Kotlin&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour que les écrans soient automatiquement sauvegardés dans la base Room&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour pouvoir envoyer les routes au serveur Ktor&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# Bilan & Note finale
+
+<QuizSummary
+  quiz-id="qcm2"
+  :total-questions="30"
+  questions-meta-json="[{&quot;index&quot;:1,&quot;id&quot;:&quot;Compose_Q01_declaratif&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:2},{&quot;index&quot;:2,&quot;id&quot;:&quot;Compose_Q02_composable&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:3},{&quot;index&quot;:3,&quot;id&quot;:&quot;Compose_Q03_recomposition&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:4},{&quot;index&quot;:4,&quot;id&quot;:&quot;Compose_Q04_variable_locale&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:5},{&quot;index&quot;:5,&quot;id&quot;:&quot;Compose_Q05_remember&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:6},{&quot;index&quot;:6,&quot;id&quot;:&quot;Compose_Q06_state_hoisting&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:7},{&quot;index&quot;:7,&quot;id&quot;:&quot;Compose_Q07_modifier_ordre&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:8},{&quot;index&quot;:8,&quot;id&quot;:&quot;Compose_Q08_conteneurs&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:9},{&quot;index&quot;:9,&quot;id&quot;:&quot;VM_Q09_role&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:10},{&quot;index&quot;:10,&quot;id&quot;:&quot;VM_Q10_udf&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:11},{&quot;index&quot;:11,&quot;id&quot;:&quot;VM_Q11_ssot_stateflow&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:12},{&quot;index&quot;:12,&quot;id&quot;:&quot;VM_Q12_viewModelScope&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:13},{&quot;index&quot;:13,&quot;id&quot;:&quot;VM_Q13_flow_vs_suspend&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:14},{&quot;index&quot;:14,&quot;id&quot;:&quot;VM_Q14_flow_builder&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:15},{&quot;index&quot;:15,&quot;id&quot;:&quot;VM_Q15_collect&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:16},{&quot;index&quot;:16,&quot;id&quot;:&quot;Room_Q16_definition&quot;,&quot;category&quot;:&quot;Room&quot;,&quot;slidePage&quot;:17},{&quot;index&quot;:17,&quot;id&quot;:&quot;Room_Q17_annotations&quot;,&quot;category&quot;:&quot;Room&quot;,&quot;slidePage&quot;:18},{&quot;index&quot;:18,&quot;id&quot;:&quot;Room_Q18_dao_flow&quot;,&quot;category&quot;:&quot;Room&quot;,&quot;slidePage&quot;:19},{&quot;index&quot;:19,&quot;id&quot;:&quot;Room_Q19_suspend&quot;,&quot;category&quot;:&quot;Room&quot;,&quot;slidePage&quot;:20},{&quot;index&quot;:20,&quot;id&quot;:&quot;Room_Q20_architecture&quot;,&quot;category&quot;:&quot;Room&quot;,&quot;slidePage&quot;:21},{&quot;index&quot;:21,&quot;id&quot;:&quot;Ktor_Q21_caracteristiques&quot;,&quot;category&quot;:&quot;Ktor&quot;,&quot;slidePage&quot;:22},{&quot;index&quot;:22,&quot;id&quot;:&quot;Ktor_Q22_httpclient&quot;,&quot;category&quot;:&quot;Ktor&quot;,&quot;slidePage&quot;:23},{&quot;index&quot;:23,&quot;id&quot;:&quot;Ktor_Q23_content_negotiation&quot;,&quot;category&quot;:&quot;Ktor&quot;,&quot;slidePage&quot;:24},{&quot;index&quot;:24,&quot;id&quot;:&quot;Ktor_Q24_architecture&quot;,&quot;category&quot;:&quot;Ktor&quot;,&quot;slidePage&quot;:25},{&quot;index&quot;:25,&quot;id&quot;:&quot;Ktor_Q25_serveur&quot;,&quot;category&quot;:&quot;Ktor&quot;,&quot;slidePage&quot;:26},{&quot;index&quot;:26,&quot;id&quot;:&quot;Nav3_Q26_backstack&quot;,&quot;category&quot;:&quot;Navigation 3&quot;,&quot;slidePage&quot;:27},{&quot;index&quot;:27,&quot;id&quot;:&quot;Nav3_Q27_navdisplay&quot;,&quot;category&quot;:&quot;Navigation 3&quot;,&quot;slidePage&quot;:28},{&quot;index&quot;:28,&quot;id&quot;:&quot;Nav3_Q28_entryprovider&quot;,&quot;category&quot;:&quot;Navigation 3&quot;,&quot;slidePage&quot;:29},{&quot;index&quot;:29,&quot;id&quot;:&quot;Nav3_Q29_retour&quot;,&quot;category&quot;:&quot;Navigation 3&quot;,&quot;slidePage&quot;:30},{&quot;index&quot;:30,&quot;id&quot;:&quot;Nav3_Q30_routes_typees&quot;,&quot;category&quot;:&quot;Navigation 3&quot;,&quot;slidePage&quot;:31}]"
+/>

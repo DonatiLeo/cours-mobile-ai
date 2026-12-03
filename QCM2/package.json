@@ -1,0 +1,18 @@
+{
+  "name": "mobileai-qcm2-slidev",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "QCM 2 — Android Moderne (MIAGE - Université Côte d'Azur)",
+  "scripts": {
+    "dev": "slidev --open",
+    "start": "slidev",
+    "build": "slidev build",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.11.0",
+    "@slidev/theme-default": "^0.25.0",
+    "vue": "^3.5.13"
+  }
+}

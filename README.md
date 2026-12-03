@@ -8,6 +8,9 @@ Portail regroupant les quatre supports de cours **Slidev** du module *Programmat
 | CM 2 | `CM2/` | Android Moderne |
 | CM 3 | `CM3/` | Kotlin et IA |
 | CM 4 | `CM4/` | Kotlin Multiplatform |
+| QCM 1 | `QCM1/` | Auto-évaluation CM 1 (30 questions, noté / 20) |
+| QCM 2 | `QCM2/` | Auto-évaluation CM 2 (30 questions, noté / 20) |
+| QCM 3 | `QCM3/` | Auto-évaluation CM 3 (30 questions, noté / 20) |
 
 Site publié : **<https://donatileo.github.io/cours-mobile-ai/>**
 

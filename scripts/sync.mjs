@@ -14,10 +14,15 @@ const chapters = [
   { id: 'CM2', src: process.env.CM2_SRC || path.resolve(rootDir, '..', 'CM2') },
   { id: 'CM3', src: process.env.CM3_SRC || path.resolve(rootDir, '..', 'CM3') },
   { id: 'CM4', src: process.env.CM4_SRC || path.resolve(rootDir, '..', 'CM4') },
+  { id: 'QCM1', src: process.env.QCM1_SRC || path.resolve(rootDir, '..', 'QCM1') },
+  { id: 'QCM2', src: process.env.QCM2_SRC || path.resolve(rootDir, '..', 'QCM2') },
+  { id: 'QCM3', src: process.env.QCM3_SRC || path.resolve(rootDir, '..', 'QCM3') },
 ]
 
 const ALLOWED_ITEMS = [
   'assets',
+  'components',
+  'composables',
   'setup',
   'styles',
   'global-bottom.vue',
