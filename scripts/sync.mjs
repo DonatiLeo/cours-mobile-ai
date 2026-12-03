@@ -6,13 +6,14 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const rootDir = path.resolve(__dirname, '..')
 
 /**
- * Default source directories (../CM1, ../CM2, ../CM3 relative to site-github-pages).
- * Can be overridden via CM1_SRC, CM2_SRC, CM3_SRC environment variables.
+ * Default source directories (../CM1, ../CM2, ../CM3, ../CM4 relative to site-github-pages).
+ * Can be overridden via CM1_SRC, CM2_SRC, CM3_SRC, CM4_SRC environment variables.
  */
 const chapters = [
   { id: 'CM1', src: process.env.CM1_SRC || path.resolve(rootDir, '..', 'CM1') },
   { id: 'CM2', src: process.env.CM2_SRC || path.resolve(rootDir, '..', 'CM2') },
   { id: 'CM3', src: process.env.CM3_SRC || path.resolve(rootDir, '..', 'CM3') },
+  { id: 'CM4', src: process.env.CM4_SRC || path.resolve(rootDir, '..', 'CM4') },
 ]
 
 const ALLOWED_ITEMS = [

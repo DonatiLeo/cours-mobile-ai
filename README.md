@@ -1,12 +1,13 @@
 # Programmation Mobile et IA — Site GitHub Pages
 
-Portail regroupant les trois supports de cours **Slidev** du module *Programmation Mobile et IA* (M2 MIAGE — Université Côte d'Azur / DS4H — Leo Donati) :
+Portail regroupant les quatre supports de cours **Slidev** du module *Programmation Mobile et IA* (M2 MIAGE — Université Côte d'Azur / DS4H — Leo Donati) :
 
 | Chapitre | Dossier | Contenu |
 | :--- | :--- | :--- |
 | CM 1 | `CM1/` | Le Langage Kotlin |
 | CM 2 | `CM2/` | Android Moderne |
 | CM 3 | `CM3/` | Kotlin et IA |
+| CM 4 | `CM4/` | Kotlin Multiplatform |
 
 Site publié : **https://donatileo.github.io/cours-mobile-ai/**
 

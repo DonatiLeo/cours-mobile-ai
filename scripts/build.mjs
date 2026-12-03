@@ -22,9 +22,9 @@ const portalDir = path.join(rootDir, 'portal')
 fs.cpSync(portalDir, distDir, { recursive: true })
 fs.writeFileSync(path.join(distDir, '.nojekyll'), '')
 
-// 2. Build each chapter into dist/CM1, dist/CM2, dist/CM3
+// 2. Build each chapter into dist/CM1, dist/CM2, dist/CM3, dist/CM4
 const slidevBin = path.join(rootDir, 'node_modules', '.bin', 'slidev')
-const chapters = ['CM1', 'CM2', 'CM3']
+const chapters = ['CM1', 'CM2', 'CM3', 'CM4']
 
 for (const chapter of chapters) {
   const chapterDir = path.join(rootDir, chapter)
