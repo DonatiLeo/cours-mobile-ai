@@ -9,7 +9,7 @@ Portail regroupant les quatre supports de cours **Slidev** du module *Programmat
 | CM 3 | `CM3/` | Kotlin et IA |
 | CM 4 | `CM4/` | Kotlin Multiplatform |
 
-Site publié : **https://donatileo.github.io/cours-mobile-ai/**
+Site publié : **<https://donatileo.github.io/cours-mobile-ai/>**
 
 > Les notes présentateur ne sont **pas** publiées : elles sont retirées des `slides.md` lors de la synchronisation et la compilation utilise `--without-notes`.
 
@@ -26,7 +26,7 @@ site-github-pages/
 └── .github/workflows/deploy.yml   # Déploiement automatique GitHub Pages
 ```
 
-Les sources de travail (avec notes) restent dans `../CM1`, `../CM2` et `../CM3`.
+Les sources de travail (avec notes) restent dans `../CM1`, `../CM2`, `../CM3` et `../CM4`
 
 ---
 
