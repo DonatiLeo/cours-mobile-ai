@@ -164,6 +164,52 @@
       gap: 24px;
     }
 
+    .carousel-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .carousel-track {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 20px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      scroll-snap-type: x mandatory;
+      padding: 6px 2px 12px;
+      scrollbar-width: thin;
+      flex: 1;
+    }
+
+    .carousel-track .card {
+      flex: 0 0 300px;
+      scroll-snap-align: start;
+    }
+
+    .carousel-btn {
+      flex-shrink: 0;
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      border: 1px solid var(--card-border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 1.35rem;
+      line-height: 1;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      display: grid;
+      place-items: center;
+      transition: border-color .15s ease, transform .15s ease;
+    }
+
+    .carousel-btn:hover {
+      border-color: var(--accent);
+      transform: scale(1.06);
+    }
+
     .card {
       display: flex;
       flex-direction: column;
@@ -279,35 +325,39 @@
       <p class="subtitle"><strong>M2 MIAGE</strong> — Université Côte d'Azur / DS4H — 2026-2027 — Leo Donati</p>
     </header>
 
-    <section class="grid">
-      <a class="card" href="./CM1/">
-        <span class="badge">CM 1</span>
-        <h2>Le Langage Kotlin</h2>
-        <p>Syntaxe, null-safety, fonctions et lambdas, classes et généricité, collections, coroutines, channels et
-          flows.</p>
-        <div class="meta"><span>108 diapositives</span><strong>Ouvrir →</strong></div>
-      </a>
-      <a class="card" href="./CM2/">
-        <span class="badge">CM 2</span>
-        <h2>Android Moderne</h2>
-        <p>Gradle &amp; catalogue de versions, Jetpack Compose &amp; Material 3, état et ViewModel, Navigation 3, Room,
-          Ktor et Koin.</p>
-        <div class="meta"><span>101 diapositives</span><strong>Ouvrir →</strong></div>
-      </a>
-      <a class="card" href="./CM3/">
-        <span class="badge">CM 3</span>
-        <h2>Kotlin et IA</h2>
-        <p>Outils IA, Gemini &amp; Firebase AI Logic, LLM via REST, MCP, agents Koog, Edge AI et ML avec Kotlin.</p>
-        <div class="meta"><span>102 diapositives</span><strong>Ouvrir →</strong></div>
-      </a>
-      <a class="card" href="./CM4/">
-        <span class="badge">CM 4</span>
-        <h2>Kotlin Multiplatform</h2>
-        <p>Targets et source sets, mécanisme expect/actual, Compose Multiplatform, Navigation 3, ViewModel et exemples.
-        </p>
-        <div class="meta"><span>28 diapositives</span><strong>Ouvrir →</strong></div>
-      </a>
-    </section>
+    <div class="carousel-wrap">
+      <button class="carousel-btn" id="cmPrev" type="button" aria-label="Chapitre précédent">‹</button>
+      <section class="carousel-track" id="cmCarousel">
+        <a class="card" href="./CM1/">
+          <span class="badge">CM 1</span>
+          <h2>Le Langage Kotlin</h2>
+          <p>Syntaxe, null-safety, fonctions et lambdas, classes et généricité, collections, coroutines, channels et
+            flows.</p>
+          <div class="meta"><span>108 diapositives</span><strong>Ouvrir →</strong></div>
+        </a>
+        <a class="card" href="./CM2/">
+          <span class="badge">CM 2</span>
+          <h2>Android Moderne</h2>
+          <p>Gradle &amp; catalogue de versions, Jetpack Compose &amp; Material 3, état et ViewModel, Navigation 3, Room,
+            Ktor et Koin.</p>
+          <div class="meta"><span>101 diapositives</span><strong>Ouvrir →</strong></div>
+        </a>
+        <a class="card" href="./CM3/">
+          <span class="badge">CM 3</span>
+          <h2>Kotlin et IA</h2>
+          <p>Outils IA, Gemini &amp; Firebase AI Logic, LLM via REST, MCP, agents Koog, Edge AI et ML avec Kotlin.</p>
+          <div class="meta"><span>102 diapositives</span><strong>Ouvrir →</strong></div>
+        </a>
+        <a class="card" href="./CM4/">
+          <span class="badge">CM 4</span>
+          <h2>Kotlin Multiplatform</h2>
+          <p>Targets et source sets, mécanisme expect/actual, Compose Multiplatform, Navigation 3, ViewModel et exemples.
+          </p>
+          <div class="meta"><span>28 diapositives</span><strong>Ouvrir →</strong></div>
+        </a>
+      </section>
+      <button class="carousel-btn" id="cmNext" type="button" aria-label="Chapitre suivant">›</button>
+    </div>
 
     <h2 style="margin: 38px 0 16px; font-size: 1.55rem;">QCM d'auto-évaluation (notés sur 20)</h2>
     <section class="grid">
@@ -355,6 +405,18 @@
       root.classList.add(next);
       localStorage.setItem('portal-color-schema', next);
     });
+    (function () {
+      var track = document.getElementById('cmCarousel');
+      var prev = document.getElementById('cmPrev');
+      var next = document.getElementById('cmNext');
+      if (!track || !prev || !next) return;
+      prev.addEventListener('click', function () {
+        track.scrollBy({ left: -320, behavior: 'smooth' });
+      });
+      next.addEventListener('click', function () {
+        track.scrollBy({ left: 320, behavior: 'smooth' });
+      });
+    })();
   </script>
 </body>
 
