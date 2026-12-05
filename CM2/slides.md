@@ -39,14 +39,14 @@ class: cover-slide
 <div class="agenda-single">
   <p>• Partie II : Android Moderne et Écosystème Kotlin</p>
   <ol>
-    <li class="active">Gradle</li>
-    <li>Activité</li>
-    <li>Composables</li>
-    <li>ViewModel</li>
-    <li>Material</li>
-    <li>Couches</li>
-    <li>Navigation</li>
-    <li>Ktor</li>
+    <li class="active"><Link to="3">Gradle</Link></li>
+    <li><Link to="14">Activité</Link></li>
+    <li><Link to="18">Composables</Link></li>
+    <li><Link to="32">ViewModel</Link></li>
+    <li><Link to="41">Material</Link></li>
+    <li><Link to="60">Couches</Link></li>
+    <li><Link to="84">Navigation</Link></li>
+    <li><Link to="97">Ktor</Link></li>
   </ol>
 </div>
 
@@ -283,14 +283,14 @@ settings:
 <div class="agenda-single">
   <p>• Partie II : Android Moderne</p>
   <ol>
-    <li>Gradle</li>
-    <li class="active">Activité</li>
-    <li>Composables</li>
-    <li>ViewModel</li>
-    <li>Material</li>
-    <li>Couches</li>
-    <li>Navigation</li>
-    <li>Ktor</li>
+    <li><Link to="3">Gradle</Link></li>
+    <li class="active"><Link to="14">Activité</Link></li>
+    <li><Link to="18">Composables</Link></li>
+    <li><Link to="32">ViewModel</Link></li>
+    <li><Link to="41">Material</Link></li>
+    <li><Link to="60">Couches</Link></li>
+    <li><Link to="84">Navigation</Link></li>
+    <li><Link to="97">Ktor</Link></li>
   </ol>
 </div>
 
@@ -367,14 +367,14 @@ fun ComponentActivity.setContent(
 <div class="agenda-single">
   <p>• Partie II : Android Moderne</p>
   <ol>
-    <li>Gradle</li>
-    <li>Activités</li>
-    <li class="active">Composables</li>
-    <li>ViewModel</li>
-    <li>Material</li>
-    <li>Couches</li>
-    <li>Navigation</li>
-    <li>Ktor</li>
+    <li><Link to="3">Gradle</Link></li>
+    <li><Link to="14">Activités</Link></li>
+    <li class="active"><Link to="18">Composables</Link></li>
+    <li><Link to="32">ViewModel</Link></li>
+    <li><Link to="41">Material</Link></li>
+    <li><Link to="60">Couches</Link></li>
+    <li><Link to="84">Navigation</Link></li>
+    <li><Link to="97">Ktor</Link></li>
   </ol>
 </div>
 
@@ -586,14 +586,14 @@ class MainActivity : ComponentActivity() {
 <div class="agenda-single">
   <p>• Partie II : Android Moderne</p>
   <ol>
-    <li>Gradle</li>
-    <li>Activités</li>
-    <li>Composables</li>
-    <li class="active">ViewModel</li>
-    <li>Material</li>
-    <li>Couches</li>
-    <li>Navigation</li>
-    <li>Ktor</li>
+    <li><Link to="3">Gradle</Link></li>
+    <li><Link to="14">Activités</Link></li>
+    <li><Link to="18">Composables</Link></li>
+    <li class="active"><Link to="32">ViewModel</Link></li>
+    <li><Link to="41">Material</Link></li>
+    <li><Link to="60">Couches</Link></li>
+    <li><Link to="84">Navigation</Link></li>
+    <li><Link to="97">Ktor</Link></li>
   </ol>
 </div>
 
@@ -824,14 +824,14 @@ fun main() {
 <div class="agenda-single">
   <p>• Partie II : Android Moderne</p>
   <ol>
-    <li>Gradle</li>
-    <li>Activité</li>
-    <li>Composables</li>
-    <li>ViewModel</li>
-    <li class="active">Material</li>
-    <li>Couches</li>
-    <li>Navigation</li>
-    <li>Ktor</li>
+    <li><Link to="3">Gradle</Link></li>
+    <li><Link to="14">Activité</Link></li>
+    <li><Link to="18">Composables</Link></li>
+    <li><Link to="32">ViewModel</Link></li>
+    <li class="active"><Link to="41">Material</Link></li>
+    <li><Link to="60">Couches</Link></li>
+    <li><Link to="84">Navigation</Link></li>
+    <li><Link to="97">Ktor</Link></li>
   </ol>
 </div>
 
@@ -1042,14 +1042,14 @@ class: visual-slide
 <div class="agenda-single">
   <p>• Partie II : Android Moderne</p>
   <ol>
-    <li>Gradle</li>
-    <li>Activité</li>
-    <li>Composables</li>
-    <li>ViewModel</li>
-    <li>Material</li>
-    <li class="active">Couches</li>
-    <li>Navigation</li>
-    <li>Ktor</li>
+    <li><Link to="3">Gradle</Link></li>
+    <li><Link to="14">Activité</Link></li>
+    <li><Link to="18">Composables</Link></li>
+    <li><Link to="32">ViewModel</Link></li>
+    <li><Link to="41">Material</Link></li>
+    <li class="active"><Link to="60">Couches</Link></li>
+    <li><Link to="84">Navigation</Link></li>
+    <li><Link to="97">Ktor</Link></li>
   </ol>
 </div>
 
@@ -1589,14 +1589,14 @@ val users: List<User> = userDao.getAll()
 <div class="agenda-single">
   <p>• Partie II : Android Moderne</p>
   <ol>
-    <li>Gradle</li>
-    <li>Activité</li>
-    <li>Composables</li>
-    <li>ViewModel</li>
-    <li>Material</li>
-    <li>Couches</li>
-    <li class="active">Navigation</li>
-    <li>Autres librairies</li>
+    <li><Link to="3">Gradle</Link></li>
+    <li><Link to="14">Activité</Link></li>
+    <li><Link to="18">Composables</Link></li>
+    <li><Link to="32">ViewModel</Link></li>
+    <li><Link to="41">Material</Link></li>
+    <li><Link to="60">Couches</Link></li>
+    <li class="active"><Link to="84">Navigation</Link></li>
+    <li><Link to="97">Autres librairies</Link></li>
   </ol>
 </div>
 
@@ -1908,22 +1908,22 @@ fun PizzaMenu(
   <div class="agenda-left">
     <p>• Partie II : Android Moderne</p>
     <ol>
-      <li>Gradle</li>
-      <li>Activité</li>
-      <li>Composables</li>
-      <li>Material</li>
-      <li>Couches</li>
-      <li>Navigation</li>
-      <li class="active">Autres librairies</li>
+      <li><Link to="3">Gradle</Link></li>
+      <li><Link to="14">Activité</Link></li>
+      <li><Link to="18">Composables</Link></li>
+      <li><Link to="41">Material</Link></li>
+      <li><Link to="60">Couches</Link></li>
+      <li><Link to="84">Navigation</Link></li>
+      <li class="active"><Link to="97">Autres librairies</Link></li>
     </ol>
   </div>
   <div class="agenda-right">
     <ul>
-      <li>7.1 KTOR</li>
-      <li>7.2 KOIN</li>
-      <li>7.3 COIL</li>
-      <li>7.4 Exposed</li>
-      <li>7.5 KoTest</li>
+      <li><Link to="97">7.1 KTOR</Link></li>
+      <li><Link to="101">7.2 KOIN</Link></li>
+      <li><Link to="103">7.3 COIL</Link></li>
+      <li><Link to="104">7.4 Exposed</Link></li>
+      <li><Link to="106">7.5 KoTest</Link></li>
     </ul>
   </div>
 </div>

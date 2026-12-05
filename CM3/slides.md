@@ -39,14 +39,14 @@ class: cover-slide
 <div class="agenda-single">
   <p>• Kotlin et IA</p>
   <ol>
-    <li class="active">IA et Smartphone</li>
-    <li>Outils IA</li>
-    <li>Google AI</li>
-    <li>LLM via API REST</li>
-    <li>MCP</li>
-    <li>Agents IA avec KOOG</li>
-    <li>Edge AI</li>
-    <li>ML avec Kotlin</li>
+    <li class="active"><Link to="3">IA et Smartphone</Link></li>
+    <li><Link to="10">Outils IA</Link></li>
+    <li><Link to="22">Google AI</Link></li>
+    <li><Link to="44">LLM via API REST</Link></li>
+    <li><Link to="50">MCP</Link></li>
+    <li><Link to="58">Agents IA avec KOOG</Link></li>
+    <li><Link to="79">Edge AI</Link></li>
+    <li><Link to="96">ML avec Kotlin</Link></li>
   </ol>
 </div>
 
@@ -143,14 +143,14 @@ class: cover-slide
 <div class="agenda-single">
   <p>• Kotlin et IA</p>
   <ol>
-    <li>IA et Smartphone</li>
-    <li class="active">Outils IA</li>
-    <li>Google AI</li>
-    <li>LLM via API REST</li>
-    <li>MCP</li>
-    <li>Agents IA avec KOOG</li>
-    <li>Edge AI</li>
-    <li>ML avec Kotlin</li>
+    <li><Link to="3">IA et Smartphone</Link></li>
+    <li class="active"><Link to="10">Outils IA</Link></li>
+    <li><Link to="22">Google AI</Link></li>
+    <li><Link to="44">LLM via API REST</Link></li>
+    <li><Link to="50">MCP</Link></li>
+    <li><Link to="58">Agents IA avec KOOG</Link></li>
+    <li><Link to="79">Edge AI</Link></li>
+    <li><Link to="96">ML avec Kotlin</Link></li>
   </ol>
 </div>
 
@@ -273,14 +273,14 @@ class: visual-slide
 <div class="agenda-single">
   <p>• Kotlin et IA</p>
   <ol>
-    <li>IA et Smartphone</li>
-    <li>Outils IA</li>
-    <li class="active">Google AI</li>
-    <li>LLM via API REST</li>
-    <li>MCP</li>
-    <li>Agents IA avec KOOG</li>
-    <li>Edge AI</li>
-    <li>ML avec Kotlin</li>
+    <li><Link to="3">IA et Smartphone</Link></li>
+    <li><Link to="10">Outils IA</Link></li>
+    <li class="active"><Link to="22">Google AI</Link></li>
+    <li><Link to="44">LLM via API REST</Link></li>
+    <li><Link to="50">MCP</Link></li>
+    <li><Link to="58">Agents IA avec KOOG</Link></li>
+    <li><Link to="79">Edge AI</Link></li>
+    <li><Link to="96">ML avec Kotlin</Link></li>
   </ol>
 </div>
 
@@ -777,14 +777,14 @@ print(response.text)
 <div class="col-span-5">
 
 - Kotlin et IA
-  1. IA et Smartphone
-  2. Outils IA
-  3. Google AI
-  4. <span class="toc-active">LLM via API REST</span>
-  5. MCP
-  6. Agents IA avec KOOG
-  7. Edge AI
-  8. ML avec Kotlin
+  1. <Link to="3">IA et Smartphone</Link>
+  2. <Link to="10">Outils IA</Link>
+  3. <Link to="22">Google AI</Link>
+  4. <span class="toc-active"><Link to="44">LLM via API REST</Link></span>
+  5. <Link to="50">MCP</Link>
+  6. <Link to="58">Agents IA avec KOOG</Link>
+  7. <Link to="79">Edge AI</Link>
+  8. <Link to="96">ML avec Kotlin</Link>
 
 </div>
 <div class="col-span-7 flex justify-center">
@@ -1148,14 +1148,14 @@ class LLM(
 # Programmation Mobile et IA
 
 - Kotlin et IA
-  1. IA et Smartphone
-  2. Outils IA
-  3. Google AI
-  4. LLM via API REST
-  5. <span class="toc-active">MCP</span>
-  6. Agents IA avec KOOG
-  7. Edge AI
-  8. ML avec Kotlin
+  1. <Link to="3">IA et Smartphone</Link>
+  2. <Link to="10">Outils IA</Link>
+  3. <Link to="22">Google AI</Link>
+  4. <Link to="44">LLM via API REST</Link>
+  5. <span class="toc-active"><Link to="50">MCP</Link></span>
+  6. <Link to="58">Agents IA avec KOOG</Link>
+  7. <Link to="79">Edge AI</Link>
+  8. <Link to="96">ML avec Kotlin</Link>
 
 ---
 
@@ -1340,14 +1340,14 @@ Les outils IA qui font office de client MCP sont :
 # Programmation Mobile et IA
 
 - Kotlin et IA
-  1. IA et Smartphone
-  2. Outils IA
-  3. Google AI
-  4. LLM via API REST
-  5. MCP
-  6. <span class="toc-active">Agents IA avec KOOG</span>
-  7. Edge AI
-  8. ML avec Kotlin
+  1. <Link to="3">IA et Smartphone</Link>
+  2. <Link to="10">Outils IA</Link>
+  3. <Link to="22">Google AI</Link>
+  4. <Link to="44">LLM via API REST</Link>
+  5. <Link to="50">MCP</Link>
+  6. <span class="toc-active"><Link to="58">Agents IA avec KOOG</Link></span>
+  7. <Link to="79">Edge AI</Link>
+  8. <Link to="96">ML avec Kotlin</Link>
 
 ---
 
@@ -1696,14 +1696,14 @@ val toolRegistry = McpToolRegistryProvider.fromClient(
 # Programmation Mobile et IA
 
 - Kotlin et IA
-  1. IA et Smartphone
-  2. Outils IA
-  3. Google AI
-  4. LLM via API REST
-  5. MCP
-  6. Agents IA avec KOOG
-  7. <span class="toc-active">Edge AI</span>
-  8. ML avec Kotlin
+  1. <Link to="3">IA et Smartphone</Link>
+  2. <Link to="10">Outils IA</Link>
+  3. <Link to="22">Google AI</Link>
+  4. <Link to="44">LLM via API REST</Link>
+  5. <Link to="50">MCP</Link>
+  6. <Link to="58">Agents IA avec KOOG</Link>
+  7. <span class="toc-active"><Link to="79">Edge AI</Link></span>
+  8. <Link to="96">ML avec Kotlin</Link>
 
 ---
 
@@ -2011,14 +2011,14 @@ logger.atInfo().log("result: $result")
 # Programmation Mobile et IA
 
 - Kotlin et IA
-  1. IA et Smartphone
-  2. Outils IA
-  3. Google AI
-  4. LLM via API REST
-  5. MCP
-  6. Agents IA avec KOOG
-  7. Edge AI
-  8. <span class="toc-active">ML avec Kotlin</span>
+  1. <Link to="3">IA et Smartphone</Link>
+  2. <Link to="10">Outils IA</Link>
+  3. <Link to="22">Google AI</Link>
+  4. <Link to="44">LLM via API REST</Link>
+  5. <Link to="50">MCP</Link>
+  6. <Link to="58">Agents IA avec KOOG</Link>
+  7. <Link to="79">Edge AI</Link>
+  8. <span class="toc-active"><Link to="96">ML avec Kotlin</Link></span>
 
 ---
 

@@ -41,21 +41,21 @@ class: cover-slide
   <div class="agenda-left">
     <p>• Le langage Kotlin</p>
     <ol>
-      <li class="active">Kotlin et Jetbrains</li>
-      <li>Variables et types</li>
-      <li>Tableaux et Collections</li>
-      <li>Programmation Itérative</li>
-      <li>Programmation Fonctionnelle</li>
-      <li>Programmation Objet</li>
-      <li>Programmation Asynchrone</li>
+      <li class="active"><Link to="2">Kotlin et Jetbrains</Link></li>
+      <li><Link to="6">Variables et types</Link></li>
+      <li><Link to="15">Tableaux et Collections</Link></li>
+      <li><Link to="28">Programmation Itérative</Link></li>
+      <li><Link to="33">Programmation Fonctionnelle</Link></li>
+      <li><Link to="50">Programmation Objet</Link></li>
+      <li><Link to="84">Programmation Asynchrone</Link></li>
     </ol>
   </div>
   <div class="agenda-right">
     <h3>1. Kotlin et Jetbrains</h3>
     <ol>
-      <li>Hello World</li>
-      <li>Kotlin Notebook</li>
-      <li>Kotlin playground</li>
+      <li><Link to="3">Hello World</Link></li>
+      <li><Link to="4">Kotlin Notebook</Link></li>
+      <li><Link to="5">Kotlin playground</Link></li>
     </ol>
   </div>
 </div>
@@ -107,21 +107,21 @@ java -jar helloWorld.jar
   <div class="agenda-left">
     <p>• Le langage Kotlin</p>
     <ol>
-      <li>Kotlin et Jetbrains</li>
-      <li class="active">Variables</li>
-      <li>Tableaux et Collections</li>
-      <li>Programmation Itérative</li>
-      <li>Programmation Fonctionnelle</li>
-      <li>Programmation Objet</li>
-      <li>Programmation Asynchrone</li>
+      <li><Link to="2">Kotlin et Jetbrains</Link></li>
+      <li class="active"><Link to="6">Variables</Link></li>
+      <li><Link to="15">Tableaux et Collections</Link></li>
+      <li><Link to="28">Programmation Itérative</Link></li>
+      <li><Link to="33">Programmation Fonctionnelle</Link></li>
+      <li><Link to="50">Programmation Objet</Link></li>
+      <li><Link to="84">Programmation Asynchrone</Link></li>
     </ol>
   </div>
   <div class="agenda-right">
     <h3>2. Variables</h3>
     <ol>
-      <li>Mutabilité/Immuabilité</li>
-      <li>Typage statique</li>
-      <li>Nullabilité et opérateurs null-safe</li>
+      <li><Link to="7">Mutabilité/Immuabilité</Link></li>
+      <li><Link to="8">Typage statique</Link></li>
+      <li><Link to="12">Nullabilité et opérateurs null-safe</Link></li>
     </ol>
   </div>
 </div>
@@ -355,23 +355,23 @@ print(prenom)
   <div class="agenda-left">
     <p>• Le langage Kotlin</p>
     <ol>
-      <li>Kotlin et Jetbrains</li>
-      <li>Variables et types</li>
-      <li class="active">Tableaux et Collections</li>
-      <li>Programmation Itérative</li>
-      <li>Programmation Fonctionnelle</li>
-      <li>Programmation Objet</li>
-      <li>Programmation Asynchrone</li>
+      <li><Link to="2">Kotlin et Jetbrains</Link></li>
+      <li><Link to="6">Variables et types</Link></li>
+      <li class="active"><Link to="15">Tableaux et Collections</Link></li>
+      <li><Link to="28">Programmation Itérative</Link></li>
+      <li><Link to="33">Programmation Fonctionnelle</Link></li>
+      <li><Link to="50">Programmation Objet</Link></li>
+      <li><Link to="84">Programmation Asynchrone</Link></li>
     </ol>
   </div>
   <div class="agenda-right">
     <h3>3. Tableaux et Collections</h3>
     <ol>
-      <li>Tableaux : Arrays</li>
-      <li>Collections : List, Set et Map</li>
-      <li>Pair</li>
-      <li>Range</li>
-      <li>Séquences</li>
+      <li><Link to="16">Tableaux : Arrays</Link></li>
+      <li><Link to="19">Collections : List, Set et Map</Link></li>
+      <li><Link to="25">Pair</Link></li>
+      <li><Link to="26">Range</Link></li>
+      <li><Link to="27">Séquences</Link></li>
     </ol>
   </div>
 </div>
@@ -611,22 +611,22 @@ for (i in exRange)
   <div class="agenda-left">
     <p>• Le langage Kotlin</p>
     <ol>
-      <li>Kotlin et Jetbrains</li>
-      <li>Variables et types</li>
-      <li>Tableaux et Collections</li>
-      <li class="active">Programmation Itérative</li>
-      <li>Programmation Fonctionnelle</li>
-      <li>Programmation Objet</li>
-      <li>Programmation Asynchrone</li>
+      <li><Link to="2">Kotlin et Jetbrains</Link></li>
+      <li><Link to="6">Variables et types</Link></li>
+      <li><Link to="15">Tableaux et Collections</Link></li>
+      <li class="active"><Link to="28">Programmation Itérative</Link></li>
+      <li><Link to="33">Programmation Fonctionnelle</Link></li>
+      <li><Link to="50">Programmation Objet</Link></li>
+      <li><Link to="84">Programmation Asynchrone</Link></li>
     </ol>
   </div>
   <div class="agenda-right">
     <h3>4. Programmation Itérative</h3>
     <ol>
-      <li>if</li>
-      <li>when</li>
-      <li>for</li>
-      <li>repeat</li>
+      <li><Link to="29">if</Link></li>
+      <li><Link to="30">when</Link></li>
+      <li><Link to="31">for</Link></li>
+      <li><Link to="32">repeat</Link></li>
     </ol>
   </div>
 </div>
@@ -764,22 +764,22 @@ repeat(3) {
   <div class="agenda-left">
     <p>• Le langage Kotlin</p>
     <ol>
-      <li>Kotlin et Jetbrains</li>
-      <li>Variables et types</li>
-      <li>Tableaux et Collections</li>
-      <li>Programmation Itérative</li>
-      <li class="active">Programmation Fonctionnelle</li>
-      <li>Programmation Objet</li>
-      <li>Programmation Asynchrone</li>
+      <li><Link to="2">Kotlin et Jetbrains</Link></li>
+      <li><Link to="6">Variables et types</Link></li>
+      <li><Link to="15">Tableaux et Collections</Link></li>
+      <li><Link to="28">Programmation Itérative</Link></li>
+      <li class="active"><Link to="33">Programmation Fonctionnelle</Link></li>
+      <li><Link to="50">Programmation Objet</Link></li>
+      <li><Link to="84">Programmation Asynchrone</Link></li>
     </ol>
   </div>
   <div class="agenda-right">
     <h3>5. Programmation Fonctionnelle</h3>
     <ol>
-      <li>définition d’une fonction</li>
-      <li>expression lambda</li>
-      <li>fonctions de niveau supérieur (HOF)</li>
-      <li>lambda et collections</li>
+      <li><Link to="34">définition d’une fonction</Link></li>
+      <li><Link to="37">expression lambda</Link></li>
+      <li><Link to="39">fonctions de niveau supérieur (HOF)</Link></li>
+      <li><Link to="41">lambda et collections</Link></li>
     </ol>
   </div>
 </div>
@@ -1175,28 +1175,28 @@ println("Moyenne = $moyenne et écart-type = $ecartType")
   <div class="agenda-left">
     <p>• Le langage Kotlin</p>
     <ol>
-      <li>Kotlin et Jetbrains</li>
-      <li>Variables et types</li>
-      <li>Tableaux et Collections</li>
-      <li>Programmation Itérative</li>
-      <li>Programmation Fonctionnelle</li>
-      <li class="active">Programmation Objet</li>
-      <li>Programmation Asynchrone</li>
+      <li><Link to="2">Kotlin et Jetbrains</Link></li>
+      <li><Link to="6">Variables et types</Link></li>
+      <li><Link to="15">Tableaux et Collections</Link></li>
+      <li><Link to="28">Programmation Itérative</Link></li>
+      <li><Link to="33">Programmation Fonctionnelle</Link></li>
+      <li class="active"><Link to="50">Programmation Objet</Link></li>
+      <li><Link to="84">Programmation Asynchrone</Link></li>
     </ol>
   </div>
   <div class="agenda-right text-[0.92rem]">
     <h3>6. Programmation Objet</h3>
     <ol>
-      <li>classes et objets</li>
-      <li>constructeurs</li>
-      <li>héritage, classes abstraites et interfaces</li>
-      <li>classe scellée</li>
-      <li>extension de classe</li>
-      <li>classe de données, enum</li>
-      <li>singleton, objet compagnon</li>
-      <li>extension de classe</li>
-      <li>fonctions de portée</li>
-      <li>packages et modules</li>
+      <li><Link to="51">classes et objets</Link></li>
+      <li><Link to="54">constructeurs</Link></li>
+      <li><Link to="57">héritage, classes abstraites et interfaces</Link></li>
+      <li><Link to="60">classe scellée</Link></li>
+      <li><Link to="61">extension de classe</Link></li>
+      <li><Link to="62">classe de données, enum</Link></li>
+      <li><Link to="64">singleton, objet compagnon</Link></li>
+      <li><Link to="61">extension de classe</Link></li>
+      <li><Link to="67">fonctions de portée</Link></li>
+      <li><Link to="75">packages et modules</Link></li>
     </ol>
   </div>
 </div>
@@ -1924,23 +1924,23 @@ Name: Charlie, Age: 31, City: San Francisco
   <div class="agenda-left">
     <p>• Le langage Kotlin</p>
     <ol>
-      <li>Kotlin et Jetbrains</li>
-      <li>Variables et types</li>
-      <li>Tableaux et Collections</li>
-      <li>Programmation Itérative</li>
-      <li>Programmation Fonctionnelle</li>
-      <li>Programmation Objet</li>
-      <li class="active">Programmation Générique</li>
-      <li>Programmation Asynchrone</li>
+      <li><Link to="2">Kotlin et Jetbrains</Link></li>
+      <li><Link to="6">Variables et types</Link></li>
+      <li><Link to="15">Tableaux et Collections</Link></li>
+      <li><Link to="28">Programmation Itérative</Link></li>
+      <li><Link to="33">Programmation Fonctionnelle</Link></li>
+      <li><Link to="50">Programmation Objet</Link></li>
+      <li class="active"><Link to="76">Programmation Générique</Link></li>
+      <li><Link to="84">Programmation Asynchrone</Link></li>
     </ol>
   </div>
   <div class="agenda-right">
     <h3>7. Programmation Générique</h3>
     <ol>
-      <li>Généricité</li>
-      <li>Classes génériques</li>
-      <li>Fonctions génériques</li>
-      <li>Interfaces génériques</li>
+      <li><Link to="77">Généricité</Link></li>
+      <li><Link to="80">Classes génériques</Link></li>
+      <li><Link to="82">Fonctions génériques</Link></li>
+      <li><Link to="83">Interfaces génériques</Link></li>
     </ol>
   </div>
 </div>
@@ -2096,23 +2096,23 @@ class BoiteInt : Boite<Int> {
   <div class="agenda-left">
     <p>• Le langage Kotlin</p>
     <ol>
-      <li>Kotlin et Jetbrains</li>
-      <li>Variables et types</li>
-      <li>Tableaux et Collections</li>
-      <li>Programmation Itérative</li>
-      <li>Programmation Fonctionnelle</li>
-      <li>Programmation Objet</li>
-      <li>Programmation Générique</li>
-      <li class="active">Programmation Asynchrone</li>
+      <li><Link to="2">Kotlin et Jetbrains</Link></li>
+      <li><Link to="6">Variables et types</Link></li>
+      <li><Link to="15">Tableaux et Collections</Link></li>
+      <li><Link to="28">Programmation Itérative</Link></li>
+      <li><Link to="33">Programmation Fonctionnelle</Link></li>
+      <li><Link to="50">Programmation Objet</Link></li>
+      <li><Link to="76">Programmation Générique</Link></li>
+      <li class="active"><Link to="84">Programmation Asynchrone</Link></li>
     </ol>
   </div>
   <div class="agenda-right">
     <h3>8. Programmation Asynchrone</h3>
     <ol>
-      <li>Principes</li>
-      <li>Coroutines</li>
-      <li>Channels</li>
-      <li>Flows</li>
+      <li><Link to="85">Principes</Link></li>
+      <li><Link to="87">Coroutines</Link></li>
+      <li><Link to="99">Channels</Link></li>
+      <li><Link to="103">Flows</Link></li>
     </ol>
   </div>
 </div>

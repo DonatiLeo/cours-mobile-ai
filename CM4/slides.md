@@ -39,9 +39,9 @@ class: cover-slide
 <div class="agenda-single">
   <p>• KMP</p>
   <ol>
-    <li class="active">Kotlin Multiplatform</li>
-    <li>Compose Multiplatform</li>
-    <li>Exemples</li>
+    <li class="active"><Link to="3">Kotlin Multiplatform</Link></li>
+    <li><Link to="17">Compose Multiplatform</Link></li>
+    <li><Link to="25">Exemples</Link></li>
   </ol>
 </div>
 
@@ -283,9 +283,9 @@ Source : <a href="https://kotlinlang.org/docs/multiplatform/cross-platform-mobil
 <div class="agenda-single">
   <p>• Partie IV : KMP</p>
   <ol>
-    <li>Présentation</li>
-    <li class="active">Compose Multiplatform</li>
-    <li>Exemples</li>
+    <li><Link to="3">Présentation</Link></li>
+    <li class="active"><Link to="17">Compose Multiplatform</Link></li>
+    <li><Link to="25">Exemples</Link></li>
   </ol>
 </div>
 
@@ -387,9 +387,9 @@ Source : <a href="https://kotlinlang.org/docs/multiplatform/cross-platform-mobil
 <div class="agenda-single">
   <p>• Partie IV : KMP</p>
   <ol>
-    <li>Présentation</li>
-    <li>Compose Multiplatform</li>
-    <li class="active">Exemples</li>
+    <li><Link to="3">Présentation</Link></li>
+    <li><Link to="17">Compose Multiplatform</Link></li>
+    <li class="active"><Link to="25">Exemples</Link></li>
   </ol>
 </div>
 
