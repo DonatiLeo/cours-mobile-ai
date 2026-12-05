@@ -1,4 +1,5 @@
 ---
+favicon: ./assets/favicon.svg
 theme: default
 title: Programmation Mobile et IA — Kotlin Multiplatform
 titleTemplate: '%s — MIAGE Nice'

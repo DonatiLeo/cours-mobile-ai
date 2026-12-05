@@ -1,4 +1,5 @@
 ---
+favicon: ./assets/favicon.svg
 theme: default
 title: Programmation Mobile et IA — Android Moderne
 titleTemplate: '%s — MIAGE Nice'

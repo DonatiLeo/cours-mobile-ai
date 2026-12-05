@@ -1,4 +1,5 @@
 ---
+favicon: ./assets/favicon.svg
 theme: default
 title: QCM 1 — Le Langage Kotlin
 titleTemplate: '%s — MIAGE Nice'

@@ -1,4 +1,5 @@
 ---
+favicon: ./assets/favicon.svg
 theme: default
 title: QCM 2 — Android Moderne
 titleTemplate: '%s — MIAGE Nice'
