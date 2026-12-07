@@ -44,11 +44,11 @@ class: cover-slide
     <ol>
       <li class="active"><Link to="2">Kotlin et Jetbrains</Link></li>
       <li><Link to="6">Variables et types</Link></li>
-      <li><Link to="15">Tableaux et Collections</Link></li>
-      <li><Link to="28">Programmation Itérative</Link></li>
-      <li><Link to="33">Programmation Fonctionnelle</Link></li>
-      <li><Link to="50">Programmation Objet</Link></li>
-      <li><Link to="84">Programmation Asynchrone</Link></li>
+      <li><Link to="16">Tableaux et Collections</Link></li>
+      <li><Link to="29">Programmation Itérative</Link></li>
+      <li><Link to="35">Programmation Fonctionnelle</Link></li>
+      <li><Link to="52">Programmation Objet</Link></li>
+      <li><Link to="90">Programmation Asynchrone</Link></li>
     </ol>
   </div>
   <div class="agenda-right">
@@ -110,11 +110,11 @@ java -jar helloWorld.jar
     <ol>
       <li><Link to="2">Kotlin et Jetbrains</Link></li>
       <li class="active"><Link to="6">Variables</Link></li>
-      <li><Link to="15">Tableaux et Collections</Link></li>
-      <li><Link to="28">Programmation Itérative</Link></li>
-      <li><Link to="33">Programmation Fonctionnelle</Link></li>
-      <li><Link to="50">Programmation Objet</Link></li>
-      <li><Link to="84">Programmation Asynchrone</Link></li>
+      <li><Link to="16">Tableaux et Collections</Link></li>
+      <li><Link to="29">Programmation Itérative</Link></li>
+      <li><Link to="35">Programmation Fonctionnelle</Link></li>
+      <li><Link to="52">Programmation Objet</Link></li>
+      <li><Link to="90">Programmation Asynchrone</Link></li>
     </ol>
   </div>
   <div class="agenda-right">
@@ -313,7 +313,7 @@ println(prenom)
 <div class="code-sm">
 
 ```kotlin
-var nomClient: String? = "Leo Donati"
+val nomClient: String? = "Leo Donati"
 val len = nomClient!!.length
 // len est de type Int et vaut 10
 // val len = nomClient.length pas accepté à cause de la Null Safety
@@ -350,6 +350,34 @@ print(prenom)
 
 ---
 
+# Smart Casts et vérification de type
+
+<div class="ppt-cols-wide-code">
+<div>
+
+- **`is` / `!is`** vérifie le type à l’exécution
+- **Smart Cast** : après un test `is` (ou `!= null`), le compilateur convertit automatiquement la variable sans cast explicite
+- **`as?`** effectue un cast sûr qui renvoie `null` en cas d’échec (contrairement à `as` qui lève une `ClassCastException`)
+
+</div>
+<div class="code-sm">
+
+```kotlin
+fun afficherLongueur(obj: Any?) {
+    if (obj is String) {
+        // Smart cast automatique en String !
+        println("Longueur : ${obj.length}")
+    }
+    val nombre: Int? = obj as? Int
+    println(nombre ?: "Pas un entier")
+}
+```
+
+</div>
+</div>
+
+---
+
 # Développement Mobile et IA
 
 <div class="agenda-grid">
@@ -358,21 +386,21 @@ print(prenom)
     <ol>
       <li><Link to="2">Kotlin et Jetbrains</Link></li>
       <li><Link to="6">Variables et types</Link></li>
-      <li class="active"><Link to="15">Tableaux et Collections</Link></li>
-      <li><Link to="28">Programmation Itérative</Link></li>
-      <li><Link to="33">Programmation Fonctionnelle</Link></li>
-      <li><Link to="50">Programmation Objet</Link></li>
-      <li><Link to="84">Programmation Asynchrone</Link></li>
+      <li class="active"><Link to="16">Tableaux et Collections</Link></li>
+      <li><Link to="29">Programmation Itérative</Link></li>
+      <li><Link to="35">Programmation Fonctionnelle</Link></li>
+      <li><Link to="52">Programmation Objet</Link></li>
+      <li><Link to="90">Programmation Asynchrone</Link></li>
     </ol>
   </div>
   <div class="agenda-right">
     <h3>3. Tableaux et Collections</h3>
     <ol>
-      <li><Link to="16">Tableaux : Arrays</Link></li>
-      <li><Link to="19">Collections : List, Set et Map</Link></li>
-      <li><Link to="25">Pair</Link></li>
-      <li><Link to="26">Range</Link></li>
-      <li><Link to="27">Séquences</Link></li>
+      <li><Link to="17">Tableaux : Arrays</Link></li>
+      <li><Link to="20">Collections : List, Set et Map</Link></li>
+      <li><Link to="26">Pair</Link></li>
+      <li><Link to="27">Range</Link></li>
+      <li><Link to="28">Séquences</Link></li>
     </ol>
   </div>
 </div>
@@ -614,20 +642,20 @@ for (i in exRange)
     <ol>
       <li><Link to="2">Kotlin et Jetbrains</Link></li>
       <li><Link to="6">Variables et types</Link></li>
-      <li><Link to="15">Tableaux et Collections</Link></li>
-      <li class="active"><Link to="28">Programmation Itérative</Link></li>
-      <li><Link to="33">Programmation Fonctionnelle</Link></li>
-      <li><Link to="50">Programmation Objet</Link></li>
-      <li><Link to="84">Programmation Asynchrone</Link></li>
+      <li><Link to="16">Tableaux et Collections</Link></li>
+      <li class="active"><Link to="29">Programmation Itérative</Link></li>
+      <li><Link to="35">Programmation Fonctionnelle</Link></li>
+      <li><Link to="52">Programmation Objet</Link></li>
+      <li><Link to="90">Programmation Asynchrone</Link></li>
     </ol>
   </div>
   <div class="agenda-right">
     <h3>4. Programmation Itérative</h3>
     <ol>
-      <li><Link to="29">if</Link></li>
-      <li><Link to="30">when</Link></li>
-      <li><Link to="31">for</Link></li>
-      <li><Link to="32">repeat</Link></li>
+      <li><Link to="30">if</Link></li>
+      <li><Link to="31">when</Link></li>
+      <li><Link to="32">for</Link></li>
+      <li><Link to="33">repeat</Link></li>
     </ol>
   </div>
 </div>
@@ -759,6 +787,33 @@ repeat(3) {
 
 ---
 
+# Exceptions : `try/catch` et `Result`
+
+<div class="ppt-cols-wide-code">
+<div>
+
+- En Kotlin, `try / catch` est une **expression** qui peut renvoyer une valeur (pas d’exceptions vérifiées comme en Java)
+- **`runCatching { ... }`** encapsule le résultat dans un `Result<T>` (succès ou échec), très utilisé pour les appels réseau ou l’I/O
+
+</div>
+<div class="code-xs">
+
+```kotlin
+val port: Int = try {
+    "8080".toInt()
+} catch (e: NumberFormatException) {
+    80
+}
+
+val resultat: Result<Int> = runCatching { "abc".toInt() }
+val valeur = resultat.getOrElse { 0 }
+```
+
+</div>
+</div>
+
+---
+
 # Développement Mobile et IA
 
 <div class="agenda-grid">
@@ -767,20 +822,20 @@ repeat(3) {
     <ol>
       <li><Link to="2">Kotlin et Jetbrains</Link></li>
       <li><Link to="6">Variables et types</Link></li>
-      <li><Link to="15">Tableaux et Collections</Link></li>
-      <li><Link to="28">Programmation Itérative</Link></li>
-      <li class="active"><Link to="33">Programmation Fonctionnelle</Link></li>
-      <li><Link to="50">Programmation Objet</Link></li>
-      <li><Link to="84">Programmation Asynchrone</Link></li>
+      <li><Link to="16">Tableaux et Collections</Link></li>
+      <li><Link to="29">Programmation Itérative</Link></li>
+      <li class="active"><Link to="35">Programmation Fonctionnelle</Link></li>
+      <li><Link to="52">Programmation Objet</Link></li>
+      <li><Link to="90">Programmation Asynchrone</Link></li>
     </ol>
   </div>
   <div class="agenda-right">
     <h3>5. Programmation Fonctionnelle</h3>
     <ol>
-      <li><Link to="34">définition d’une fonction</Link></li>
-      <li><Link to="37">expression lambda</Link></li>
-      <li><Link to="39">fonctions de niveau supérieur (HOF)</Link></li>
-      <li><Link to="41">lambda et collections</Link></li>
+      <li><Link to="36">définition d’une fonction</Link></li>
+      <li><Link to="39">expression lambda</Link></li>
+      <li><Link to="41">fonctions de niveau supérieur (HOF)</Link></li>
+      <li><Link to="43">lambda et collections</Link></li>
     </ol>
   </div>
 </div>
@@ -1178,26 +1233,26 @@ println("Moyenne = $moyenne et écart-type = $ecartType")
     <ol>
       <li><Link to="2">Kotlin et Jetbrains</Link></li>
       <li><Link to="6">Variables et types</Link></li>
-      <li><Link to="15">Tableaux et Collections</Link></li>
-      <li><Link to="28">Programmation Itérative</Link></li>
-      <li><Link to="33">Programmation Fonctionnelle</Link></li>
-      <li class="active"><Link to="50">Programmation Objet</Link></li>
-      <li><Link to="84">Programmation Asynchrone</Link></li>
+      <li><Link to="16">Tableaux et Collections</Link></li>
+      <li><Link to="29">Programmation Itérative</Link></li>
+      <li><Link to="35">Programmation Fonctionnelle</Link></li>
+      <li class="active"><Link to="52">Programmation Objet</Link></li>
+      <li><Link to="90">Programmation Asynchrone</Link></li>
     </ol>
   </div>
   <div class="agenda-right text-[0.92rem]">
     <h3>6. Programmation Objet</h3>
     <ol>
-      <li><Link to="51">classes et objets</Link></li>
-      <li><Link to="54">constructeurs</Link></li>
-      <li><Link to="57">héritage, classes abstraites et interfaces</Link></li>
-      <li><Link to="60">classe scellée</Link></li>
-      <li><Link to="61">extension de classe</Link></li>
-      <li><Link to="62">classe de données, enum</Link></li>
-      <li><Link to="64">singleton, objet compagnon</Link></li>
-      <li><Link to="61">extension de classe</Link></li>
-      <li><Link to="67">fonctions de portée</Link></li>
-      <li><Link to="75">packages et modules</Link></li>
+      <li><Link to="53">classes et objets</Link></li>
+      <li><Link to="56">constructeurs</Link></li>
+      <li><Link to="59">héritage, classes abstraites et interfaces</Link></li>
+      <li><Link to="62">classe scellée</Link></li>
+      <li><Link to="63">extension de classe</Link></li>
+      <li><Link to="64">classe de données, enum</Link></li>
+      <li><Link to="67">singleton, objet compagnon</Link></li>
+      <li><Link to="63">extension de classe</Link></li>
+      <li><Link to="72">fonctions de portée</Link></li>
+      <li><Link to="80">packages et modules</Link></li>
     </ol>
   </div>
 </div>
@@ -1346,18 +1401,16 @@ val c3 = Circle(diameter = 4)  // Area: 12.566370614359172 in diameter construct
 <div v-click="1">
 
 ```kotlin
+import kotlin.math.sqrt
+
 class Rectangle(var width: Double, var height: Double) {
     var color: String = "white"
     val isSquare: Boolean
-        get() {
-            return width == height
-        }
+        get() = width == height
     var area: Double
-        get() {
-            return width * height
-        }
+        get() = width * height
         set(value) {
-            val ratio = Math.sqrt(value.toDouble() / area)
+            val ratio = sqrt(value / area)
             width *= ratio
             height *= ratio
         }
@@ -1370,8 +1423,8 @@ class Rectangle(var width: Double, var height: Double) {
 ```kotlin
 val r = Rectangle(10.0, 20.0)
 println(r.isSquare) // => false
-println(r.area) // => 200
-r.area = 300
+println(r.area) // => 200.0
+r.area = 300.0
 println(r.width) // => 12.24744871391589
 println(r.height) // => 24.49489742783178
 r.color = "blue"
@@ -1432,11 +1485,34 @@ class B(val a: Int, val b: String) : A(a)
 
 ---
 
-# Classes scellées
+# Classes et interfaces scellées (`sealed`)
 
-- Une classe <span class="ppt-red">sealed</span> est une classe dont on ne peut pas créer d’instance (comme une classe abstraite) ET les classes filles qui en héritent <span class="ppt-red">doivent être obligatoirement dans le même fichier</span>.
-- En dehors de ce fichier il est impossible de créer de classe qui hérite de la classe `sealed`.
-- Objectif : on limite au maximum l’héritabilité.
+<div class="ppt-cols-wide-code">
+<div class="text-[0.95rem]">
+
+- Une hiérarchie `sealed` (`sealed class` ou `sealed interface`) restreint les sous-types connus à la compilation (**même package et même module**)
+- Combinée à `when`, elle garantit l’**exhaustivité** sans avoir besoin de branche `else`
+- Très utilisée en Android/Compose pour modéliser un `UiState` ou des routes typées
+
+</div>
+<div class="code-xs">
+
+```kotlin
+sealed interface UiState {
+    data object Loading : UiState
+    data class Success(val items: List<String>) : UiState
+    data class Error(val message: String) : UiState
+}
+
+fun render(state: UiState) = when (state) {
+    UiState.Loading -> "Chargement..."
+    is UiState.Success -> "${state.items.size} éléments"
+    is UiState.Error -> "Erreur : ${state.message}"
+}
+```
+
+</div>
+</div>
 
 ---
 
@@ -1504,6 +1580,34 @@ println(p1 == p2) // => false
 
 ---
 
+# Déstructuration
+
+<div class="ppt-cols-wide-code">
+<div>
+
+- Les `data class`, `Pair`, `Triple` et entrées de `Map` peuvent être **déstructurées** en plusieurs variables via les fonctions `componentN()` générées automatiquement
+- Utile dans les affectations et les boucles `for`
+
+</div>
+<div class="code-sm">
+
+```kotlin
+data class Person(val name: String, val age: Int)
+
+val (nom, age) = Person("Alice", 29)
+println("$nom a $age ans")
+
+val scores = mapOf("Alice" to 18, "Bob" to 15)
+for ((etudiant, note) in scores) {
+    println("$etudiant : $note/20")
+}
+```
+
+</div>
+</div>
+
+---
+
 # Enum
 
 <div class="ppt-cols-wide-code">
@@ -1564,6 +1668,36 @@ println(Calculator.add(2,4)) // => 6
 
 ---
 
+# `data object` et `value class`
+
+<div class="ppt-cols-equal code-xs">
+<div>
+
+- **`data object`** (Kotlin 1.9+) : génère `toString()`, `equals()` et `hashCode()` propres pour un singleton (idéal dans un `sealed interface`)
+
+```kotlin
+data object EmptyState
+
+println(EmptyState) // => EmptyState
+```
+
+</div>
+<div>
+
+- **`@JvmInline value class`** : enveloppe fortement typée autour d’une valeur unique, sans coût d’allocation à l’exécution
+
+```kotlin
+@JvmInline
+value class UserId(val raw: String)
+
+fun findUser(id: UserId) { /* ... */ }
+```
+
+</div>
+</div>
+
+---
+
 # Objet compagnon
 
 <div class="ppt-cols-wide-code">
@@ -1587,6 +1721,37 @@ class PhysicsSystem {
     }
 }
 println(PhysicsSystem.gravity) // => 9.8
+```
+
+</div>
+</div>
+
+---
+
+# Délégation (`by`)
+
+<div class="ppt-cols-wide-code">
+<div>
+
+- Le mot-clé **`by`** délègue l’implémentation d’une propriété ou d’une interface à un autre objet
+- Très utilisé dans Jetpack Compose et Android (`by lazy`, `by remember`, `by viewModels()`)
+
+</div>
+<div class="code-xs">
+
+```kotlin
+// Initialisation paresseuse (calculée une seule fois au 1er accès)
+val config: String by lazy {
+    println("Chargement...")
+    "Production"
+}
+
+// Délégation d'interface sans code répétitif
+interface Logger { fun log(msg: String) }
+class ConsoleLogger : Logger {
+    override fun log(msg: String) = println(msg)
+}
+class Service(logger: Logger) : Logger by logger
 ```
 
 </div>
@@ -1927,21 +2092,21 @@ Name: Charlie, Age: 31, City: San Francisco
     <ol>
       <li><Link to="2">Kotlin et Jetbrains</Link></li>
       <li><Link to="6">Variables et types</Link></li>
-      <li><Link to="15">Tableaux et Collections</Link></li>
-      <li><Link to="28">Programmation Itérative</Link></li>
-      <li><Link to="33">Programmation Fonctionnelle</Link></li>
-      <li><Link to="50">Programmation Objet</Link></li>
-      <li class="active"><Link to="76">Programmation Générique</Link></li>
-      <li><Link to="84">Programmation Asynchrone</Link></li>
+      <li><Link to="16">Tableaux et Collections</Link></li>
+      <li><Link to="29">Programmation Itérative</Link></li>
+      <li><Link to="35">Programmation Fonctionnelle</Link></li>
+      <li><Link to="52">Programmation Objet</Link></li>
+      <li class="active"><Link to="81">Programmation Générique</Link></li>
+      <li><Link to="90">Programmation Asynchrone</Link></li>
     </ol>
   </div>
   <div class="agenda-right">
     <h3>7. Programmation Générique</h3>
     <ol>
-      <li><Link to="77">Généricité</Link></li>
-      <li><Link to="80">Classes génériques</Link></li>
-      <li><Link to="82">Fonctions génériques</Link></li>
-      <li><Link to="83">Interfaces génériques</Link></li>
+      <li><Link to="82">Généricité</Link></li>
+      <li><Link to="85">Classes génériques</Link></li>
+      <li><Link to="87">Fonctions génériques</Link></li>
+      <li><Link to="88">Interfaces génériques</Link></li>
     </ol>
   </div>
 </div>
@@ -1955,7 +2120,7 @@ Name: Charlie, Age: 31, City: San Francisco
 - Exemple de type générique :
   - `List<T>`
   - `T` peut être `Int`, ou `Double` ou `String` ou n’importe quoi d’autre
-- Même fonctionnement en Kotlin qu’en Java
+- Comme en Java, avec en plus la **variance au site de déclaration** (`in` / `out`) et les paramètres **`reified`**
 
 ---
 
@@ -1998,7 +2163,7 @@ Ainsi on pourra utiliser sur le type paramètre les méthodes et propriétés d�
 <div class="max-w-195 mx-auto code-xs">
 
 ```kotlin
-class Animal(val name)
+open class Animal(val name: String)
 
 class Dog(name: String, val breed: String) : Animal(name)
 
@@ -2091,6 +2256,35 @@ class BoiteInt : Boite<Int> {
 
 ---
 
+# Variance (`out` / `in`) et `reified`
+
+<div class="ppt-cols-equal code-xs">
+<div>
+
+- **`out T`** (covariance) : `T` est uniquement **produit** (renvoyé), ex. `List<out T>`
+- **`in T`** (contravariance) : `T` est uniquement **consommé** (en paramètre), ex. `Comparable<in T>`
+
+```kotlin
+interface Producer<out T> {
+    fun produce(): T
+}
+```
+
+</div>
+<div>
+
+- **`inline` + `reified`** : conserve le type `T` à l’exécution malgré l’effacement de type de la JVM (utilisé par Ktor `body<T>()` et Koin `get<T>()`)
+
+```kotlin
+inline fun <reified T> isType(value: Any): Boolean =
+    value is T
+```
+
+</div>
+</div>
+
+---
+
 # Développement Mobile et IA
 
 <div class="agenda-grid">
@@ -2099,21 +2293,21 @@ class BoiteInt : Boite<Int> {
     <ol>
       <li><Link to="2">Kotlin et Jetbrains</Link></li>
       <li><Link to="6">Variables et types</Link></li>
-      <li><Link to="15">Tableaux et Collections</Link></li>
-      <li><Link to="28">Programmation Itérative</Link></li>
-      <li><Link to="33">Programmation Fonctionnelle</Link></li>
-      <li><Link to="50">Programmation Objet</Link></li>
-      <li><Link to="76">Programmation Générique</Link></li>
-      <li class="active"><Link to="84">Programmation Asynchrone</Link></li>
+      <li><Link to="16">Tableaux et Collections</Link></li>
+      <li><Link to="29">Programmation Itérative</Link></li>
+      <li><Link to="35">Programmation Fonctionnelle</Link></li>
+      <li><Link to="52">Programmation Objet</Link></li>
+      <li><Link to="81">Programmation Générique</Link></li>
+      <li class="active"><Link to="90">Programmation Asynchrone</Link></li>
     </ol>
   </div>
   <div class="agenda-right">
     <h3>8. Programmation Asynchrone</h3>
     <ol>
-      <li><Link to="85">Principes</Link></li>
-      <li><Link to="87">Coroutines</Link></li>
-      <li><Link to="99">Channels</Link></li>
-      <li><Link to="103">Flows</Link></li>
+      <li><Link to="91">Principes</Link></li>
+      <li><Link to="93">Coroutines</Link></li>
+      <li><Link to="105">Channels</Link></li>
+      <li><Link to="109">Flows</Link></li>
     </ol>
   </div>
 </div>
@@ -2638,3 +2832,38 @@ Reçu 3
   - `state.update { it + 1 }`
 - Observation (dans n’importe quelle coroutine)
   - `state.collect { value -> .. on indique ce qu’il faut faire … }`
+
+---
+
+# `SharedFlow` et erreurs en coroutines
+
+<div class="ppt-cols-equal">
+<div>
+
+- **`SharedFlow`** vs **`StateFlow`** :
+  - `StateFlow` garde toujours la **dernière valeur** (état de l’UI)
+  - `SharedFlow` diffuse des **événements ponctuels** (navigation, *snackbar*) sans valeur initiale
+- **Annulation & exceptions** :
+  - Dans un `try/catch` en coroutine, ne jamais avaler `CancellationException` (la relancer pour préserver l’annulation structurée)
+
+</div>
+<div class="code-xs">
+
+```kotlin
+val events = MutableSharedFlow<String>()
+
+suspend fun sendEvent(msg: String) {
+    events.emit(msg)
+}
+
+suspend fun safeCall() = try {
+    // appel réseau...
+} catch (e: CancellationException) {
+    throw e // toujours propager l'annulation !
+} catch (e: Exception) {
+    println("Erreur : ${e.message}")
+}
+```
+
+</div>
+</div>
