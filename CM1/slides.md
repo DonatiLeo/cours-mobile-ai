@@ -125,6 +125,7 @@ java -jar helloWorld.jar
       <li><Link to="7">Mutabilité/Immuabilité</Link></li>
       <li><Link to="8">Typage statique</Link></li>
       <li><Link to="12">Nullabilité et opérateurs null-safe</Link></li>
+      <li><Link to="15">Smart Casts</Link></li>
     </ol>
   </div>
 </div>
@@ -276,11 +277,13 @@ println("la longueur de chaine est ${chaine.length}")
 
 - **Null safety**
   - Par défaut dans Kotlin une variable ne peut pas être `null`
-  - On peut spécifier qu’une variable est d’un type nullable
+  - On peut spécifier qu’une variable est d’un type nullable avec `Type?`
   - On peut tester pour `null` avec le *Elvis Operator*
   - On peut gérer des appels de fonctions qui renvoient `null` de façon sûre
-    - Avec `?.`
-    - Avec `!!`
+    - Avec `?.` : *safe call operator*  
+    - Avec `!!` : *not-null assertion operator*
+
+L'**opérateur d'appel sûr** renvoie forcément un type nullable.
 
 </div>
 <div class="code-sm">
@@ -297,6 +300,7 @@ println(prenom)
 ```
 
 </div>
+
 </div>
 
 ---
@@ -306,7 +310,7 @@ println(prenom)
 <div class="ppt-cols-wide-code">
 <div>
 
-- On utilise `!!` sur un type nullable ou une méthode qui peut renvoyer `null` lorsqu’on est <span class="ppt-red">sûrs que null ne peut pas arriver</span> !
+- On utilise **l'opérateur d'assertion non nulle** sur un type nullable ou une méthode qui peut renvoyer `null` lorsqu’on est <span class="ppt-red">sûrs que null ne peut pas arriver</span> !
 - Risque :
   - En cas de `null` il y a une exception de type `NullPointerException` qui est levée
   - Réservé à des cas exceptionnels
@@ -660,6 +664,7 @@ for (i in exRange)
       <li><Link to="31">when</Link></li>
       <li><Link to="32">for</Link></li>
       <li><Link to="33">repeat</Link></li>
+      <li><Link to="34">Exceptions</Link></li>
     </ol>
   </div>
 </div>
