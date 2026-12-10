@@ -48,6 +48,7 @@ class: cover-slide
       <li><Link to="29">Programmation Itérative</Link></li>
       <li><Link to="35">Programmation Fonctionnelle</Link></li>
       <li><Link to="52">Programmation Objet</Link></li>
+      <li><Link to="81">Programmation Générique</Link></li>
       <li><Link to="90">Programmation Asynchrone</Link></li>
     </ol>
   </div>
@@ -114,6 +115,7 @@ java -jar helloWorld.jar
       <li><Link to="29">Programmation Itérative</Link></li>
       <li><Link to="35">Programmation Fonctionnelle</Link></li>
       <li><Link to="52">Programmation Objet</Link></li>
+      <li><Link to="81">Programmation Générique</Link></li>
       <li><Link to="90">Programmation Asynchrone</Link></li>
     </ol>
   </div>
@@ -390,6 +392,7 @@ fun afficherLongueur(obj: Any?) {
       <li><Link to="29">Programmation Itérative</Link></li>
       <li><Link to="35">Programmation Fonctionnelle</Link></li>
       <li><Link to="52">Programmation Objet</Link></li>
+      <li><Link to="81">Programmation Générique</Link></li>
       <li><Link to="90">Programmation Asynchrone</Link></li>
     </ol>
   </div>
@@ -646,6 +649,7 @@ for (i in exRange)
       <li class="active"><Link to="29">Programmation Itérative</Link></li>
       <li><Link to="35">Programmation Fonctionnelle</Link></li>
       <li><Link to="52">Programmation Objet</Link></li>
+      <li><Link to="81">Programmation Générique</Link></li>
       <li><Link to="90">Programmation Asynchrone</Link></li>
     </ol>
   </div>
@@ -826,6 +830,7 @@ val valeur = resultat.getOrElse { 0 }
       <li><Link to="29">Programmation Itérative</Link></li>
       <li class="active"><Link to="35">Programmation Fonctionnelle</Link></li>
       <li><Link to="52">Programmation Objet</Link></li>
+      <li><Link to="81">Programmation Générique</Link></li>
       <li><Link to="90">Programmation Asynchrone</Link></li>
     </ol>
   </div>
@@ -1237,6 +1242,7 @@ println("Moyenne = $moyenne et écart-type = $ecartType")
       <li><Link to="29">Programmation Itérative</Link></li>
       <li><Link to="35">Programmation Fonctionnelle</Link></li>
       <li class="active"><Link to="52">Programmation Objet</Link></li>
+      <li><Link to="81">Programmation Générique</Link></li>
       <li><Link to="90">Programmation Asynchrone</Link></li>
     </ol>
   </div>
