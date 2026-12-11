@@ -451,6 +451,7 @@ fun afficherLongueur(obj: Any?) {
 ```kotlin
 val tableau = arrayOf("Julien", 34, 3.14)
 println(java.util.Arrays.toString(tableau))
+tableau[0] = -1
 //le type de tableau est Array<Any>
 val personnes: Array<String> = arrayOf("Leo", "Marc")
 personnes[0] = "Emma"
@@ -543,6 +544,16 @@ print(etudiants)
   - Des collections non ordonnées d’objets qui ne peuvent apparaître qu’en un seul exemplaire : `val A = setOf(1, 2, 3, 1, 1)`
   - Le type `Set` est immuable mais il existe la version `MutableSet`
   - Les opérations ensemblistes sont implémentées
+
+<div class="max-w-165 mx-auto mt-3">
+
+```kotlin
+val petits_entiers = mutableSetOf(1, 2, 3, 1, 1)
+println(petits_entiers.size)
+//3
+```
+
+</div>
 
 ---
 
@@ -1366,7 +1377,9 @@ class Personne(
 }
 
 val p = Personne("Doe", "John", 30)
-p.print() // => John Doe, 30 ans
+//Création de la personne Doe John
+p.print() 
+// => John Doe, 30 ans
 ```
 
 </div>
@@ -1481,20 +1494,65 @@ class B(val a: Int, val b: String) : A(a)
 
 # Interface
 
+<div class="ppt-cols">
+<div>
+
 - **Format :** `interface NameOfInterface { interfaceBody }`
 - Comme en Java
   - Définit le contrat que devront respecter toutes les classes qui implémentent l’interface
   - Contient la signature des méthodes et les noms des propriétés
   - Peut hériter d’autres interfaces
 
+</div>
+<div class="code-sm">
+
+```kotlin
+interface Clickable {
+    val label: String
+    fun click()
+}
+
+class Button(
+    override val label: String
+) : Clickable {
+    override fun click() {
+        println("Clic sur $label")
+    }
+}
+```
+
+</div>
+</div>
+
+
 ---
 
 # Classes abstraites
+
+<div class="ppt-cols">
+<div>
 
 - Doivent avoir le mot-clé **abstract**
 - Alors on ne pourra pas créer d’instances de cette classe
 - Le mot-clé **open** est inutile car on devra forcément subclasser cette classe
 - Les méthodes et propriétés marquées **abstract** devront obligatoirement être redéfinies avec **override**
+
+</div>
+<div class="code-sm">
+
+```kotlin
+abstract class Animal(val name: String) {
+    abstract fun sound(): String
+    fun greet() = "$name dit ${sound()}"
+}
+
+class Dog(name: String) : Animal(name) {
+    override fun sound() = "Ouaf"
+}
+```
+
+</div>
+</div>
 
 ---
 
