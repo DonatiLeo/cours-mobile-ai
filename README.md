@@ -4,6 +4,7 @@ Portail regroupant les quatre supports de cours **Slidev** du module *Programmat
 
 | Chapitre | Dossier | Contenu |
 | :--- | :--- | :--- |
+| CM 0 | `CM0/` | Présentation du Cours |
 | CM 1 | `CM1/` | Le Langage Kotlin |
 | CM 2 | `CM2/` | Android Moderne |
 | CM 3 | `CM3/` | Kotlin et IA |

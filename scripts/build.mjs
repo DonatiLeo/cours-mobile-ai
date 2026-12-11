@@ -24,7 +24,7 @@ fs.writeFileSync(path.join(distDir, '.nojekyll'), '')
 
 // 2. Build each chapter and QCM into dist/
 const slidevBin = path.join(rootDir, 'node_modules', '.bin', 'slidev')
-const chapters = ['CM1', 'CM2', 'CM3', 'CM4', 'QCM1', 'QCM2', 'QCM3']
+const chapters = ['CM0', 'CM1', 'CM2', 'CM3', 'CM4', 'QCM1', 'QCM2', 'QCM3']
 
 for (const chapter of chapters) {
   const chapterDir = path.join(rootDir, chapter)

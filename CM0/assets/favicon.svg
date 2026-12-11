@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#172554" />
+    </linearGradient>
+    <linearGradient id="kotlinUcaTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00b4d8" />
+      <stop offset="100%" stop-color="#0077b6" />
+    </linearGradient>
+    <linearGradient id="kotlinPurple" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7f52ff" />
+      <stop offset="60%" stop-color="#c711e1" />
+      <stop offset="100%" stop-color="#ff6b6b" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded dark-navy badge -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bgGrad)" stroke="#0099c5" stroke-opacity="0.45" stroke-width="1.5" />
+
+  <!-- Université Côte d'Azur radial dot rosette (top-right / framing accent) -->
+  <g fill="#00a8d6" opacity="0.85">
+    <!-- Inner ring (8 dots around center 44,20) -->
+    <circle cx="44" cy="20" r="2.6" fill="#38bdf8" />
+    <circle cx="44" cy="12" r="1.5" />
+    <circle cx="49.7" cy="14.3" r="1.5" />
+    <circle cx="52" cy="20" r="1.5" />
+    <circle cx="49.7" cy="25.7" r="1.5" />
+    <circle cx="44" cy="28" r="1.5" />
+    <circle cx="38.3" cy="25.7" r="1.5" />
+    <circle cx="36" cy="20" r="1.5" />
+    <circle cx="38.3" cy="14.3" r="1.5" />
+    <!-- Outer ring accents -->
+    <circle cx="44" cy="7.5" r="1.05" opacity="0.7" />
+    <circle cx="52.8" cy="11.2" r="1.05" opacity="0.7" />
+    <circle cx="56.5" cy="20" r="1.05" opacity="0.7" />
+    <circle cx="52.8" cy="28.8" r="1.05" opacity="0.7" />
+    <circle cx="35.2" cy="11.2" r="1.05" opacity="0.7" />
+  </g>
+
+  <!-- Kotlin K-ribbon (with UCA Azure top facet + Kotlin violet/magenta lower facet) -->
+  <polygon points="12,14 34,14 12,37" fill="url(#kotlinUcaTop)" />
+  <polygon points="12,50 32,30 50,50" fill="url(#kotlinPurple)" />
+  <polygon points="12,37 34,14 48,14 30,32 12,50" fill="url(#kotlinPurple)" opacity="0.92" />
+</svg>

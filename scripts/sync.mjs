@@ -10,6 +10,7 @@ const rootDir = path.resolve(__dirname, '..')
  * Can be overridden via CM1_SRC, CM2_SRC, CM3_SRC, CM4_SRC environment variables.
  */
 const chapters = [
+  { id: 'CM0', src: process.env.CM0_SRC || path.resolve(rootDir, '..', 'CM0') },
   { id: 'CM1', src: process.env.CM1_SRC || path.resolve(rootDir, '..', 'CM1') },
   { id: 'CM2', src: process.env.CM2_SRC || path.resolve(rootDir, '..', 'CM2') },
   { id: 'CM3', src: process.env.CM3_SRC || path.resolve(rootDir, '..', 'CM3') },
