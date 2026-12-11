@@ -1492,6 +1492,38 @@ class B(val a: Int, val b: String) : A(a)
 
 ---
 
+# Extensions
+
+- Les extensions permettent d’ajouter des méthodes et des propriétés à une classe dont on n’est pas le propriétaire
+  - Alternative simple à l’héritage qui n’est pas toujours possible
+
+<div class="ppt-cols-equal code-sm mt-2">
+<div v-click="1">
+
+```kotlin
+fun Int.estDivisiblePar(n : Int) = (this % n == 0)
+print(111.estDivisiblePar(3)) // => true
+```
+
+</div>
+<div v-click="2">
+
+```kotlin
+val Int.km : Double
+    get() { return this * 1000.0 }
+val Int.m : Double
+    get() { return this.toDouble() }
+val Int.mm : Double
+    get() { return this * 0.001 }
+val distance = 42.km + 110.m + 55.mm
+print(distance) // => 42110.055
+```
+
+</div>
+</div>
+
+---
+
 # Interface
 
 <div class="ppt-cols">
@@ -1556,62 +1588,30 @@ class Dog(name: String) : Animal(name) {
 
 ---
 
-# Classes et interfaces scellées (`sealed`)
+# Enum
 
 <div class="ppt-cols-wide-code">
-<div class="text-[0.95rem]">
+<div>
 
-- Une hiérarchie `sealed` (`sealed class` ou `sealed interface`) restreint les sous-types connus à la compilation (**même package et même module**)
-- Combinée à `when`, elle garantit l’**exhaustivité** sans avoir besoin de branche `else`
-- Très utilisée en Android/Compose pour modéliser un `UiState` ou des routes typées
+- Comme Java pour définir un type qui ne prend qu’un nombre fini de valeurs spécifiées qui sont constantes
+- **Format :**
+  - `enum class EnumName { NAME1, NAME2, … NAMEn }`
 
 </div>
 <div class="code-xs">
 
 ```kotlin
-sealed interface UiState {
-    data object Loading : UiState
-    data class Success(val items: List<String>) : UiState
-    data class Error(val message: String) : UiState
+enum class Couleur(val r: Int, val g: Int, val b: Int) {
+    ROUGE(255, 0, 0),
+    VERT(0, 255, 0),
+    BLEU(0, 0, 255);
+
+    override fun toString()
+        = String.format("%02X%02X%02X",
+            r, g, b)
 }
-
-fun render(state: UiState) = when (state) {
-    UiState.Loading -> "Chargement..."
-    is UiState.Success -> "${state.items.size} éléments"
-    is UiState.Error -> "Erreur : ${state.message}"
-}
-```
-
-</div>
-</div>
-
----
-
-# Extensions
-
-- Les extensions permettent d’ajouter des méthodes et des propriétés à une classe dont on n’est pas le propriétaire
-  - Alternative simple à l’héritage qui n’est pas toujours possible
-
-<div class="ppt-cols-equal code-sm mt-2">
-<div v-click="1">
-
-```kotlin
-fun Int.estDivisiblePar(n : Int) = (this % n == 0)
-print(111.estDivisiblePar(3)) // => true
-```
-
-</div>
-<div v-click="2">
-
-```kotlin
-val Int.km : Double
-    get() { return this * 1000.0 }
-val Int.m : Double
-    get() { return this.toDouble() }
-val Int.mm : Double
-    get() { return this * 0.001 }
-val distance = 42.km + 110.m + 55.mm
-print(distance) // => 42110.055
+val col = Couleur.ROUGE
+print(col) // => FF0000
 ```
 
 </div>
@@ -1679,37 +1679,6 @@ for ((etudiant, note) in scores) {
 
 ---
 
-# Enum
-
-<div class="ppt-cols-wide-code">
-<div>
-
-- Comme Java pour définir un type qui ne prend qu’un nombre fini de valeurs spécifiées qui sont constantes
-- **Format :**
-  - `enum class EnumName { NAME1, NAME2, … NAMEn }`
-
-</div>
-<div class="code-xs">
-
-```kotlin
-enum class Couleur(val r: Int, val g: Int, val b: Int) {
-    ROUGE(255, 0, 0),
-    VERT(0, 255, 0),
-    BLEU(0, 0, 255);
-
-    override fun toString()
-        = String.format("%02X%02X%02X",
-            r, g, b)
-}
-val col = Couleur.ROUGE
-print(col) // => FF0000
-```
-
-</div>
-</div>
-
----
-
 # Singleton
 
 <div class="ppt-cols">
@@ -1762,6 +1731,37 @@ println(EmptyState) // => EmptyState
 value class UserId(val raw: String)
 
 fun findUser(id: UserId) { /* ... */ }
+```
+
+</div>
+</div>
+
+---
+
+# Classes et interfaces scellées (`sealed`)
+
+<div class="ppt-cols-wide-code">
+<div class="text-[0.95rem]">
+
+- Une hiérarchie `sealed` (`sealed class` ou `sealed interface`) restreint les sous-types connus à la compilation (**même package et même module**)
+- Combinée à `when`, elle garantit l’**exhaustivité** sans avoir besoin de branche `else`
+- Très utilisée en Android/Compose pour modéliser un `UiState` ou des routes typées
+
+</div>
+<div class="code-xs">
+
+```kotlin
+sealed interface UiState {
+    data object Loading : UiState
+    data class Success(val items: List<String>) : UiState
+    data class Error(val message: String) : UiState
+}
+
+fun render(state: UiState) = when (state) {
+    UiState.Loading -> "Chargement..."
+    is UiState.Success -> "${state.items.size} éléments"
+    is UiState.Error -> "Erreur : ${state.message}"
+}
 ```
 
 </div>
