@@ -74,7 +74,7 @@ fun main() {
 }
 ```
 
-```kotlin
+```shell
 kotlinc helloWorld.kt -include-runtime -d helloWorld.jar
 java -jar helloWorld.jar
 ```
@@ -155,9 +155,11 @@ a = 2 * b
 ```kotlin
 var x : Double
 var y = 3.0
-x = 2 *y
+x = 2 * y
 // x et y peuvent changer
 // de valeur mais pas de type
+y = 2.1
+x = 3 * y
 ```
 
 </div>
@@ -181,8 +183,8 @@ x = 2 *y
 ```kotlin
 val s = "Bonjour"
 // le type de s est String
-var b = False
-// le type de b est Boolean
+var b = s[0] == 'B'
+// le type de b est Boolean et vaut True
 ```
 
 </div>
