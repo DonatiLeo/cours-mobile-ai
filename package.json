@@ -5,9 +5,15 @@
   "type": "module",
   "description": "Supports de cours Slidev — Programmation Mobile et IA (M2 MIAGE — Université Côte d'Azur / DS4H)",
   "workspaces": [
+    "packages/*",
+    "CM0",
     "CM1",
     "CM2",
-    "CM3"
+    "CM3",
+    "CM4",
+    "QCM1",
+    "QCM2",
+    "QCM3"
   ],
   "scripts": {
     "sync": "node scripts/sync.mjs",

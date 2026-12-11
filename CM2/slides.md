@@ -1,6 +1,6 @@
 ---
 favicon: ./assets/favicon.svg
-theme: default
+theme: slidev-theme-mobileai
 title: Programmation Mobile et IA — Android Moderne
 titleTemplate: '%s — MIAGE Nice'
 author: Leo Donati

@@ -21,7 +21,7 @@ export default defineConfig({
   },
   server: {
     fs: {
-      allow: [rootDir],
+      allow: [rootDir, resolve(rootDir, '..')],
     },
   },
   slidev: {

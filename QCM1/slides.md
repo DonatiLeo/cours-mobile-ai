@@ -1,6 +1,6 @@
 ---
 favicon: ./assets/favicon.svg
-theme: default
+theme: slidev-theme-mobileai
 title: QCM 1 — Le Langage Kotlin
 titleTemplate: '%s — MIAGE Nice'
 author: Leo Donati

@@ -1,0 +1,14 @@
+{
+  "name": "slidev-theme-mobileai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Thème Slidev partagé — Programmation Mobile et IA (M2 MIAGE — Université Côte d'Azur / DS4H)",
+  "keywords": [
+    "slidev-theme",
+    "slidev"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,6 +1,6 @@
 ---
 favicon: ./assets/favicon.svg
-theme: default
+theme: slidev-theme-mobileai
 title: Développement Mobile et IA — Présentation du Cours
 titleTemplate: '%s — MIAGE Nice'
 author: Leo Donati

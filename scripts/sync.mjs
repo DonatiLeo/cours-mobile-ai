@@ -4,29 +4,21 @@ import { fileURLToPath } from 'node:url'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const rootDir = path.resolve(__dirname, '..')
+const monorepoRoot = path.resolve(rootDir, '..')
 
-/**
- * Default source directories (../CM1, ../CM2, ../CM3, ../CM4 relative to site-github-pages).
- * Can be overridden via CM1_SRC, CM2_SRC, CM3_SRC, CM4_SRC environment variables.
- */
 const chapters = [
-  { id: 'CM0', src: process.env.CM0_SRC || path.resolve(rootDir, '..', 'CM0') },
-  { id: 'CM1', src: process.env.CM1_SRC || path.resolve(rootDir, '..', 'CM1') },
-  { id: 'CM2', src: process.env.CM2_SRC || path.resolve(rootDir, '..', 'CM2') },
-  { id: 'CM3', src: process.env.CM3_SRC || path.resolve(rootDir, '..', 'CM3') },
-  { id: 'CM4', src: process.env.CM4_SRC || path.resolve(rootDir, '..', 'CM4') },
-  { id: 'QCM1', src: process.env.QCM1_SRC || path.resolve(rootDir, '..', 'QCM1') },
-  { id: 'QCM2', src: process.env.QCM2_SRC || path.resolve(rootDir, '..', 'QCM2') },
-  { id: 'QCM3', src: process.env.QCM3_SRC || path.resolve(rootDir, '..', 'QCM3') },
+  { id: 'CM0', src: process.env.CM0_SRC || path.join(monorepoRoot, 'CM0') },
+  { id: 'CM1', src: process.env.CM1_SRC || path.join(monorepoRoot, 'CM1') },
+  { id: 'CM2', src: process.env.CM2_SRC || path.join(monorepoRoot, 'CM2') },
+  { id: 'CM3', src: process.env.CM3_SRC || path.join(monorepoRoot, 'CM3') },
+  { id: 'CM4', src: process.env.CM4_SRC || path.join(monorepoRoot, 'CM4') },
+  { id: 'QCM1', src: process.env.QCM1_SRC || path.join(monorepoRoot, 'QCM1') },
+  { id: 'QCM2', src: process.env.QCM2_SRC || path.join(monorepoRoot, 'QCM2') },
+  { id: 'QCM3', src: process.env.QCM3_SRC || path.join(monorepoRoot, 'QCM3') },
 ]
 
 const ALLOWED_ITEMS = [
   'assets',
-  'components',
-  'composables',
-  'setup',
-  'styles',
-  'global-bottom.vue',
   'package.json',
   'slidev.config.ts',
   'vite.config.ts',
@@ -53,6 +45,21 @@ function enhanceGlobalBottom(vueContent) {
     )
 }
 
+// 1. Sync shared Slidev theme
+const themeSrc = process.env.THEME_SRC || path.join(monorepoRoot, 'packages', 'theme')
+if (!fs.existsSync(themeSrc)) {
+  throw new Error(`Thème partagé introuvable : ${themeSrc}`)
+}
+const themeDest = path.join(rootDir, 'packages', 'theme')
+fs.rmSync(themeDest, { recursive: true, force: true })
+fs.cpSync(themeSrc, themeDest, { recursive: true })
+const gbPath = path.join(themeDest, 'global-bottom.vue')
+if (fs.existsSync(gbPath)) {
+  fs.writeFileSync(gbPath, enhanceGlobalBottom(fs.readFileSync(gbPath, 'utf8')), 'utf8')
+}
+console.log(`✓ Thème partagé synchronisé depuis ${themeSrc}`)
+
+// 2. Sync each deck without speaker notes
 for (const { id, src } of chapters) {
   if (!fs.existsSync(src)) {
     throw new Error(`Dossier source introuvable pour ${id} : ${src}`)
@@ -70,9 +77,6 @@ for (const { id, src } of chapters) {
     if (item === 'slides.md') {
       const raw = fs.readFileSync(srcItem, 'utf8')
       fs.writeFileSync(destItem, stripSpeakerNotes(raw), 'utf8')
-    } else if (item === 'global-bottom.vue') {
-      const raw = fs.readFileSync(srcItem, 'utf8')
-      fs.writeFileSync(destItem, enhanceGlobalBottom(raw), 'utf8')
     } else {
       fs.cpSync(srcItem, destItem, { recursive: true })
     }
@@ -81,11 +85,11 @@ for (const { id, src } of chapters) {
   console.log(`✓ ${id} synchronisé depuis ${src} (notes présentateur retirées)`)
 }
 
-// Copy institutional logos to portal/
+// 3. Copy institutional logos to portal/
 const portalDir = path.join(rootDir, 'portal')
 fs.mkdirSync(portalDir, { recursive: true })
 for (const logo of ['logo-uca-ds4h.png', 'logo-miage-nice.jpg']) {
-  const logoSrc = path.join(rootDir, 'CM1', 'assets', logo)
+  const logoSrc = path.join(themeDest, 'assets', logo)
   if (fs.existsSync(logoSrc)) {
     fs.copyFileSync(logoSrc, path.join(portalDir, logo))
   }
