@@ -19,6 +19,7 @@ fonts:
   mono: JetBrains Mono, Fira Code, Consolas, monospace
   provider: none
 class: cover-slide
+hideInToc: true
 ---
 
 <div class="cover-hero">
@@ -35,33 +36,26 @@ class: cover-slide
 </div>
 
 ---
+title: "Kotlin"
+level: 1
+---
 
 # Développement Mobile et IA
 
 <div class="agenda-grid">
   <div class="agenda-left">
-    <p>• Le langage Kotlin</p>
-    <ol>
-      <li class="active"><Link to="2">Kotlin et Jetbrains</Link></li>
-      <li><Link to="6">Variables et types</Link></li>
-      <li><Link to="16">Tableaux et Collections</Link></li>
-      <li><Link to="29">Programmation Itérative</Link></li>
-      <li><Link to="35">Programmation Fonctionnelle</Link></li>
-      <li><Link to="52">Programmation Objet</Link></li>
-      <li><Link to="81">Programmation Générique</Link></li>
-      <li><Link to="90">Programmation Asynchrone</Link></li>
-    </ol>
+    <p>Chapitre 1 : Le langage Kotlin</p>
+    <Toc maxDepth="1" />
   </div>
-  <div class="agenda-right">
-    <h3>1. Kotlin et Jetbrains</h3>
-    <ol>
-      <li><Link to="3">Hello World</Link></li>
-      <li><Link to="4">Kotlin Notebook</Link></li>
-      <li><Link to="5">Kotlin playground</Link></li>
-    </ol>
+  <div class="agenda-right" style="--chapter: '1.'">
+    <h3>1. Kotlin</h3>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
   </div>
 </div>
 
+---
+title: "Hello World"
+level: 2
 ---
 
 # Hello World en Kotlin
@@ -82,6 +76,9 @@ java -jar helloWorld.jar
 </div>
 
 ---
+title: "Kotlin Notebook"
+level: 2
+---
 
 # Kotlin notebook
 
@@ -89,6 +86,9 @@ java -jar helloWorld.jar
   <img src="./assets/kotlin-notebook.png" alt="Kotlin Notebook dans IntelliJ IDEA" class="ppt-img-card !max-h-92" />
 </div>
 
+---
+title: "Kotlin playground"
+level: 2
 ---
 
 # Playground kotlin dans le navigateur
@@ -102,34 +102,26 @@ java -jar helloWorld.jar
 </div>
 
 ---
+title: "Variables et types"
+level: 1
+---
 
 # Développement Mobile et IA
 
 <div class="agenda-grid">
   <div class="agenda-left">
-    <p>• Le langage Kotlin</p>
-    <ol>
-      <li><Link to="2">Kotlin et Jetbrains</Link></li>
-      <li class="active"><Link to="6">Variables</Link></li>
-      <li><Link to="16">Tableaux et Collections</Link></li>
-      <li><Link to="29">Programmation Itérative</Link></li>
-      <li><Link to="35">Programmation Fonctionnelle</Link></li>
-      <li><Link to="52">Programmation Objet</Link></li>
-      <li><Link to="81">Programmation Générique</Link></li>
-      <li><Link to="90">Programmation Asynchrone</Link></li>
-    </ol>
+    <p>Chapitre 1 : Le langage Kotlin</p>
+    <Toc maxDepth="1" />
   </div>
-  <div class="agenda-right">
+  <div class="agenda-right" style="--chapter: '2.'">
     <h3>2. Variables</h3>
-    <ol>
-      <li><Link to="7">Mutabilité/Immuabilité</Link></li>
-      <li><Link to="8">Typage statique</Link></li>
-      <li><Link to="12">Nullabilité et opérateurs null-safe</Link></li>
-      <li><Link to="15">Smart Casts</Link></li>
-    </ol>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
   </div>
 </div>
 
+---
+title: "Mutabilité/Immuabilité"
+level: 2
 ---
 
 # Déclaration d’une variable
@@ -166,6 +158,9 @@ x = 3 * y
 </div>
 
 ---
+title: "Inférence de type"
+level: 2
+---
 
 # Inférence de type
 
@@ -190,6 +185,9 @@ var b = s[0] == 'B'
 </div>
 </div>
 
+---
+title: "Types primitifs"
+level: 3
 ---
 
 # Types primitifs
@@ -223,6 +221,9 @@ println(y)
 </div>
 
 ---
+title: "String"
+level: 2
+---
 
 # String
 
@@ -252,6 +253,9 @@ val mots = chaine.split(" ", "\n")
 </div>
 
 ---
+title: "Interpolation et concaténation"
+level: 3
+---
 
 # Interpolation et concaténation
 
@@ -270,6 +274,9 @@ println("la longueur de chaine est ${chaine.length}")
 
 </div>
 
+---
+title: "Null Safety"
+level: 2
 ---
 
 # Types nullables
@@ -306,6 +313,9 @@ println(prenom)
 </div>
 
 ---
+title: "Opérateur !!"
+level: 3
+---
 
 # Opérateur !!
 
@@ -330,6 +340,9 @@ val len = nomClient!!.length
 </div>
 </div>
 
+---
+title: "Opérateur Elvis ?:"
+level: 3
 ---
 
 # Opérateur Elvis ?:
@@ -356,6 +369,9 @@ print(prenom)
 </div>
 </div>
 
+---
+title: "Smart Casts"
+level: 2
 ---
 
 # Smart Casts et vérification de type
@@ -385,35 +401,26 @@ fun afficherLongueur(obj: Any?) {
 </div>
 
 ---
+title: "Tableaux et Collections"
+level: 1
+---
 
 # Développement Mobile et IA
 
 <div class="agenda-grid">
   <div class="agenda-left">
-    <p>• Le langage Kotlin</p>
-    <ol>
-      <li><Link to="2">Kotlin et Jetbrains</Link></li>
-      <li><Link to="6">Variables et types</Link></li>
-      <li class="active"><Link to="16">Tableaux et Collections</Link></li>
-      <li><Link to="29">Programmation Itérative</Link></li>
-      <li><Link to="35">Programmation Fonctionnelle</Link></li>
-      <li><Link to="52">Programmation Objet</Link></li>
-      <li><Link to="81">Programmation Générique</Link></li>
-      <li><Link to="90">Programmation Asynchrone</Link></li>
-    </ol>
+    <p>Chapitre 1 : Le langage Kotlin</p>
+    <Toc maxDepth="1" />
   </div>
-  <div class="agenda-right">
+  <div class="agenda-right" style="--chapter: '3.'">
     <h3>3. Tableaux et Collections</h3>
-    <ol>
-      <li><Link to="17">Tableaux : Arrays</Link></li>
-      <li><Link to="20">Collections : List, Set et Map</Link></li>
-      <li><Link to="26">Pair</Link></li>
-      <li><Link to="27">Range</Link></li>
-      <li><Link to="28">Séquences</Link></li>
-    </ol>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
   </div>
 </div>
 
+---
+title: "Tableaux : Arrays"
+level: 2
 ---
 
 # Arrays
@@ -427,6 +434,9 @@ fun afficherLongueur(obj: Any?) {
   - Automatiser des tâches sur les éléments
 - L’opérateur `+` concatène les `Array`
 
+---
+title: "Création d’un tableau"
+level: 3
 ---
 
 # Création d’un tableau
@@ -442,6 +452,9 @@ fun afficherLongueur(obj: Any?) {
   - C’est un tableau de tableaux
   - `val matrix = Array(6) { intArray(4) }` -> définit une matrice 6 × 4 de zéros
 
+---
+title: "Exemple d’array"
+level: 3
 ---
 
 # Exemple d’array
@@ -464,6 +477,9 @@ println(java.util.Arrays.toString(tab))
 
 </div>
 
+---
+title: "Collections : List, Set et Map"
+level: 2
 ---
 
 # Collections
@@ -490,6 +506,9 @@ println(java.util.Arrays.toString(tab))
 </div>
 
 ---
+title: "Listes"
+level: 3
+---
 
 # Listes
 
@@ -497,6 +516,9 @@ println(java.util.Arrays.toString(tab))
 - Chaque élément peut apparaître plus d’une fois à des endroits différents
 - On peut accéder aux éléments de la liste par leur index qui commence à `0`
 
+---
+title: "Listes immuables"
+level: 3
 ---
 
 # Listes immuables
@@ -516,6 +538,9 @@ print(profs.indexOf("Michel")) // 1
 
 </div>
 
+---
+title: "Listes mutables"
+level: 3
 ---
 
 # Listes mutables
@@ -537,6 +562,9 @@ print(etudiants)
 </div>
 
 ---
+title: "Ensembles"
+level: 3
+---
 
 # Ensembles
 
@@ -556,6 +584,9 @@ println(petits_entiers.size)
 </div>
 
 ---
+title: "Dictionnaires"
+level: 3
+---
 
 # Dictionnaires
 
@@ -574,6 +605,9 @@ println(petits_entiers.size)
 
 </div>
 
+---
+title: "Pair"
+level: 2
 ---
 
 # Pair
@@ -602,6 +636,9 @@ print("${nom} mesure ${hauteur} cm")
 </div>
 </div>
 
+---
+title: "Range"
+level: 2
 ---
 
 # Range
@@ -634,6 +671,9 @@ for (i in exRange)
 </div>
 
 ---
+title: "Séquences"
+level: 2
+---
 
 # Séquences
 
@@ -653,35 +693,26 @@ for (i in exRange)
 </div>
 
 ---
+title: "Programmation Itérative"
+level: 1
+---
 
 # Développement Mobile et IA
 
 <div class="agenda-grid">
   <div class="agenda-left">
     <p>• Le langage Kotlin</p>
-    <ol>
-      <li><Link to="2">Kotlin et Jetbrains</Link></li>
-      <li><Link to="6">Variables et types</Link></li>
-      <li><Link to="16">Tableaux et Collections</Link></li>
-      <li class="active"><Link to="29">Programmation Itérative</Link></li>
-      <li><Link to="35">Programmation Fonctionnelle</Link></li>
-      <li><Link to="52">Programmation Objet</Link></li>
-      <li><Link to="81">Programmation Générique</Link></li>
-      <li><Link to="90">Programmation Asynchrone</Link></li>
-    </ol>
+    <Toc maxDepth="1" />
   </div>
-  <div class="agenda-right">
+  <div class="agenda-right" style="--chapter: '4.'">
     <h3>4. Programmation Itérative</h3>
-    <ol>
-      <li><Link to="30">if</Link></li>
-      <li><Link to="31">when</Link></li>
-      <li><Link to="32">for</Link></li>
-      <li><Link to="33">repeat</Link></li>
-      <li><Link to="34">Exceptions</Link></li>
-    </ol>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
   </div>
 </div>
 
+---
+title: "if"
+level: 2
 ---
 
 # if
@@ -713,6 +744,9 @@ val y =
 </div>
 
 ---
+title: "when"
+level: 2
+---
 
 # when
 
@@ -743,6 +777,9 @@ val resultat =
 </div>
 </div>
 
+---
+title: "for"
+level: 2
 ---
 
 # for
@@ -784,6 +821,9 @@ for ((index, element) in pets.withIndex()) {
 </div>
 
 ---
+title: "repeat"
+level: 2
+---
 
 # repeat
 
@@ -807,6 +847,9 @@ repeat(3) {
 </div>
 </div>
 
+---
+title: "Exceptions"
+level: 2
 ---
 
 # Exceptions : `try/catch` et `Result`
@@ -835,34 +878,26 @@ val valeur = resultat.getOrElse { 0 }
 </div>
 
 ---
+title: "Programmation Fonctionnelle"
+level: 1
+---
 
 # Développement Mobile et IA
 
 <div class="agenda-grid">
   <div class="agenda-left">
     <p>• Le langage Kotlin</p>
-    <ol>
-      <li><Link to="2">Kotlin et Jetbrains</Link></li>
-      <li><Link to="6">Variables et types</Link></li>
-      <li><Link to="16">Tableaux et Collections</Link></li>
-      <li><Link to="29">Programmation Itérative</Link></li>
-      <li class="active"><Link to="35">Programmation Fonctionnelle</Link></li>
-      <li><Link to="52">Programmation Objet</Link></li>
-      <li><Link to="81">Programmation Générique</Link></li>
-      <li><Link to="90">Programmation Asynchrone</Link></li>
-    </ol>
+    <Toc maxDepth="1" />
   </div>
-  <div class="agenda-right">
+  <div class="agenda-right" style="--chapter: '5.'">
     <h3>5. Programmation Fonctionnelle</h3>
-    <ol>
-      <li><Link to="36">définition d’une fonction</Link></li>
-      <li><Link to="39">expression lambda</Link></li>
-      <li><Link to="41">fonctions de niveau supérieur (HOF)</Link></li>
-      <li><Link to="43">lambda et collections</Link></li>
-    </ol>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
   </div>
 </div>
 
+---
+title: "Définition d’une fonction"
+level: 2
 ---
 
 # Fonctions
@@ -894,6 +929,9 @@ bonjour(qui = "Toi")// => Bonjour Toi
 </div>
 
 ---
+title: "Arguments nommés"
+level: 3
+---
 
 # Arguments nommés
 
@@ -917,6 +955,9 @@ dites("Au revoir", à = "Leo") // => Au revoir Leo
 </div>
 </div>
 
+---
+title: "Fonctions compactes"
+level: 3
 ---
 
 # Fonctions compactes
@@ -949,6 +990,9 @@ val resultat = pgcd(12, 18) // resultat vaut 6
 </div>
 
 ---
+title: "Expression lambda"
+level: 2
+---
 
 # Expression lambda
 
@@ -961,6 +1005,9 @@ val resultat = pgcd(12, 18) // resultat vaut 6
 
 - Si l’expression lambda a un seul argument alors il peut être omis et remplacé par le mot-clé **it**
 
+---
+title: "Langage fonctionnel"
+level: 3
 ---
 
 # Langage fonctionnel
@@ -989,6 +1036,9 @@ fun main() {
 </div>
 
 ---
+title: "Fonctions de niveau supérieur (HOF)"
+level: 2
+---
 
 # Fonction de niveau supérieur
 
@@ -999,6 +1049,9 @@ fun main() {
   - en IHM gérer des actions sur des composants
   - appliquer des patterns de type stratégie
 
+---
+title: "Trailing lambda"
+level: 3
 ---
 
 # Trailing lambda
@@ -1039,6 +1092,9 @@ fonction1 {
 </div>
 
 ---
+title: "Lambda et collections"
+level: 2
+---
 
 # Lambda et collection
 
@@ -1050,6 +1106,9 @@ fonction1 {
   - tri : *sort*
 - On verra aussi les **fonctions de portée** qui utilisent les expressions lambda
 
+---
+title: "Filtrage des listes"
+level: 3
 ---
 
 # Filtrage des listes
@@ -1070,6 +1129,9 @@ println(books.filter { it[0] == 'b' })
 </div>
 
 ---
+title: "Filtres paresseux"
+level: 3
+---
 
 # Filtres paresseux
 
@@ -1086,6 +1148,9 @@ val newList = filtered.toList()
 </div>
 
 ---
+title: "map"
+level: 3
+---
 
 # map
 
@@ -1093,6 +1158,9 @@ val newList = filtered.toList()
 - Si on l’applique sur une collection, elle va renvoyer une nouvelle collection obtenue en appliquant l’expression lambda à chaque élément de la collection originale
 - La méthode *mapIndexed* utilise une expression lambda avec un couple `(indice, élément)`
 
+---
+title: "forEach"
+level: 3
 ---
 
 # forEach
@@ -1127,6 +1195,9 @@ fun main() {
 </div>
 
 ---
+title: "Ordonnancement"
+level: 3
+---
 
 # Ordonnancement
 
@@ -1158,6 +1229,9 @@ fun main() {
 </div>
 </div>
 
+---
+title: "zipping"
+level: 3
 ---
 
 # zipping
@@ -1191,6 +1265,9 @@ fun main() {
 </div>
 
 ---
+title: "fold"
+level: 3
+---
 
 # fold
 
@@ -1221,6 +1298,9 @@ println("Moyenne = $moyenne et écart-type = $ecartType")
 </div>
 
 ---
+title: "Autres méthodes sur les collections"
+level: 3
+---
 
 # Autres méthodes sur les collections
 
@@ -1247,40 +1327,26 @@ println("Moyenne = $moyenne et écart-type = $ecartType")
 </div>
 
 ---
+title: "Programmation Objet"
+level: 1
+---
 
 # Développement Mobile et IA
 
 <div class="agenda-grid">
   <div class="agenda-left">
     <p>• Le langage Kotlin</p>
-    <ol>
-      <li><Link to="2">Kotlin et Jetbrains</Link></li>
-      <li><Link to="6">Variables et types</Link></li>
-      <li><Link to="16">Tableaux et Collections</Link></li>
-      <li><Link to="29">Programmation Itérative</Link></li>
-      <li><Link to="35">Programmation Fonctionnelle</Link></li>
-      <li class="active"><Link to="52">Programmation Objet</Link></li>
-      <li><Link to="81">Programmation Générique</Link></li>
-      <li><Link to="90">Programmation Asynchrone</Link></li>
-    </ol>
+    <Toc maxDepth="1" />
   </div>
-  <div class="agenda-right text-[0.92rem]">
+  <div class="agenda-right text-[0.92rem]" style="--chapter: '6.'">
     <h3>6. Programmation Objet</h3>
-    <ol>
-      <li><Link to="53">classes et objets</Link></li>
-      <li><Link to="56">constructeurs</Link></li>
-      <li><Link to="59">héritage, classes abstraites et interfaces</Link></li>
-      <li><Link to="62">classe scellée</Link></li>
-      <li><Link to="63">extension de classe</Link></li>
-      <li><Link to="64">classe de données, enum</Link></li>
-      <li><Link to="67">singleton, objet compagnon</Link></li>
-      <li><Link to="63">extension de classe</Link></li>
-      <li><Link to="72">fonctions de portée</Link></li>
-      <li><Link to="80">packages et modules</Link></li>
-    </ol>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
   </div>
 </div>
 
+---
+title: "Classes et objets"
+level: 2
 ---
 
 # Classes et objets
@@ -1295,6 +1361,9 @@ println("Moyenne = $moyenne et écart-type = $ecartType")
 - Ce qu’il n’y a plus
   - Méthodes statiques
 
+---
+title: "Visibilité"
+level: 3
 ---
 
 # Visibilité
@@ -1314,6 +1383,9 @@ println("Moyenne = $moyenne et écart-type = $ecartType")
 
 </div>
 
+---
+title: "Définir une classe"
+level: 3
 ---
 
 # Définir une classe
@@ -1347,6 +1419,9 @@ myPizza.print() // => Pizza 4 fromages : 12.5
 </div>
 </div>
 
+---
+title: "Constructeurs"
+level: 2
 ---
 
 # initialiseur
@@ -1386,6 +1461,9 @@ p.print()
 </div>
 
 ---
+title: "Constructeur secondaire"
+level: 3
+---
 
 # Constructeur secondaire
 
@@ -1412,6 +1490,9 @@ val c3 = Circle(diameter = 4)  // Area: 12.566370614359172 in diameter construct
 
 </div>
 
+---
+title: "Propriétés"
+level: 3
 ---
 
 # Propriétés
@@ -1461,6 +1542,9 @@ println(r.color) // => blue
 </div>
 
 ---
+title: "Héritage, classes abstraites et interfaces"
+level: 2
+---
 
 # Héritage
 
@@ -1490,6 +1574,9 @@ class B(val a: Int, val b: String) : A(a)
 </div>
 </div>
 
+---
+title: "Extension de classe"
+level: 2
 ---
 
 # Extensions
@@ -1522,6 +1609,9 @@ print(distance) // => 42110.055
 </div>
 </div>
 
+---
+title: "Interface"
+level: 3
 ---
 
 # Interface
@@ -1558,6 +1648,9 @@ class Button(
 
 
 ---
+title: "Classes abstraites"
+level: 3
+---
 
 # Classes abstraites
 
@@ -1586,6 +1679,9 @@ class Dog(name: String) : Animal(name) {
 </div>
 </div>
 
+---
+title: "Enum"
+level: 3
 ---
 
 # Enum
@@ -1617,6 +1713,9 @@ print(col) // => FF0000
 </div>
 </div>
 
+---
+title: "Classe de données, enum"
+level: 2
 ---
 
 # Data Class
@@ -1650,6 +1749,9 @@ println(p1 == p2) // => false
 </div>
 
 ---
+title: "Déstructuration"
+level: 3
+---
 
 # Déstructuration
 
@@ -1677,6 +1779,9 @@ for ((etudiant, note) in scores) {
 </div>
 </div>
 
+---
+title: "Singleton, objet compagnon"
+level: 2
 ---
 
 # Singleton
@@ -1707,6 +1812,9 @@ println(Calculator.add(2,4)) // => 6
 </div>
 
 ---
+title: "data object et value class"
+level: 3
+---
 
 # `data object` et `value class`
 
@@ -1736,6 +1844,9 @@ fun findUser(id: UserId) { /* ... */ }
 </div>
 </div>
 
+---
+title: "Classe scellée"
+level: 2
 ---
 
 # Classes et interfaces scellées (`sealed`)
@@ -1768,6 +1879,9 @@ fun render(state: UiState) = when (state) {
 </div>
 
 ---
+title: "Objet compagnon"
+level: 3
+---
 
 # Objet compagnon
 
@@ -1797,6 +1911,9 @@ println(PhysicsSystem.gravity) // => 9.8
 </div>
 </div>
 
+---
+title: "Délégation (by)"
+level: 3
 ---
 
 # Délégation (`by`)
@@ -1829,6 +1946,9 @@ class Service(logger: Logger) : Logger by logger
 </div>
 
 ---
+title: "Opérateurs"
+level: 3
+---
 
 # Opérateurs
 
@@ -1847,6 +1967,9 @@ data class Point(val x: Int, val y: Int) {
 
 </div>
 
+---
+title: "Fonctions de portée"
+level: 2
 ---
 
 # Fonctions de portée
@@ -1873,6 +1996,9 @@ data class Point(val x: Int, val y: Int) {
 </div>
 
 ---
+title: "scoping functions"
+level: 3
+---
 
 # *scoping functions*
 
@@ -1894,6 +2020,9 @@ data class Point(val x: Int, val y: Int) {
 </div>
 </div>
 
+---
+title: "let"
+level: 3
 ---
 
 # let
@@ -1932,6 +2061,9 @@ fun main() {
 </div>
 
 ---
+title: "run"
+level: 3
+---
 
 # run
 
@@ -1958,6 +2090,9 @@ println(greeting) // Outputs "HELLO WORLD!"
 </div>
 </div>
 
+---
+title: "with"
+level: 3
 ---
 
 # with
@@ -2009,6 +2144,9 @@ fun main() {
 </div>
 
 ---
+title: "apply"
+level: 3
+---
 
 # apply
 
@@ -2041,6 +2179,9 @@ fun main() {
 </div>
 </div>
 
+---
+title: "also"
+level: 3
 ---
 
 # also
@@ -2080,6 +2221,9 @@ fun main() {
 </div>
 </div>
 
+---
+title: "Tout ensemble !"
+level: 3
 ---
 
 # Tout ensemble !
@@ -2140,6 +2284,9 @@ Name: Charlie, Age: 31, City: San Francisco
 </div>
 
 ---
+title: "Packages et modules"
+level: 2
+---
 
 # Modules, Fichiers et Packages
 
@@ -2154,34 +2301,26 @@ Name: Charlie, Age: 31, City: San Francisco
   - Un source set de Gradle
 
 ---
+title: "Programmation Générique"
+level: 1
+---
 
 # Développement Mobile et IA
 
 <div class="agenda-grid">
   <div class="agenda-left">
     <p>• Le langage Kotlin</p>
-    <ol>
-      <li><Link to="2">Kotlin et Jetbrains</Link></li>
-      <li><Link to="6">Variables et types</Link></li>
-      <li><Link to="16">Tableaux et Collections</Link></li>
-      <li><Link to="29">Programmation Itérative</Link></li>
-      <li><Link to="35">Programmation Fonctionnelle</Link></li>
-      <li><Link to="52">Programmation Objet</Link></li>
-      <li class="active"><Link to="81">Programmation Générique</Link></li>
-      <li><Link to="90">Programmation Asynchrone</Link></li>
-    </ol>
+    <Toc maxDepth="1" />
   </div>
-  <div class="agenda-right">
+  <div class="agenda-right" style="--chapter: '7.'">
     <h3>7. Programmation Générique</h3>
-    <ol>
-      <li><Link to="82">Généricité</Link></li>
-      <li><Link to="85">Classes génériques</Link></li>
-      <li><Link to="87">Fonctions génériques</Link></li>
-      <li><Link to="88">Interfaces génériques</Link></li>
-    </ol>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
   </div>
 </div>
 
+---
+title: "Généricité"
+level: 2
 ---
 
 # Généricité
@@ -2194,6 +2333,9 @@ Name: Charlie, Age: 31, City: San Francisco
 - Comme en Java, avec en plus la **variance au site de déclaration** (`in` / `out`) et les paramètres **`reified`**
 
 ---
+title: "Utilisation d’un type générique"
+level: 3
+---
 
 # Utilisation d’un type générique
 
@@ -2203,6 +2345,9 @@ Name: Charlie, Age: 31, City: San Francisco
   - respecte le typage statique
   - pas de conversion de type
 
+---
+title: "Vocabulaire"
+level: 3
 ---
 
 # Vocabulaire
@@ -2217,6 +2362,9 @@ Name: Charlie, Age: 31, City: San Francisco
   - `Int` est le *<span class="ppt-red">type argument</span>*
 
 ---
+title: "Classes génériques"
+level: 2
+---
 
 # Classes génériques
 
@@ -2227,6 +2375,9 @@ Name: Charlie, Age: 31, City: San Francisco
 
 Ainsi on pourra utiliser sur le type paramètre les méthodes et propriétés définies dans l’interface ou dans la classe mère.
 
+---
+title: "Exemple"
+level: 3
 ---
 
 # Exemple
@@ -2258,6 +2409,9 @@ catRefuge.addAnimal(Cat("Garfield", "Orange"))
 </div>
 
 ---
+title: "Fonctions génériques"
+level: 2
+---
 
 # Fonctions génériques
 
@@ -2285,6 +2439,9 @@ println(avantDernierOuNull(listOf(3.1415)))
 </div>
 </div>
 
+---
+title: "Interfaces génériques"
+level: 2
 ---
 
 # Interfaces génériques
@@ -2326,6 +2483,9 @@ class BoiteInt : Boite<Int> {
 </div>
 
 ---
+title: "Variance (out / in) et reified"
+level: 3
+---
 
 # Variance (`out` / `in`) et `reified`
 
@@ -2355,34 +2515,26 @@ inline fun <reified T> isType(value: Any): Boolean =
 </div>
 
 ---
+title: "Programmation Asynchrone"
+level: 1
+---
 
 # Développement Mobile et IA
 
 <div class="agenda-grid">
   <div class="agenda-left">
     <p>• Le langage Kotlin</p>
-    <ol>
-      <li><Link to="2">Kotlin et Jetbrains</Link></li>
-      <li><Link to="6">Variables et types</Link></li>
-      <li><Link to="16">Tableaux et Collections</Link></li>
-      <li><Link to="29">Programmation Itérative</Link></li>
-      <li><Link to="35">Programmation Fonctionnelle</Link></li>
-      <li><Link to="52">Programmation Objet</Link></li>
-      <li><Link to="81">Programmation Générique</Link></li>
-      <li class="active"><Link to="90">Programmation Asynchrone</Link></li>
-    </ol>
+    <Toc maxDepth="1" />
   </div>
-  <div class="agenda-right">
+  <div class="agenda-right" style="--chapter: '8.'">
     <h3>8. Programmation Asynchrone</h3>
-    <ol>
-      <li><Link to="91">Principes</Link></li>
-      <li><Link to="93">Coroutines</Link></li>
-      <li><Link to="105">Channels</Link></li>
-      <li><Link to="109">Flows</Link></li>
-    </ol>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
   </div>
 </div>
 
+---
+title: "Principes"
+level: 2
 ---
 
 # Programmation asynchrone
@@ -2394,6 +2546,9 @@ inline fun <reified T> isType(value: Any): Boolean =
   - améliorer la scalabilité
   - libérer les threads
 
+---
+title: "Différentes solutions"
+level: 3
 ---
 
 # Différentes solutions
@@ -2408,6 +2563,9 @@ inline fun <reified T> isType(value: Any): Boolean =
   - les coroutines sont empilables, annulables, légères, gérées dans un dispatcher
 
 ---
+title: "Coroutines"
+level: 2
+---
 
 # Propriétés des coroutines
 
@@ -2418,6 +2576,9 @@ inline fun <reified T> isType(value: Any): Boolean =
   - annulables
 
 ---
+title: "Fonctions suspendables"
+level: 3
+---
 
 # Fonctions suspendables
 
@@ -2427,6 +2588,9 @@ inline fun <reified T> isType(value: Any): Boolean =
   - `await` : pour attendre la fin d’une coroutine lancée par `async`
   - `join` : pour attendre la fin d’une coroutine lancée par `launch`
 
+---
+title: "Builder de coroutines"
+level: 3
 ---
 
 # Builder de coroutines
@@ -2447,6 +2611,9 @@ inline fun <reified T> isType(value: Any): Boolean =
 
 </div>
 
+---
+title: "Exemple"
+level: 3
 ---
 
 # Exemple
@@ -2513,6 +2680,9 @@ runBlocking {
 </div>
 
 ---
+title: "Coroutine scope"
+level: 3
+---
 
 # Coroutine scope
 
@@ -2525,6 +2695,9 @@ runBlocking {
 - `withContext` change le contexte temporairement de la coroutine
 
 ---
+title: "Dispatcher"
+level: 3
+---
 
 # Dispatcher
 
@@ -2534,6 +2707,9 @@ runBlocking {
 - Une coroutine peut changer de thread au fil de son exécution sans que le code ne le sache.
 - Le Dispatcher représente la politique d’exécution de la coroutine
 
+---
+title: "Types de dispatcher"
+level: 3
 ---
 
 # Types de dispatcher
@@ -2548,6 +2724,9 @@ runBlocking {
   - UI (pour Android, Compose)
   - Mise à jour graphique uniquement
 
+---
+title: "Exemple"
+level: 3
 ---
 
 # Exemple
@@ -2605,6 +2784,9 @@ runBlocking {
 </div>
 
 ---
+title: "Job et Deferred"
+level: 3
+---
 
 # Job et Deferred
 
@@ -2619,6 +2801,9 @@ runBlocking {
   - `join`
 
 ---
+title: "Etats de Job"
+level: 3
+---
 
 # Etats de Job
 
@@ -2626,6 +2811,9 @@ runBlocking {
   <img src="./assets/job-states.png" alt="États d'un Job Coroutine" class="max-h-76 w-auto ppt-diagram-light" />
 </div>
 
+---
+title: "Exemple"
+level: 3
 ---
 
 # Exemple
@@ -2655,6 +2843,9 @@ runBlocking {
 </div>
 
 ---
+title: "Sequence"
+level: 3
+---
 
 # Sequence
 
@@ -2682,6 +2873,9 @@ println(iter.next()) // 2 and then to infinity and beyond
 </div>
 
 ---
+title: "Channels"
+level: 2
+---
 
 # Channels
 
@@ -2695,6 +2889,9 @@ println(iter.next()) // 2 and then to infinity and beyond
   - `receive` : lit un élément sur le channel (et l’enlève)
   - `close` et `cancel`
 
+---
+title: "Exemple minimal de Channel"
+level: 3
 ---
 
 # Exemple minimal de Channel
@@ -2724,6 +2921,9 @@ launch {
 </div>
 
 ---
+title: "Types de Channel"
+level: 3
+---
 
 # Types de Channel
 
@@ -2744,6 +2944,9 @@ launch {
 
 </div>
 
+---
+title: "Producteur/Consommateur"
+level: 3
 ---
 
 # Producteur/Consommateur
@@ -2798,6 +3001,9 @@ A : 4 a été lu
 </div>
 
 ---
+title: "Flows"
+level: 2
+---
 
 # Flow
 
@@ -2811,6 +3017,9 @@ A : 4 a été lu
   - des résultats de capteurs
   - un flux de données dans un traitement de type BO
 
+---
+title: "Flow froid/chaud"
+level: 3
 ---
 
 # Flow froid/chaud
@@ -2826,6 +3035,9 @@ A : 4 a été lu
   - Kotlin : **stateflow** est un flow chaud
 
 ---
+title: "définition d’un flow"
+level: 3
+---
 
 # définition d’un flow
 
@@ -2840,6 +3052,9 @@ A : 4 a été lu
 - la fonction *emit* ajoute une valeur dans le flow
 - fonction *flow* `{}` crée un flow dans une coroutine
 
+---
+title: "Exemple"
+level: 3
 ---
 
 # Exemple
@@ -2879,6 +3094,9 @@ Reçu 3
 </div>
 
 ---
+title: "Stateflow"
+level: 3
+---
 
 # Stateflow
 
@@ -2892,6 +3110,9 @@ Reçu 3
 - Il existe une version Mutable
 
 ---
+title: "Principes d’un StateFlow"
+level: 3
+---
 
 # Principes d’un StateFlow
 
@@ -2904,6 +3125,9 @@ Reçu 3
 - Observation (dans n’importe quelle coroutine)
   - `state.collect { value -> .. on indique ce qu’il faut faire … }`
 
+---
+title: "SharedFlow et erreurs en coroutines"
+level: 3
 ---
 
 # `SharedFlow` et erreurs en coroutines

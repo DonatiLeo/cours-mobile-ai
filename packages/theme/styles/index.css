@@ -382,6 +382,7 @@ html.dark .ppt-title-logo.light-badge {
   margin: 0;
   padding-left: 1.6rem;
   font-size: 1.12rem;
+  list-style-type: decimal;
 }
 
 .agenda-left ol li,
@@ -390,6 +391,7 @@ html.dark .ppt-title-logo.light-badge {
 }
 
 .agenda-left ol li.active,
+.agenda-left ol li.slidev-toc-item-active,
 .agenda-single ol li.active {
   color: var(--ppt-green);
   font-weight: 700;
@@ -407,12 +409,43 @@ html.dark .agenda-right {
   background: rgba(15, 23, 42, 0.65);
 }
 
+.agenda-right ol,
 .agenda-right ul {
   margin: 0;
-  padding-left: 1.3rem;
+  padding-left: 1.5rem;
   font-size: 1.05rem;
 }
 
+.agenda-right ol {
+  list-style: none;
+  padding-left: 0.2rem;
+  counter-reset: agenda-sub;
+}
+
+.agenda-right ol > li {
+  counter-increment: agenda-sub;
+}
+
+.agenda-right ol > li::before {
+  content: var(--chapter, "") counter(agenda-sub) " ";
+  margin-right: 0.25rem;
+}
+
+.agenda-right ol ol {
+  counter-reset: agenda-subsub;
+  padding-left: 1.2rem;
+}
+
+.agenda-right ol ol > li {
+  counter-increment: agenda-subsub;
+}
+
+.agenda-right ol ol > li::before {
+  content: var(--chapter, "") counter(agenda-sub) "." counter(agenda-subsub) " ";
+  margin-right: 0.25rem;
+}
+
+.agenda-right ol li,
 .agenda-right ul li {
   color: var(--ppt-green);
   font-weight: 600;
