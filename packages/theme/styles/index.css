@@ -112,6 +112,16 @@ html.dark .ppt-logo-br {
   padding: 3px 6px;
 }
 
+.ppt-author-sw {
+  position: absolute;
+  left: 52px;
+  bottom: 12px;
+  font-family: 'Calibri', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #888888;
+}
+
 .ppt-slide-num {
   position: absolute;
   right: 182px;
@@ -122,6 +132,7 @@ html.dark .ppt-logo-br {
   color: #888888;
 }
 
+html.dark .ppt-author-sw,
 html.dark .ppt-slide-num {
   color: #94a3b8;
 }

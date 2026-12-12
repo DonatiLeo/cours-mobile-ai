@@ -29,6 +29,11 @@
     />
     </a>
 
+    <!-- Author Name Bottom-Left (slides 2+) -->
+    <div v-if="$slidev.nav.currentPage > 1" class="ppt-author-sw">
+      Leombattista Donati
+    </div>
+
     <!-- Slide Number (slides 2+) -->
     <div v-if="$slidev.nav.currentPage > 1" class="ppt-slide-num">
       {{ $slidev.nav.currentPage }}
