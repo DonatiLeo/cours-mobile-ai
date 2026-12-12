@@ -701,7 +701,7 @@ level: 1
 
 <div class="agenda-grid">
   <div class="agenda-left">
-    <p>• Le langage Kotlin</p>
+    <p>Chapitre 1 : Le langage Kotlin</p>
     <Toc maxDepth="1" />
   </div>
   <div class="agenda-right" style="--chapter: '4.'">
@@ -886,7 +886,7 @@ level: 1
 
 <div class="agenda-grid">
   <div class="agenda-left">
-    <p>• Le langage Kotlin</p>
+    <p>Chapitre 1 : Le langage Kotlin</p>
     <Toc maxDepth="1" />
   </div>
   <div class="agenda-right" style="--chapter: '5.'">
@@ -1335,7 +1335,7 @@ level: 1
 
 <div class="agenda-grid">
   <div class="agenda-left">
-    <p>• Le langage Kotlin</p>
+    <p>Chapitre 1 : Le langage Kotlin</p>
     <Toc maxDepth="1" />
   </div>
   <div class="agenda-right text-[0.92rem]" style="--chapter: '6.'">
@@ -2309,7 +2309,7 @@ level: 1
 
 <div class="agenda-grid">
   <div class="agenda-left">
-    <p>• Le langage Kotlin</p>
+    <p>Chapitre 1 : Le langage Kotlin</p>
     <Toc maxDepth="1" />
   </div>
   <div class="agenda-right" style="--chapter: '7.'">
@@ -2523,7 +2523,7 @@ level: 1
 
 <div class="agenda-grid">
   <div class="agenda-left">
-    <p>• Le langage Kotlin</p>
+    <p>Chapitre 1 : Le langage Kotlin</p>
     <Toc maxDepth="1" />
   </div>
   <div class="agenda-right" style="--chapter: '8.'">
