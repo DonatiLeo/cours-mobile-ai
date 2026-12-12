@@ -366,6 +366,12 @@ html.dark .ppt-title-logo.light-badge {
   align-items: start;
 }
 
+.agenda-grid a,
+.agenda-grid a:hover {
+  border-bottom: none;
+  text-decoration: none;
+}
+
 .agenda-single {
   margin-top: 8px;
 }
@@ -393,16 +399,26 @@ html.dark .ppt-title-logo.light-badge {
 .agenda-left ol li.active,
 .agenda-left ol li.slidev-toc-item-active,
 .agenda-single ol li.active {
-  color: var(--ppt-green);
+  color: var(--ppt-indigo);
   font-weight: 700;
 }
 
 .agenda-right {
+  margin-top: 2rem;
   background: rgba(255, 255, 255, 0.72);
-  border-left: 4px solid var(--ppt-green);
+  border-left: 4px solid var(--ppt-indigo);
   border-radius: 0 10px 10px 0;
   padding: 14px 18px;
-  color: var(--ppt-green);
+  color: var(--ppt-indigo);
+}
+
+.agenda-right.slidev-vclick-target {
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.agenda-right.slidev-vclick-hidden {
+  opacity: 0;
+  transform: translateX(-28px);
 }
 
 html.dark .agenda-right {
@@ -447,7 +463,7 @@ html.dark .agenda-right {
 
 .agenda-right ol li,
 .agenda-right ul li {
-  color: var(--ppt-green);
+  color: var(--ppt-indigo);
   font-weight: 600;
   margin-bottom: 0.25rem;
 }

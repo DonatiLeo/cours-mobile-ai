@@ -47,7 +47,7 @@ level: 1
     <p>Chapitre 1 : Le langage Kotlin</p>
     <Toc maxDepth="1" />
   </div>
-  <div class="agenda-right" style="--chapter: '1.'">
+  <div v-click class="agenda-right" style="--chapter: '1.'">
     <h3>1. Kotlin</h3>
     <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
   </div>
@@ -113,8 +113,8 @@ level: 1
     <p>Chapitre 1 : Le langage Kotlin</p>
     <Toc maxDepth="1" />
   </div>
-  <div class="agenda-right" style="--chapter: '2.'">
-    <h3>2. Variables</h3>
+  <div v-click class="agenda-right" style="--chapter: '2.'">
+    <h3>2. Variables et types</h3>
     <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
   </div>
 </div>
@@ -412,7 +412,7 @@ level: 1
     <p>Chapitre 1 : Le langage Kotlin</p>
     <Toc maxDepth="1" />
   </div>
-  <div class="agenda-right" style="--chapter: '3.'">
+  <div v-click class="agenda-right" style="--chapter: '3.'">
     <h3>3. Tableaux et Collections</h3>
     <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
   </div>
@@ -704,7 +704,7 @@ level: 1
     <p>Chapitre 1 : Le langage Kotlin</p>
     <Toc maxDepth="1" />
   </div>
-  <div class="agenda-right" style="--chapter: '4.'">
+  <div v-click class="agenda-right" style="--chapter: '4.'">
     <h3>4. Programmation Itérative</h3>
     <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
   </div>
@@ -889,7 +889,7 @@ level: 1
     <p>Chapitre 1 : Le langage Kotlin</p>
     <Toc maxDepth="1" />
   </div>
-  <div class="agenda-right" style="--chapter: '5.'">
+  <div v-click class="agenda-right" style="--chapter: '5.'">
     <h3>5. Programmation Fonctionnelle</h3>
     <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
   </div>
@@ -1338,7 +1338,7 @@ level: 1
     <p>Chapitre 1 : Le langage Kotlin</p>
     <Toc maxDepth="1" />
   </div>
-  <div class="agenda-right text-[0.92rem]" style="--chapter: '6.'">
+  <div v-click class="agenda-right text-[0.92rem]" style="--chapter: '6.'">
     <h3>6. Programmation Objet</h3>
     <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
   </div>
@@ -2312,7 +2312,7 @@ level: 1
     <p>Chapitre 1 : Le langage Kotlin</p>
     <Toc maxDepth="1" />
   </div>
-  <div class="agenda-right" style="--chapter: '7.'">
+  <div v-click class="agenda-right" style="--chapter: '7.'">
     <h3>7. Programmation Générique</h3>
     <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
   </div>
@@ -2526,7 +2526,7 @@ level: 1
     <p>Chapitre 1 : Le langage Kotlin</p>
     <Toc maxDepth="1" />
   </div>
-  <div class="agenda-right" style="--chapter: '8.'">
+  <div v-click class="agenda-right" style="--chapter: '8.'">
     <h3>8. Programmation Asynchrone</h3>
     <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
   </div>
