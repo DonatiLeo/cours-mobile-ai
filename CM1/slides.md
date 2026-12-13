@@ -1049,6 +1049,40 @@ level: 2
   - en IHM gérer des actions sur des composants
   - appliquer des patterns de type stratégie
 
+
+<div class="ppt-cols-equal code-sm mt-2">
+<div>
+
+```kotlin
+fun applique(val: Int, fonction: (Int)->Int) : Int 
+  = fonction(val)
+
+fun compose(
+    f1: (Int)->Int, 
+    f2: (Int)->Int
+  ) : (Int)->Int 
+  =  
+  x -> f1(f2(x))
+```
+
+</div>
+<div>
+
+```kotlin
+fun main() {
+  val a = 5
+  val affine : (Int)->Int = {3*it + 5}
+  val cube : (Int)->Int = {it * it *it}
+
+  println(applique(a, cube)) // -> 125
+  val g = compose(affine, cube)
+  println(applique(a, g)) // -> 380
+}
+```
+
+</div>
+</div>
+
 ---
 title: "Trailing lambda"
 level: 3
@@ -1057,35 +1091,92 @@ level: 3
 # Trailing lambda
 
 - Lorsque le dernier argument d’une fonction est une fonction, et que l’on veut lui passer une fonction lambda, alors on a le droit d’écrire le code de la lambda à l’extérieur des parenthèses qui donnent les autres arguments de la fonction
-  - Exemples dans Gradle
-  - Exemples dans Jetpack Compose
+
+
+<div class="ppt-cols-equal code-sm mt-2">
+<div>
+Trailing lambda avec l'exmple précédent :
+
+```kotlin
+val a = applique(23) {
+  x -> 3*x*x - 2*x + 7
+}
+
+val test = applique(-1) {
+  compose(affine) {
+    it*it
+  }
+}
+```
+
+</div>
+<div>
+Dans build.gradle.kts :
+
+```kotlin
+plugins {
+    alias(libs.plugins.kotlin.jvm)
+    application
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation(libs.kotest.runner)
+}
+
+kotlin {
+    jvmToolchain(21)
+}
+
+application {
+    mainClass.set("unica.miage.ia2.KoNet.MainKt")
+}
+```
+
+</div>
+</div>
+
+---
+title: "Closures et capture de variables"
+level: 3
+---
+
+# Closures et capture de variables
+
+- Une **closure** (fermeture) est une lambda qui embarque son **environnement lexical** : elle accède aux variables de sa portée englobante, même après la fin de l’appel qui l’a créée.
+- **Capturer une variable** signifie que la lambda référence une variable définie en dehors de son corps.
+
 
 <div class="ppt-cols-equal code-sm mt-2">
 <div>
 
 ```kotlin
-nomDeFonction(
-    param1 = xx,
-    param2 = yy,
-    param3 = zz,
-    ) {
-        // corps de la fonction lambda
-    }
+// Capture d'une val (lecture seule)
+fun makeMultiplier(factor: Int): (Int) -> Int {
+    val offset = 1
+    return { x -> x * factor + offset }
+}
+
+val f = makeMultiplier(3)
+println(f(4)) // => 13
 ```
 
 </div>
 <div>
 
 ```kotlin
-fonction1 {
-    //du code ici
-    fonction2 {
-        // du code ici
-        fonction3 {
-            // du code ici
-        }
-    }
+// Capture et modification d'une var
+fun makeCounter(): () -> Int {
+    var count = 0
+    return { ++count }
 }
+
+val next = makeCounter()
+println(next()) // => 1
+println(next()) // => 2
 ```
 
 </div>
