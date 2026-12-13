@@ -2,7 +2,7 @@
 import { computed } from 'vue'
 import { configs, useNav } from '@slidev/client'
 
-const { currentPage, tocTree } = useNav()
+const { currentPage, tocTree, goFirst } = useNav()
 
 const courseChapter = computed(() => {
   const raw = configs.title || ''
@@ -56,6 +56,21 @@ const currentChapter = computed(() => {
       class="ppt-logo-tl"
     />
     </a>
+
+    <!-- Go to First Slide Button Bottom-Left (slides 2+) -->
+    <button
+      v-if="currentPage > 1"
+      type="button"
+      class="ppt-home-btn"
+      title="Première slide (Home / 0)"
+      aria-label="Aller à la première slide"
+      @click="goFirst()"
+    >
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 10.5L12 3l9 7.5" />
+        <path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5" />
+      </svg>
+    </button>
 
     <!-- Author Name + Course Chapter - Level-1 Section Bottom-Left (slides 2+) -->
     <div v-if="currentPage > 1" class="ppt-author-sw">
