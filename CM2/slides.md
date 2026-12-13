@@ -207,7 +207,7 @@ level: 2
 </div>
 <div class="code-sm mt-4">
 
-```kotlin
+```shell
 ./gradlew [tache] // Linux ou OSX
 
 gradlew.bat [tache] // Windows
@@ -1214,8 +1214,8 @@ level: 2
 
 
 ---
-title: "Couches"
-level: 1
+title: "Méthodes de Modifier"
+level: 3
 # Fonctions de [modifier](https://developer.android.com/develop/ui/compose/modifiers)
 - `padding` : ajoute de l’espace autour d’un élément
 - `size` : pour changer la hauteur et largeur du composant
