@@ -1,3 +1,31 @@
+<script setup lang="ts">
+import { computed } from 'vue'
+import { configs, useNav } from '@slidev/client'
+
+const { currentPage, tocTree } = useNav()
+
+const courseChapter = computed(() => {
+  const raw = configs.title || ''
+  const parts = raw.split('—')
+  return (parts.length > 1 ? parts.slice(1).join('—') : raw).trim()
+})
+
+const currentChapter = computed(() => {
+  const chapters = tocTree.value
+  const active = chapters.find(item => item.active || item.activeParent)
+  if (active?.title)
+    return active.title
+
+  // Fallback for slides without a frontmatter title: last level-1 chapter <= currentPage
+  let lastTitle = ''
+  for (const item of chapters) {
+    if (item.no <= currentPage.value && item.title)
+      lastTitle = item.title
+  }
+  return lastTitle
+})
+</script>
+
 <template>
   <div class="ppt-master-bg" aria-hidden="true">
     <!-- Exact curved corner waves extracted from slideMaster2.xml in MobileAI-4.pptx -->
@@ -29,9 +57,17 @@
     />
     </a>
 
-    <!-- Author Name Bottom-Left (slides 2+) -->
-    <div v-if="$slidev.nav.currentPage > 1" class="ppt-author-sw">
-      Leombattista Donati
+    <!-- Author Name + Course Chapter - Level-1 Section Bottom-Left (slides 2+) -->
+    <div v-if="currentPage > 1" class="ppt-author-sw">
+      <span>Leombattista Donati</span>
+      <template v-if="courseChapter || currentChapter">
+        <span class="ppt-chapter-sep" aria-hidden="true">·</span>
+        <span class="ppt-chapter-name">
+          <template v-if="courseChapter">{{ courseChapter }}</template>
+          <span v-if="courseChapter && currentChapter" class="ppt-chapter-caret" aria-hidden="true">&#9656;</span>
+          <template v-if="currentChapter">{{ currentChapter }}</template>
+        </span>
+      </template>
     </div>
 
     <!-- Slide Number (slides 2+) -->

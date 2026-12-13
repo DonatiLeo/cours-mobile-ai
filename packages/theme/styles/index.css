@@ -116,10 +116,32 @@ html.dark .ppt-logo-br {
   position: absolute;
   left: 52px;
   bottom: 12px;
+  max-width: 680px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
   font-family: 'Calibri', 'Helvetica Neue', Arial, sans-serif;
   font-size: 12px;
   font-weight: 600;
   color: #888888;
+}
+
+.ppt-chapter-sep {
+  opacity: 0.6;
+}
+
+.ppt-chapter-caret {
+  margin: 0 5px;
+  font-size: 10px;
+  opacity: 0.7;
+}
+
+.ppt-chapter-name {
+  font-weight: 500;
+  opacity: 0.9;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .ppt-slide-num {
