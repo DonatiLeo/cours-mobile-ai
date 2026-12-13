@@ -56,7 +56,7 @@ level: 1
 
 ---
 title: "Kotlin Multiplatform"
-level: 3
+level: 2
 ---
 
 # Kotlin Multiplatform
@@ -78,7 +78,7 @@ level: 3
 
 ---
 title: "Plateformes cibles"
-level: 3
+level: 2
 ---
 
 # Plateformes cibles
@@ -121,7 +121,7 @@ level: 3
 
 ---
 title: "Target"
-level: 3
+level: 2
 ---
 
 # Target
@@ -147,7 +147,7 @@ level: 3
 
 ---
 title: "Hiérarchie d’un projet KMP"
-level: 3
+level: 2
 ---
 
 # Hiérarchie d’un projet KMP
@@ -222,7 +222,7 @@ level: 3
 
 ---
 title: "expect / actual"
-level: 3
+level: 2
 ---
 
 # expect / actual
@@ -291,7 +291,7 @@ actual fun buildIdentity() = Identity(
 
 ---
 title: "Cross-platform frameworks"
-level: 3
+level: 2
 ---
 
 # Cross-platform frameworks
@@ -357,7 +357,7 @@ level: 1
 
 ---
 title: "Compose Multiplatform"
-level: 3
+level: 2
 ---
 
 # [Compose Multiplatform](https://kotlinlang.org/compose-multiplatform/)
@@ -381,7 +381,7 @@ level: 3
 
 ---
 title: "Plateformes supportées"
-level: 3
+level: 2
 ---
 
 # Plateformes supportées
@@ -413,7 +413,7 @@ level: 3
 
 ---
 title: "Jetpack Compose vs Compose Multiplatform"
-level: 3
+level: 2
 ---
 
 # Jetpack Compose vs Compose Multiplatform
@@ -427,7 +427,7 @@ level: 3
 
 ---
 title: "Navigation 3"
-level: 3
+level: 2
 ---
 
 # Navigation 3
@@ -495,7 +495,7 @@ level: 1
 
 ---
 title: "KMP Plugin"
-level: 3
+level: 2
 ---
 
 # KMP Plugin
@@ -521,7 +521,7 @@ level: 3
 
 ---
 title: "Kotlin Multiplatform Wizard"
-level: 3
+level: 2
 ---
 
 # Kotlin Multiplatform Wizard
@@ -532,7 +532,7 @@ level: 3
 
 ---
 title: "ImageViewer"
-level: 3
+level: 2
 ---
 
 # ImageViewer

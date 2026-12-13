@@ -56,7 +56,7 @@ level: 1
 
 ---
 title: "IA et smartphones"
-level: 3
+level: 2
 ---
 
 # IA et smartphones
@@ -78,7 +78,7 @@ level: 3
 
 ---
 title: "Assistants vocaux"
-level: 3
+level: 2
 ---
 
 # Assistants vocaux
@@ -96,7 +96,7 @@ level: 3
 
 ---
 title: "Apparition du Machine Learning"
-level: 3
+level: 2
 ---
 
 # Apparition du Machine Learning
@@ -121,7 +121,7 @@ level: 3
 
 ---
 title: "IA et Photographie"
-level: 3
+level: 2
 ---
 
 # IA et Photographie
@@ -149,7 +149,7 @@ level: 3
 
 ---
 title: "Apple Intelligence"
-level: 3
+level: 2
 ---
 
 # Apple Intelligence
@@ -183,7 +183,7 @@ level: 1
 
 ---
 title: "Assistant du développeur"
-level: 3
+level: 2
 ---
 
 # Assistant du développeur
@@ -213,7 +213,7 @@ level: 3
 
 ---
 title: "Utiliser un LLM dans une app"
-level: 3
+level: 2
 ---
 
 # Utiliser un LLM dans une app
@@ -230,7 +230,7 @@ level: 3
 
 ---
 title: "LM Studio"
-level: 3
+level: 2
 ---
 
 # LM Studio
@@ -255,7 +255,7 @@ level: 3
 
 ---
 title: "Ollama"
-level: 3
+level: 2
 ---
 
 <div class="ppt-title-bar">
@@ -280,7 +280,7 @@ ollama run llama3
 
 ---
 title: "Hugging Face Hub"
-level: 3
+level: 2
 class: visual-slide
 ---
 
@@ -301,7 +301,7 @@ level: 3
 
 ---
 title: "Github Models on Marketplace"
-level: 3
+level: 2
 ---
 
 # Github Models on Marketplace
@@ -348,7 +348,7 @@ level: 1
 
 ---
 title: "Google AI"
-level: 3
+level: 2
 ---
 
 # [Google AI](https://ai.google)
@@ -413,7 +413,7 @@ level: 3
 
 ---
 title: "Antigravity"
-level: 3
+level: 2
 ---
 
 <div class="ppt-title-bar">
@@ -544,7 +544,7 @@ level: 3
 
 ---
 title: "SDK Gemini"
-level: 3
+level: 2
 ---
 
 # SDK Gemini
@@ -614,7 +614,7 @@ apiKey=YOUR_API_KEY
 
 ---
 title: "generative-ai SDK"
-level: 3
+level: 2
 ---
 
 # [generative-ai SDK](https://github.com/DonatiLeo/kotlin-generativeai-sample)
@@ -736,7 +736,7 @@ fun QuestionReponse(
 
 ---
 title: "kotlin genai SDK"
-level: 3
+level: 2
 ---
 
 # [kotlin genai SDK](https://github.com/googleapis/kotlin-genai)
@@ -777,7 +777,7 @@ fun main() {
 
 ---
 title: "Firebase"
-level: 3
+level: 2
 ---
 
 # Firebase
@@ -932,7 +932,7 @@ level: 1
 
 ---
 title: "API OpenAI"
-level: 3
+level: 2
 ---
 
 # API OpenAI
@@ -950,7 +950,7 @@ level: 3
 
 ---
 title: "OpenAI API format"
-level: 3
+level: 2
 ---
 
 # OpenAI API format
@@ -1041,7 +1041,7 @@ level: 3
 
 ---
 title: "Accès REST en kotlin"
-level: 3
+level: 2
 ---
 
 # Accès REST en kotlin
@@ -1064,7 +1064,7 @@ level: 3
 
 ---
 title: "Ktor-REST"
-level: 3
+level: 2
 ---
 
 # [Ktor-REST](https://github.com/UniCA-EMSI-CASA-IA2/kotlin-ktor-ia)
@@ -1321,7 +1321,7 @@ level: 1
 
 ---
 title: "Model Context Protocol"
-level: 3
+level: 2
 ---
 
 # [Model Context Protocol](https://modelcontextprotocol.io/about)
@@ -1349,7 +1349,7 @@ level: 3
 
 ---
 title: "Architecture générale"
-level: 3
+level: 2
 ---
 
 # Architecture générale
@@ -1378,7 +1378,7 @@ level: 3
 
 ---
 title: "Annuaire des serveurs MCP"
-level: 3
+level: 2
 ---
 
 # Annuaire des [serveurs MCP](https://github.com/modelcontextprotocol/servers?tab=readme-ov-file#%EF%B8%8F-official-integrations)
@@ -1454,7 +1454,7 @@ level: 3
 
 ---
 title: "Quels clients MCP ?"
-level: 3
+level: 2
 ---
 
 # Quels [clients MCP](https://modelcontextprotocol.io/clients) ?
@@ -1507,7 +1507,7 @@ level: 3
 
 ---
 title: "Ecrire un serveur MCP en kotlin"
-level: 3
+level: 2
 ---
 
 # Ecrire un serveur MCP en kotlin
@@ -1546,7 +1546,7 @@ level: 1
 
 ---
 title: "Koog"
-level: 3
+level: 2
 ---
 
 # Koog
@@ -1617,7 +1617,7 @@ level: 3
 
 ---
 title: "Architecture d’un agent Koog"
-level: 3
+level: 2
 ---
 
 # Architecture d’un agent Koog
@@ -1672,7 +1672,7 @@ fun main() = runBlocking {
 
 ---
 title: "Tools"
-level: 3
+level: 2
 ---
 
 # Tools
@@ -1745,7 +1745,7 @@ val agent = AIAgent(
 
 ---
 title: "Graph based Agents"
-level: 3
+level: 2
 ---
 
 # Graph based Agents
@@ -1765,7 +1765,7 @@ level: 3
 
 ---
 title: "Prompt"
-level: 3
+level: 2
 ---
 
 # Prompt
@@ -1815,7 +1815,7 @@ val prompt = prompt("calculator_example") {
 
 ---
 title: "Feature"
-level: 3
+level: 2
 ---
 
 # Feature
@@ -1884,7 +1884,7 @@ suspend fun main() {
 
 ---
 title: "Model Context Protocol"
-level: 3
+level: 2
 ---
 
 # [Model Context Protocol](https://docs.koog.ai/model-context-protocol/)
@@ -1986,7 +1986,7 @@ level: 1
 
 ---
 title: "Edge AI"
-level: 3
+level: 2
 ---
 
 # Edge AI
@@ -1998,7 +1998,7 @@ level: 3
 
 ---
 title: "Gemini Nano"
-level: 3
+level: 2
 ---
 
 # Gemini Nano
@@ -2032,7 +2032,7 @@ level: 3
 
 ---
 title: "Android AICore"
-level: 3
+level: 2
 ---
 
 # Android AICore
@@ -2091,7 +2091,7 @@ level: 3
 
 ---
 title: "LiteRT"
-level: 3
+level: 2
 ---
 
 # LiteRT
@@ -2243,7 +2243,7 @@ model.close()
 
 ---
 title: "MediaPipe"
-level: 3
+level: 2
 ---
 
 # MediaPipe
@@ -2370,7 +2370,7 @@ level: 1
 
 ---
 title: "AI Friendly"
-level: 3
+level: 2
 ---
 
 # [AI Friendly](https://blog.jetbrains.com/ai/)
@@ -2382,7 +2382,7 @@ level: 3
 
 ---
 title: "Kotlin Dataframe"
-level: 3
+level: 2
 ---
 
 # Kotlin Dataframe
@@ -2429,7 +2429,7 @@ df.groupBy { pclass }.aggregate {
 
 ---
 title: "Kandy"
-level: 3
+level: 2
 ---
 
 # Kandy
@@ -2453,7 +2453,7 @@ level: 3
 
 ---
 title: "ML KIT"
-level: 3
+level: 2
 ---
 
 # [ML KIT](https://developers.google.com/ml-kit?hl=fr)
@@ -2488,7 +2488,7 @@ level: 3
 
 ---
 title: "Kotlin DeepLearning"
-level: 3
+level: 2
 ---
 
 # Kotlin DeepLearning
@@ -2537,7 +2537,7 @@ level: 3
 
 ---
 title: "ONNX Runtime"
-level: 3
+level: 2
 ---
 
 # ONNX Runtime

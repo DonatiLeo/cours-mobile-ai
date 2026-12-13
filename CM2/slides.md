@@ -47,10 +47,637 @@ level: 1
     <p>Chapitre 2 : Android Moderne</p>
     <Toc maxDepth="1" />
   </div>
-  <div v-click class="agenda-right" style="--chapter: '8.'">
-    <h3>8. Autres librairies</h3>
+  <div v-click class="agenda-right" style="--chapter: '1.'">
+    <h3>1. Gradle</h3>
     <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
   </div>
+</div>
+
+---
+title: "Gradle"
+level: 2
+---
+
+<div class="ppt-title-bar">
+  <img src="./assets/gradle-logo.png" alt="Gradle" class="ppt-title-logo light-badge" />
+  <h1><a href="https://gradle.org/" target="_blank" rel="noopener noreferrer">Gradle</a></h1>
+</div>
+
+- Gradle est le système d’automatisation des builds et de gestion des dépendances officiel d’Android
+- Basé sur Kotlin (ou Groovy) plutôt que le XML de Maven
+  - Plus lisible
+  - Plus concis
+  - Plus flexible et personnalisable
+  - Prend en charge le build incrémental et/ou parallèle
+- Les versions plus récentes de Gradle utilisent des [catalogues de versions](https://developer.android.com/build/migrate-to-catalogs) (`toml`)
+
+
+---
+title: "Fichiers de configuration"
+level: 2
+---
+
+# Fichiers de configuration
+
+<div class="ppt-cols-wide-code">
+<div class="text-[0.98rem]">
+
+- `build.gradle.kts`
+  - Fichier de configuration principal du projet
+  - Écrit en Kotlin DSL (*Domain-Specific Language*)
+  - Définit les dépendances, les plugins, les configurations de compilation et les tâches de build
+- `settings.gradle.kts`
+- `gradle.properties`
+- `gradlew`
+- catalogue de versions
+
+</div>
+<div class="code-2xs">
+
+```kotlin
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
+    alias(libs.plugins.kotlin.compose)
+}
+android {
+    namespace = "fr.unica.miage.donati.pizzapp"
+    compileSdk = 34
+
+    defaultConfig {
+        applicationId = "fr.unica.miage.donati.pizzapp"
+        minSdk = 29
+        targetSdk = 34
+        versionCode = 1
+        versionName = "1.0"
+    }
+    buildTypes {
+        release {...}
+    }
+    compileOptions {...}
+    kotlinOptions { jvmTarget = "11" }
+    buildFeatures { compose = true }
+}
+dependencies {
+    implementation(libs.androidx.core.ktx)
+    ...
+    testImplementation(libs.junit)
+    ...
+    androidTestImplementation(libs.androidx.junit)
+    ...
+    debugImplementation(libs.androidx.ui.tooling)
+    ...
+}
+```
+
+</div>
+</div>
+
+
+---
+title: "catalogue de versions"
+level: 2
+---
+
+# catalogue de versions
+
+- TOML (*Tom’s Obvious Minimal Language*) est utilisé par Gradle pour gérer les dépendances et les plugins via un **catalogue de versions**
+- Le fichier `libs.versions.toml` sert comme repository central pour définir
+  - les versions
+  - les librairies
+  - les plugins
+  - les bundles
+- Du coup la syntaxe des fichiers `build.gradle.kts` est simplifiée car elle fait référence au `toml`
+  - avec `alias` pour les plugins
+  - avec `implementation` pour les librairies
+
+
+---
+title: "Avantage du toml"
+level: 3
+---
+
+# Avantage du toml
+
+- **Centralisation** : Toutes les versions des dépendances et des plugins sont définies dans un seul fichier, évitant ainsi la duplication dans plusieurs fichiers <span class="ppt-doc-green">build.gradle.kts</span>.
+- **Lisibilité** : Le format TOML est conçu pour être facilement lisible et modifiable par l'homme.
+- **Type-safe accessors** : Gradle génère automatiquement des accesseurs de type sécurisé (par exemple, <span class="ppt-doc-green">libs.my.library</span>) qui bénéficient de l'autocomplétion dans les IDE, réduisant les erreurs de frappe.
+- **Cohérence** : Assure que tous les modules d'un projet utilisent la même version d'une dépendance ou d'un plugin.
+
+
+---
+title: "Structure du fichier toml"
+level: 3
+---
+
+# Structure du fichier toml
+
+<div class="text-[0.96rem]">
+
+Le fichier TOML est généralement situé dans le répertoire <span class="ppt-doc-green">gradle</span> du projet racine et se divise en quatre sections principales :
+
+- <span class="ppt-doc-green">[versions]</span> : Définit les variables de version qui peuvent être réutilisées dans les sections <span class="ppt-doc-green">[libraries]</span> et <span class="ppt-doc-green">[plugins]</span>.
+- <span class="ppt-doc-green">[libraries]</span> : Déclare les dépendances (coordonnées <span class="ppt-doc-green">group:artifact</span>) en utilisant les versions définies ou des versions spécifiques.
+- <span class="ppt-doc-green">[bundles]</span> : Permet de regrouper plusieurs dépendances sous un seul alias (bundle).
+- <span class="ppt-doc-green">[plugins]</span> : Déclare les plugins Gradle avec leur identifiant et leur version.
+
+Si votre projet Android n’est pas structuré avec le **catalogue de versions**, vous devez faire la [migration en suivant les instructions ici](https://developer.android.com/build/migrate-to-catalogs).
+
+</div>
+
+
+---
+title: "gradle wrapper"
+level: 2
+---
+
+# gradle wrapper
+
+<div class="ppt-cols">
+<div>
+
+- On conseille d’utiliser le Gradle Wrapper plutôt que directement les commandes `gradle`
+- C’est un script inclus dans le projet qui se charge de lancer le build Gradle
+- Élimine le besoin d’avoir Gradle installé en local
+- Tâches :
+  - `build`
+  - `clean`
+  - `tasks`
+
+</div>
+<div class="code-sm mt-4">
+
+```kotlin
+./gradlew [tache] // Linux ou OSX
+
+gradlew.bat [tache] // Windows
+```
+
+</div>
+</div>
+
+
+---
+title: "Kotlin Toolchain"
+level: 2
+---
+
+<div class="ppt-title-bar">
+  <img src="./assets/kotlin-toolchain-logo.svg" alt="Kotlin Toolchain" class="ppt-title-logo" />
+  <h1>Kotlin Toolchain</h1>
+</div>
+
+<div class="text-[0.96rem]">
+
+- [Kotlin Toolchain](https://kotlin-toolchain.org/latest/)
+  - Pour dépasser les lourdeurs de Gradle et mieux préparer les projets KMP, JetBrains développe une alternative à Gradle : **Kotlin Toolchain**
+  - Encore en alpha : version `0.13.0`
+  - Utilise le format YAML :
+    - `project.yaml`
+    - `module.yaml` (un par module)
+    - `gradle/libs.versions.toml`
+  - Offre un CLI pour créer des projets
+  - Plugin à rajouter à IntelliJ IDEA 2026
+
+</div>
+
+<div class="max-w-110 mt-2 code-sm">
+
+```bash {lines:false}
+kotlin new
+```
+
+</div>
+
+
+---
+title: "Sortie Gradle"
+level: 3
+class: visual-slide
+---
+
+<div class="w-full max-w-205 code-2xs console-out">
+
+```text
+Welcome to
+
+@@@          @@@@                                     @@@    @@@
+@@@        @@@@                            @@@        @@@    @@@
+@@@      #@@@"                            ,@@@        @@@
+@@@ ,@@@%          ,@@@@@@@,     @@@@@@@@@@   @@@    @@@    @@@  ,@@@@@,
+@@@ @@@@         @@@@@%"%@@@@@   @@@@@@@@@@   @@@    @@@    @@@@@@%%@@@@@
+@@@@@@%         @@@%       %@@@     @@@       @@@    @@@    @@@@      %@@%
+@@@ @@@@=      #@@@         @@@#    @@@       @@@    @@@    @@@        @@@
+@@@   @@@@     #@@@         @@@#    @@@       @@@    @@@    @@@        @@@
+@@@    *@@@%    @@@@       @@@@     @@@       @@@    @@@    @@@        @@@
+@@@      %@@@=   %@@@@*,*@@@@%      @@@@###   @@@    @@@    @@@        @@@
+@@@        @@@@    "@@@@@@@"         %@@@@@   @@@    @@@    @@@        @@@
+
+This is the first run of the Kotlin CLI v0.13.0, so we need to download the Kotlin Toolchain.
+Please give us a few seconds, subsequent runs will be faster.
+
+Downloading Kotlin Toolchain distribution v0.13.0...
+######################################################################## 100.0%
+Download complete.
+
+Downloading Kotlin CLI runtime v25.32.21...
+```
+
+</div>
+
+
+---
+title: "exemple de project.yaml"
+level: 3
+---
+
+# exemple de project.yaml
+
+<div class="max-w-195 mx-auto mt-3 code-sm">
+
+```yaml
+product: jvm/app
+
+dependencies:
+  - org.jetbrains.kotlinx:kotlinx-datetime:0.6.2
+
+test-dependencies:
+  - io.mockk:mockk:1.13.10
+
+settings:
+  kotlin:
+    version: 2.2.21  # Set Kotlin compiler version to 2.2.21
+  jvm:
+    release: 17  # Set the minimum JVM version that the Kotlin and Java code should be compatible with.
+```
+
+</div>
+
+
+---
+title: "Activité"
+level: 1
+---
+
+# Programmation Mobile et IA
+
+<div class="agenda-grid">
+  <div class="agenda-left">
+    <p>Chapitre 2 : Android Moderne</p>
+    <Toc maxDepth="1" />
+  </div>
+  <div v-click class="agenda-right" style="--chapter: '2.'">
+    <h3>2. Activité</h3>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
+  </div>
+</div>
+
+---
+title: "Un projet Android = Une activité"
+level: 2
+---
+
+# Un projet Android = Une activité
+
+<div class="ppt-cols-equal items-center mt-1">
+  <div>
+    <img src="./assets/android-new-project.png" alt="Nouveau projet Android" class="ppt-img-card !max-h-92" />
+  </div>
+  <div>
+    <img src="./assets/android-project-tree.png" alt="Arborescence du projet Android" class="ppt-img-card !max-h-92" />
+  </div>
+</div>
+
+
+---
+title: "Activité principale"
+level: 2
+---
+
+# Activité principale
+
+<div class="max-w-180 mx-auto mt-2 code-sm">
+
+```kotlin {lines:false}
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContent {
+            MyApplicationTheme {
+                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
+                    Greeting(
+                        name = "Android",
+                        modifier = Modifier.padding(innerPadding)
+                    )
+                }
+            }
+        }
+    }
+}
+```
+
+</div>
+
+
+---
+title: "Cycle de vie d’une activité"
+level: 2
+---
+
+# Cycle de vie d’une activité
+
+<div class="ppt-cols items-start">
+<div>
+
+- `onCreate()`
+  - Appelle `setContent` et lui passe le composable parent de la hiérarchie
+
+<div class="mt-4 code-sm">
+
+```kotlin {lines:false}
+fun ComponentActivity.setContent(
+  parent: CompositionContext? = null,
+  content: @Composable () -> Unit
+) { ... }
+```
+
+</div>
+</div>
+<div class="flex justify-center">
+  <img src="./assets/activity-lifecycle.png" alt="Schéma du cycle de vie d'une activité" class="max-h-86 w-auto ppt-diagram-light" />
+</div>
+</div>
+
+
+---
+title: "Composables"
+level: 1
+---
+
+# Programmation Mobile et IA
+
+<div class="agenda-grid">
+  <div class="agenda-left">
+    <p>Chapitre 2 : Android Moderne</p>
+    <Toc maxDepth="1" />
+  </div>
+  <div v-click class="agenda-right" style="--chapter: '3.'">
+    <h3>3. Composables</h3>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
+  </div>
+</div>
+
+---
+title: "Jetpack Compose"
+level: 2
+---
+
+# Jetpack Compose
+
+- Jetpack Compose est un framework Kotlin qui permet de définir l’interface en utilisant une approche **déclarative**
+  - *décrire ce que l’interface doit être en fonction de l’état, et laisser le framework décider comment la mettre à jour*
+  - *on déclare le résultat attendu, pas les étapes*
+- Autres frameworks déclaratifs :
+  - SwiftUI (macOS / iOS), React
+- Grosse différence par rapport à l’approche **impérative**
+  - **views** définies en XML pour l’ancien Android
+  - Swing, JavaFX classique
+
+
+---
+title: "Avantages de l’approche déclarative"
+level: 3
+---
+
+# Avantages de l’approche déclarative
+
+- L’état doit être explicite
+- L’état est fourni à l’UI
+  - pas de `setXXX` dans des objets
+  - les objets sont cachés
+- L’UI est toujours cohérente avec l’état
+
+
+---
+title: "Composable"
+level: 2
+---
+
+# Composable
+
+<div class="ppt-cols items-center">
+<div>
+
+- Un **composable** est une fonction Kotlin
+  - marquée par le décorateur `@Composable`
+  - ses arguments représentent l’état dont va dépendre l’interface utilisateur
+  - qui ne renvoie rien
+- Sa responsabilité ?
+  - => Émettre un élément d’interface utilisateur (UI)
+
+</div>
+<div class="flex justify-center">
+  <img src="./assets/composable-function-data.png" alt="F(DATA) -> UI" class="max-h-48 w-auto ppt-diagram-light" />
+</div>
+</div>
+
+
+---
+title: "Fonctions composables"
+level: 3
+---
+
+# Fonctions composables
+
+<div class="flex justify-center mt-2">
+  <img src="./assets/composable-preview-ide.png" alt="Fonctions composables et Preview dans Android Studio" class="ppt-img-card !max-h-86" />
+</div>
+
+
+---
+title: "Etat de l’UI"
+level: 3
+---
+
+# Etat de l’UI
+
+<div class="flex justify-center mt-10">
+  <img src="./assets/ui-elements-plus-state.png" alt="UI Elements + UI State = UI" class="max-h-56 w-auto ppt-diagram-light" />
+</div>
+
+
+---
+title: "Composition"
+level: 2
+---
+
+# Composition
+
+- La **composition** est la description de l’UI produite par Jetpack Compose en exécutant les composables
+- La composition initiale est la création de la composition lors de la première exécution des composables
+- On parle de **recomposition** lorsqu’on ré-exécute certains composables pour mettre à jour l’UI
+  - cela arrive lorsque l’état change
+
+
+---
+title: "Recomposition"
+level: 3
+---
+
+# Recomposition
+
+- Les composables sont par défaut sans état (*stateless*)
+  - Ils reçoivent les données dont ils ont besoin et les méthodes pour réagir aux actions en tant qu’arguments
+- Chaque fois que les données dont ils dépendent changent (l’état), il y a une phase de recomposition => les composables impliqués sont recalculés et une nouvelle version de l’UI est produite
+
+
+---
+title: "État d’un composable"
+level: 2
+---
+
+# État d’un composable
+
+- Si on définit une variable locale dans un composable pour stocker l’état interne de ce composable alors lors de la recomposition la valeur stockée est remise à la valeur de départ
+  - => on perd la mémoire
+- Solution : il faut explicitement définir la variable comme
+  - Représentant un état avec `stateOf` ou `mutableStateOf`
+  - Persistante : avec `remember`
+
+
+---
+title: "remember"
+level: 3
+---
+
+# remember
+
+- Les fonctions composables peuvent utiliser l’API **remember** pour stocker un objet dans la mémoire de la fonction.
+  - une valeur calculée par **remember** est mémorisée dans la Composition durant la composition initiale et la valeur stockée est renvoyée durant la recomposition
+
+
+---
+title: "MutableStateOf"
+level: 3
+---
+
+# MutableStateOf
+
+- **`MutableState<T>`** définit un type `T` observable intégré au runtime de Compose
+- Des modifications à la valeur `MutableState` provoquent la recomposition de toutes les fonctions observables qui lisent cette valeur
+- Typiquement :
+
+<div class="max-w-130 my-3 code-sm">
+
+```kotlin {lines:false}
+val etatMutable = mutableStateOf(42)
+```
+
+</div>
+
+- alors le type de *etatMutable* est `MutableState<Int>`
+
+
+---
+title: "Ajouter un état"
+level: 3
+---
+
+# Ajouter un état
+
+<div class="ppt-cols items-center mt-2">
+<div class="code-sm">
+
+```kotlin {lines:false}
+@Composable
+fun MyTextField() {
+    val data = remember { mutableStateOf("") }
+    TextField(
+        value = data.value,
+        onValueChange = {
+            data.value = it
+        },
+        modifier = Modifier
+    )
+}
+```
+
+</div>
+<div class="flex justify-center">
+  <img src="./assets/emulator-textfield.png" alt="TextField dans l'émulateur Android" class="ppt-img-card !max-h-64" />
+</div>
+</div>
+
+
+---
+title: "State hoisting"
+level: 2
+---
+
+# State hoisting
+
+- **state hoisting** = “remonter l’état”.
+  - On choisit de définir l’état d’un composant dans un autre composant “parent” plutôt que de le garder localement dans le composant lui-même.
+- Favorise une meilleure séparation des préoccupations (*SoC*) et permet à plusieurs composants de partager et manipuler le même état.
+- Où héberger l’état ?
+  - dans le plus petit ancêtre commun à tous les composables qui lisent et/ou écrivent l’état
+
+
+---
+title: "Objet ViewModel"
+level: 3
+---
+
+# Objet ViewModel
+
+<div class="ppt-cols-equal items-start">
+<div class="code-xs">
+
+```kotlin [State Hoisting]
+class TextViewModel : ViewModel() {
+    private var _text = mutableStateOf("")
+    val text : State<String> = _text
+    fun setValue(value: String) {
+        _text.value = value
+    }
+}
+
+@Composable
+fun MyTextField(texte: TextViewModel) {
+    val data by texte.text
+    TextField(
+        value = data,
+        onValueChange = {
+            texte.setValue(it)
+        },
+        modifier = Modifier
+    )
+}
+```
+
+</div>
+<div>
+
+- Typiquement le *state hoisting* se fait en utilisant un `ViewModel` que l’on passe à la fonction composable
+
+<div class="code-xs mt-2">
+
+```kotlin {lines:false}
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContent {
+            val texte = TextViewModel()
+            MyTextField(texte)
+        }
+    }
+}
+```
+
+</div>
+</div>
 </div>
 
 
@@ -72,10 +699,9 @@ level: 1
   </div>
 </div>
 
-
 ---
 title: "ViewModel"
-level: 3
+level: 2
 ---
 
 # ViewModel
@@ -115,9 +741,10 @@ var revenue by remember { mutableStateOf(0) }
 
 </div>
 
+
 ---
 title: "UDF : Unique Direction of Flow"
-level: 3
+level: 2
 ---
 
 # UDF : Unique Direction of Flow
@@ -158,6 +785,7 @@ level: 3
   - Gérer et encapsuler l’état
   - Centraliser la logique métier hors de l’UI
   - Exposer l’état sous forme de `State` ou `Flow` (ou `LiveData`)
+
 
 ---
 title: "Exemple"
@@ -227,7 +855,7 @@ class MainActivity : ComponentActivity() {
 
 ---
 title: "Délégation"
-level: 3
+level: 2
 ---
 
 # Délégation
@@ -341,10 +969,9 @@ level: 1
   </div>
 </div>
 
-
 ---
 title: "Composable conteneurs"
-level: 3
+level: 2
 ---
 
 # Composable conteneurs
@@ -420,7 +1047,7 @@ level: 3
 
 ---
 title: "Material 3"
-level: 3
+level: 2
 ---
 
 # [Material 3](https://m3.material.io/)
@@ -511,7 +1138,7 @@ level: 3
 
 ---
 title: "Stitch"
-level: 3
+level: 2
 ---
 
 # [Stitch](https://stitch.withgoogle.com/)
@@ -541,7 +1168,7 @@ class: visual-slide
 
 ---
 title: "Composants"
-level: 3
+level: 2
 ---
 
 # [Composants](https://m3.material.io/components)
@@ -573,7 +1200,7 @@ level: 3
 
 ---
 title: "Modifier"
-level: 3
+level: 2
 ---
 
 # Modifier
@@ -587,21 +1214,13 @@ level: 3
 
 
 ---
-title: "Fonctions de modifier"
-level: 3
----
-
+title: "Couches"
+level: 1
 # Fonctions de [modifier](https://developer.android.com/develop/ui/compose/modifiers)
-
 - `padding` : ajoute de l’espace autour d’un élément
 - `size` : pour changer la hauteur et largeur du composant
 - `fillMaxWidth` : pour occuper tout l’espace horizontal disponible
 - `clickable` : rend l’objet cliquable en lui donnant l’expression lambda à exécuter
-
-
----
-title: "Couches"
-level: 1
 ---
 
 # Programmation Mobile et IA
@@ -617,10 +1236,9 @@ level: 1
   </div>
 </div>
 
-
 ---
 title: "Architecture d’Application Recommandée"
-level: 3
+level: 2
 ---
 
 # Architecture d’Application Recommandée
@@ -657,7 +1275,7 @@ level: 3
 
 ---
 title: "Couche UI"
-level: 3
+level: 2
 ---
 
 # Couche UI
@@ -698,9 +1316,10 @@ level: 3
 </div>
 </div>
 
+
 ---
 title: "Couche des Données"
-level: 3
+level: 2
 ---
 
 # Couche des Données
@@ -831,7 +1450,7 @@ class UserViewModel(private val repository: UserRepository) : ViewModel() {
 
 ---
 title: "Coroutines"
-level: 3
+level: 2
 ---
 
 # Coroutines
@@ -908,7 +1527,7 @@ class LoginViewModel(
 
 ---
 title: "Flux Kotlin"
-level: 3
+level: 2
 ---
 
 # Flux Kotlin
@@ -939,6 +1558,7 @@ level: 3
 <div class="flex justify-center mt-2">
   <img src="./assets/flow-entities.png" alt="Consumer <- Intermediary <- Producer (Flow)" class="max-h-46 w-auto ppt-diagram-light" />
 </div>
+
 
 ---
 title: "Créer un flux"
@@ -1014,6 +1634,7 @@ class NewsRepository(
 </div>
 </div>
 
+
 ---
 title: "Lire un flux"
 level: 3
@@ -1049,9 +1670,10 @@ class LatestNewsViewModel(
 </div>
 </div>
 
+
 ---
 title: "Room"
-level: 3
+level: 2
 ---
 
 # Room
@@ -1253,10 +1875,9 @@ level: 1
   </div>
 </div>
 
-
 ---
 title: "NavController"
-level: 3
+level: 2
 ---
 
 # NavController
@@ -1279,6 +1900,7 @@ val navController = rememberNavController()
 
 </div>
 </div>
+
 
 ---
 title: "Créer le graphe des destinations"
@@ -1305,9 +1927,10 @@ level: 3
 </div>
 </div>
 
+
 ---
 title: "NavHost"
-level: 3
+level: 2
 ---
 
 # NavHost
@@ -1336,9 +1959,10 @@ level: 3
 </div>
 </div>
 
+
 ---
 title: "Routes"
-level: 3
+level: 2
 ---
 
 # Routes
@@ -1433,7 +2057,7 @@ fun ExempleApp(
 
 ---
 title: "Navigation 3"
-level: 3
+level: 2
 ---
 
 # [Navigation 3](https://developer.android.com/guide/navigation/navigation-3)
@@ -1598,32 +2222,18 @@ level: 1
 
 <div class="agenda-grid">
   <div class="agenda-left">
-    <p>• Partie II : Android Moderne</p>
-    <ol>
-      <li><Link to="3">Gradle</Link></li>
-      <li><Link to="14">Activité</Link></li>
-      <li><Link to="18">Composables</Link></li>
-      <li><Link to="41">Material</Link></li>
-      <li><Link to="60">Couches</Link></li>
-      <li><Link to="84">Navigation</Link></li>
-      <li class="active"><Link to="97">Autres librairies</Link></li>
-    </ol>
+    <p>Chapitre 2 : Android Moderne</p>
+    <Toc maxDepth="1" />
   </div>
-  <div class="agenda-right">
-    <ul>
-      <li><Link to="97">7.1 KTOR</Link></li>
-      <li><Link to="101">7.2 KOIN</Link></li>
-      <li><Link to="103">7.3 COIL</Link></li>
-      <li><Link to="104">7.4 Exposed</Link></li>
-      <li><Link to="106">7.5 KoTest</Link></li>
-    </ul>
+  <div v-click class="agenda-right" style="--chapter: '8.'">
+    <h3>8. Autres librairies</h3>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
   </div>
 </div>
 
-
 ---
 title: "Ktor"
-level: 3
+level: 2
 ---
 
 <div class="ppt-title-bar">
@@ -1715,7 +2325,7 @@ level: 3
 
 ---
 title: "Koin"
-level: 3
+level: 2
 ---
 
 <div class="ppt-title-bar">
@@ -1787,7 +2397,7 @@ class Atelier : KoinComponent {
 
 ---
 title: "COIL"
-level: 3
+level: 2
 ---
 
 <div class="ppt-title-bar">
@@ -1804,7 +2414,7 @@ level: 3
 
 ---
 title: "Exposed"
-level: 3
+level: 2
 ---
 
 <div class="ppt-title-bar">
@@ -1855,7 +2465,7 @@ object TaxiRide : Table("taxi_rides") {
 
 ---
 title: "Kotest"
-level: 3
+level: 2
 ---
 
 <div class="ppt-title-bar">
@@ -1870,7 +2480,7 @@ level: 3
 
 ---
 title: "kermit"
-level: 3
+level: 2
 ---
 
 # [kermit](https://kermit.touchlab.co/)
