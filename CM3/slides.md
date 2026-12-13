@@ -19,6 +19,7 @@ fonts:
   mono: JetBrains Mono, Fira Code, Consolas, monospace
   provider: none
 class: cover-slide
+hideInToc: true
 ---
 
 <div class="cover-hero">
@@ -33,24 +34,29 @@ class: cover-slide
   </div>
 </div>
 
+
+---
+title: "IA et Smartphone"
+level: 1
 ---
 
 # Programmation Mobile et IA
 
-<div class="agenda-single">
-  <p>• Kotlin et IA</p>
-  <ol>
-    <li class="active"><Link to="3">IA et Smartphone</Link></li>
-    <li><Link to="10">Outils IA</Link></li>
-    <li><Link to="22">Google AI</Link></li>
-    <li><Link to="44">LLM via API REST</Link></li>
-    <li><Link to="50">MCP</Link></li>
-    <li><Link to="58">Agents IA avec KOOG</Link></li>
-    <li><Link to="79">Edge AI</Link></li>
-    <li><Link to="96">ML avec Kotlin</Link></li>
-  </ol>
+<div class="agenda-grid">
+  <div class="agenda-left">
+    <p>Chapitre 3 : Kotlin et IA</p>
+    <Toc maxDepth="1" />
+  </div>
+  <div v-click class="agenda-right" style="--chapter: '1.'">
+    <h3>1. IA et Smartphone</h3>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
+  </div>
 </div>
 
+
+---
+title: "IA et smartphones"
+level: 3
 ---
 
 # IA et smartphones
@@ -69,6 +75,10 @@ class: cover-slide
 </div>
 </div>
 
+
+---
+title: "Assistants vocaux"
+level: 3
 ---
 
 # Assistants vocaux
@@ -83,6 +93,10 @@ class: cover-slide
   - Amazon avec Alexa
   - Microsoft avec Cortana
 
+
+---
+title: "Apparition du Machine Learning"
+level: 3
 ---
 
 # Apparition du Machine Learning
@@ -106,6 +120,9 @@ class: cover-slide
 </div>
 
 ---
+title: "IA et Photographie"
+level: 3
+---
 
 # IA et Photographie
 
@@ -116,6 +133,10 @@ class: cover-slide
   - Effets
 - Google a été à l’avant-garde avec son Pixel et son traitement d’image assisté par l’IA, tandis qu’Apple et Samsung ont rapidement suivi avec des fonctionnalités similaires dans leurs appareils.
 
+
+---
+title: "Personnalisation de l’UX"
+level: 3
 ---
 
 # Personnalisation de l’UX
@@ -127,6 +148,9 @@ class: cover-slide
   - ajuster les paramètres de notification pour minimiser les distractions.
 
 ---
+title: "Apple Intelligence"
+level: 3
+---
 
 # Apple Intelligence
 
@@ -137,24 +161,29 @@ class: cover-slide
 - Disponible avec iOS 18.1, iPadOS 18.1 et macOS Sequoia 15.1
 - [Communiqué de presse : 28 octobre 2024](https://www.apple.com/fr/newsroom/2024/10/apple-intelligence-is-available-today-on-iphone-ipad-and-mac/)
 
+
+---
+title: "Outils IA"
+level: 1
 ---
 
 # Programmation Mobile et IA
 
-<div class="agenda-single">
-  <p>• Kotlin et IA</p>
-  <ol>
-    <li><Link to="3">IA et Smartphone</Link></li>
-    <li class="active"><Link to="10">Outils IA</Link></li>
-    <li><Link to="22">Google AI</Link></li>
-    <li><Link to="44">LLM via API REST</Link></li>
-    <li><Link to="50">MCP</Link></li>
-    <li><Link to="58">Agents IA avec KOOG</Link></li>
-    <li><Link to="79">Edge AI</Link></li>
-    <li><Link to="96">ML avec Kotlin</Link></li>
-  </ol>
+<div class="agenda-grid">
+  <div class="agenda-left">
+    <p>Chapitre 3 : Kotlin et IA</p>
+    <Toc maxDepth="1" />
+  </div>
+  <div v-click class="agenda-right" style="--chapter: '2.'">
+    <h3>2. Outils IA</h3>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
+  </div>
 </div>
 
+
+---
+title: "Assistant du développeur"
+level: 3
 ---
 
 # Assistant du développeur
@@ -181,6 +210,10 @@ class: cover-slide
 </div>
 </div>
 
+
+---
+title: "Utiliser un LLM dans une app"
+level: 3
 ---
 
 # Utiliser un LLM dans une app
@@ -194,6 +227,10 @@ class: cover-slide
 - **Question :**
   - Comment avoir du code portable et évolutif capable d’interroger des LLM différents ?
 
+
+---
+title: "LM Studio"
+level: 3
 ---
 
 # LM Studio
@@ -203,6 +240,10 @@ class: cover-slide
 - On peut charger les modèles publics à partir de [Hugging Face](https://huggingface.co/)
 - LM Studio permet de lancer un serveur local que l’on peut interroger avec l’API OpenAI
 
+
+---
+title: "LM Studio"
+level: 3
 ---
 
 # LM Studio
@@ -211,6 +252,10 @@ class: cover-slide
   <img src="./assets/lm-studio.png" alt="LM Studio" class="ppt-img-card !max-h-94" />
 </div>
 
+
+---
+title: "Ollama"
+level: 3
 ---
 
 <div class="ppt-title-bar">
@@ -232,12 +277,19 @@ ollama run llama3
 
 - On peut l’utiliser comme une API locale sur <http://127.0.0.1:11434>
 
+
 ---
+title: "Hugging Face Hub"
+level: 3
 class: visual-slide
 ---
 
 <img src="./assets/huggingface-hub.png" alt="Hugging Face Hub" class="ppt-img-card !max-h-112" />
 
+
+---
+title: "Kaggle"
+level: 3
 ---
 
 # [Kaggle](https://www.kaggle.com/models)
@@ -246,6 +298,10 @@ class: visual-slide
   <img src="./assets/kaggle-models.png" alt="Kaggle Models" class="ppt-img-card !max-h-94" />
 </div>
 
+
+---
+title: "Github Models on Marketplace"
+level: 3
 ---
 
 # Github Models on Marketplace
@@ -261,30 +317,38 @@ class: visual-slide
   - accès via API REST
   - Clé API = *Personal Access Token* du compte GitHub
 
+
 ---
+title: "GitHub Models Marketplace — Ministral 3B"
+level: 3
 class: visual-slide
 ---
 
 <img src="./assets/github-models-ministral.png" alt="GitHub Models Marketplace — Ministral 3B" class="ppt-img-card !max-h-110" />
 
+
+---
+title: "Google AI"
+level: 1
 ---
 
 # Programmation Mobile et IA
 
-<div class="agenda-single">
-  <p>• Kotlin et IA</p>
-  <ol>
-    <li><Link to="3">IA et Smartphone</Link></li>
-    <li><Link to="10">Outils IA</Link></li>
-    <li class="active"><Link to="22">Google AI</Link></li>
-    <li><Link to="44">LLM via API REST</Link></li>
-    <li><Link to="50">MCP</Link></li>
-    <li><Link to="58">Agents IA avec KOOG</Link></li>
-    <li><Link to="79">Edge AI</Link></li>
-    <li><Link to="96">ML avec Kotlin</Link></li>
-  </ol>
+<div class="agenda-grid">
+  <div class="agenda-left">
+    <p>Chapitre 3 : Kotlin et IA</p>
+    <Toc maxDepth="1" />
+  </div>
+  <div v-click class="agenda-right" style="--chapter: '3.'">
+    <h3>3. Google AI</h3>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
+  </div>
 </div>
 
+
+---
+title: "Google AI"
+level: 3
 ---
 
 # [Google AI](https://ai.google)
@@ -307,6 +371,9 @@ class: visual-slide
 </div>
 
 ---
+title: "Google AI Studio"
+level: 3
+---
 
 # Google AI Studio
 
@@ -314,6 +381,9 @@ class: visual-slide
   <img src="./assets/google-ai-studio.png" alt="Google AI Studio" class="ppt-img-card !max-h-92" />
 </div>
 
+---
+title: "Famille Gemini"
+level: 3
 ---
 
 # Famille Gemini
@@ -340,6 +410,10 @@ class: visual-slide
 </div>
 </div>
 
+
+---
+title: "Antigravity"
+level: 3
 ---
 
 <div class="ppt-title-bar">
@@ -360,6 +434,10 @@ class: visual-slide
 </div>
 </div>
 
+
+---
+title: "agy"
+level: 3
 ---
 
 # agy
@@ -391,6 +469,10 @@ class: visual-slide
 </div>
 </div>
 
+
+---
+title: "android cli"
+level: 3
 ---
 
 # [android cli](https://developer.android.com/tools/agents/android-cli)
@@ -404,6 +486,10 @@ class: visual-slide
   - analyser les APK, les tester
 - Donne aux agents accès à la base de connaissances Android (**android skills**)
 
+
+---
+title: "android skills"
+level: 3
 ---
 
 # [android skills](https://developer.android.com/tools/agents/android-skills)
@@ -418,6 +504,10 @@ class: visual-slide
   - utiliser ML Kit ou LiteRT
 - Dans Android Studio on peut directement activer un skill avec `@skill-name`
 
+
+---
+title: "Stitch"
+level: 3
 ---
 
 # [Stitch](https://stitch.withgoogle.com/)
@@ -426,6 +516,10 @@ class: visual-slide
   <img src="./assets/stitch-pizza-project.png" alt="Stitch — Prototype d'application Pizza" class="ppt-img-card !max-h-92" />
 </div>
 
+
+---
+title: "Gemini API Starter"
+level: 3
 ---
 
 # Gemini API Starter
@@ -447,6 +541,10 @@ class: visual-slide
 </div>
 </div>
 
+
+---
+title: "SDK Gemini"
+level: 3
 ---
 
 # SDK Gemini
@@ -461,6 +559,10 @@ class: visual-slide
   - Classe `Client` qui fournit un `Models` qui fournit `generateContent`
 - Depuis 2025, pour Android, Google conseille [Firebase AI Logic](https://firebase.google.com/products/firebase-ai-logic)
 
+
+---
+title: "Clé d’API"
+level: 3
 ---
 
 # Clé d’API
@@ -474,6 +576,10 @@ class: visual-slide
   - sur Android on utilise le ***Secrets Gradle Plugin***
 
 
+
+---
+title: "Installation du Secrets Gradle Plugin"
+level: 3
 ---
 
 # Installation du [Secrets Gradle Plugin](https://github.com/google/secrets-gradle-plugin/tree/main)
@@ -506,6 +612,9 @@ apiKey=YOUR_API_KEY
 
 </div>
 
+---
+title: "generative-ai SDK"
+level: 3
 ---
 
 # [generative-ai SDK](https://github.com/DonatiLeo/kotlin-generativeai-sample)
@@ -545,6 +654,10 @@ fun main() : Unit = runBlocking {
 </div>
 </div>
 
+
+---
+title: "Android simple avec generative-ai"
+level: 3
 ---
 
 # [Android simple](https://github.com/UniCA-EMSI-CASA-IA2/kotlin-gemini) avec generative-ai
@@ -622,6 +735,9 @@ fun QuestionReponse(
 </div>
 
 ---
+title: "kotlin genai SDK"
+level: 3
+---
 
 # [kotlin genai SDK](https://github.com/googleapis/kotlin-genai)
 
@@ -658,6 +774,10 @@ fun main() {
 </div>
 </div>
 
+
+---
+title: "Firebase"
+level: 3
 ---
 
 # Firebase
@@ -673,6 +793,10 @@ fun main() {
   - Firebase est un serveur intermédiaire entre le front (Android) et le back (le LLM sur le cloud)
   - Les clés d’API ne sont pas exposées dans le front
 
+
+---
+title: "Firebase AI Logic"
+level: 3
 ---
 
 # [Firebase AI Logic](https://firebase.google.com/products/firebase-ai-logic)
@@ -694,6 +818,10 @@ fun main() {
 </div>
 </div>
 
+
+---
+title: "Firebase AI Logic"
+level: 3
 ---
 
 # Firebase AI Logic
@@ -714,6 +842,10 @@ fun main() {
 </div>
 </div>
 
+
+---
+title: "Exemple avec firebase"
+level: 3
 ---
 
 # Exemple avec firebase
@@ -739,6 +871,10 @@ print(response.text)
 
 </div>
 
+
+---
+title: "Modèles accessibles via Firebase"
+level: 3
 ---
 
 # Modèles accessibles via Firebase
@@ -761,6 +897,10 @@ print(response.text)
 </div>
 </div>
 
+
+---
+title: "ViewModel de chat"
+level: 3
 ---
 
 # ViewModel de chat
@@ -770,29 +910,29 @@ print(response.text)
   - On initialise le chat
   - L’historique du chat devient flux qui distribue des `ChatMessage`
 
+
+---
+title: "LLM via API REST"
+level: 1
 ---
 
 # Programmation Mobile et IA
 
-<div class="grid grid-cols-12 gap-6 items-center">
-<div class="col-span-5">
-
-- Kotlin et IA
-  1. <Link to="3">IA et Smartphone</Link>
-  2. <Link to="10">Outils IA</Link>
-  3. <Link to="22">Google AI</Link>
-  4. <span class="toc-active"><Link to="44">LLM via API REST</Link></span>
-  5. <Link to="50">MCP</Link>
-  6. <Link to="58">Agents IA avec KOOG</Link>
-  7. <Link to="79">Edge AI</Link>
-  8. <Link to="96">ML avec Kotlin</Link>
-
-</div>
-<div class="col-span-7 flex justify-center">
-  <img src="./assets/openai-api-mindmap.png" alt="OpenAI API JSON Request" class="ppt-img-card !max-h-88 bg-white p-1" />
-</div>
+<div class="agenda-grid">
+  <div class="agenda-left">
+    <p>Chapitre 3 : Kotlin et IA</p>
+    <Toc maxDepth="1" />
+  </div>
+  <div v-click class="agenda-right" style="--chapter: '4.'">
+    <h3>4. LLM via API REST</h3>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
+  </div>
 </div>
 
+
+---
+title: "API OpenAI"
+level: 3
 ---
 
 # API OpenAI
@@ -807,6 +947,10 @@ print(response.text)
   - `user`
   - `assistant`
 
+
+---
+title: "OpenAI API format"
+level: 3
 ---
 
 # OpenAI API format
@@ -851,6 +995,10 @@ print(response.text)
 </div>
 </div>
 
+
+---
+title: "Format de réponse"
+level: 3
 ---
 
 # Format de réponse
@@ -890,6 +1038,10 @@ print(response.text)
 </div>
 </div>
 
+
+---
+title: "Accès REST en kotlin"
+level: 3
 ---
 
 # Accès REST en kotlin
@@ -909,6 +1061,10 @@ print(response.text)
     - Encapsule le `Character` avec son contexte
     - Expose une méthode `chat` qui prend une question (`String`) et renvoie la réponse (`String`)
 
+
+---
+title: "Ktor-REST"
+level: 3
 ---
 
 # [Ktor-REST](https://github.com/UniCA-EMSI-CASA-IA2/kotlin-ktor-ia)
@@ -1145,19 +1301,27 @@ class LLM(
 </v-switch>
 
 ---
+title: "MCP"
+level: 1
+---
 
 # Programmation Mobile et IA
 
-- Kotlin et IA
-  1. <Link to="3">IA et Smartphone</Link>
-  2. <Link to="10">Outils IA</Link>
-  3. <Link to="22">Google AI</Link>
-  4. <Link to="44">LLM via API REST</Link>
-  5. <span class="toc-active"><Link to="50">MCP</Link></span>
-  6. <Link to="58">Agents IA avec KOOG</Link>
-  7. <Link to="79">Edge AI</Link>
-  8. <Link to="96">ML avec Kotlin</Link>
+<div class="agenda-grid">
+  <div class="agenda-left">
+    <p>Chapitre 3 : Kotlin et IA</p>
+    <Toc maxDepth="1" />
+  </div>
+  <div v-click class="agenda-right" style="--chapter: '5.'">
+    <h3>5. MCP</h3>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
+  </div>
+</div>
 
+
+---
+title: "Model Context Protocol"
+level: 3
 ---
 
 # [Model Context Protocol](https://modelcontextprotocol.io/about)
@@ -1182,6 +1346,10 @@ class LLM(
 </div>
 </div>
 
+
+---
+title: "Architecture générale"
+level: 3
 ---
 
 # Architecture générale
@@ -1207,6 +1375,10 @@ class LLM(
 </div>
 </div>
 
+
+---
+title: "Annuaire des serveurs MCP"
+level: 3
 ---
 
 # Annuaire des [serveurs MCP](https://github.com/modelcontextprotocol/servers?tab=readme-ov-file#%EF%B8%8F-official-integrations)
@@ -1218,6 +1390,10 @@ class LLM(
   <img src="./assets/mcp-directory.png" alt="MCP Directory" class="ppt-img-card !max-h-64" />
 </div>
 
+
+---
+title: "Exemples de serveurs MCP"
+level: 3
 ---
 
 # Exemples de serveurs MCP
@@ -1275,6 +1451,10 @@ class LLM(
 </div>
 </div>
 
+
+---
+title: "Quels clients MCP ?"
+level: 3
 ---
 
 # Quels [clients MCP](https://modelcontextprotocol.io/clients) ?
@@ -1305,6 +1485,10 @@ Les outils IA qui font office de client MCP sont :
 </div>
 </div>
 
+
+---
+title: "Ajouter un serveur MCP"
+level: 3
 ---
 
 # Ajouter un serveur MCP
@@ -1320,6 +1504,10 @@ Les outils IA qui font office de client MCP sont :
     - **env** : variables d’environnement à passer
     - **disabled** : booléen pour activer ou désactiver le serveur dans cette configuration
 
+
+---
+title: "Ecrire un serveur MCP en kotlin"
+level: 3
 ---
 
 # Ecrire un serveur MCP en kotlin
@@ -1336,20 +1524,29 @@ Les outils IA qui font office de client MCP sont :
     - permet de créer le serveur MCP et d’y ajouter des outils (utilise Ktor)
 - [Voir sur github](https://github.com/modelcontextprotocol/kotlin-sdk)
 
+
+---
+title: "Agents IA avec KOOG"
+level: 1
 ---
 
 # Programmation Mobile et IA
 
-- Kotlin et IA
-  1. <Link to="3">IA et Smartphone</Link>
-  2. <Link to="10">Outils IA</Link>
-  3. <Link to="22">Google AI</Link>
-  4. <Link to="44">LLM via API REST</Link>
-  5. <Link to="50">MCP</Link>
-  6. <span class="toc-active"><Link to="58">Agents IA avec KOOG</Link></span>
-  7. <Link to="79">Edge AI</Link>
-  8. <Link to="96">ML avec Kotlin</Link>
+<div class="agenda-grid">
+  <div class="agenda-left">
+    <p>Chapitre 3 : Kotlin et IA</p>
+    <Toc maxDepth="1" />
+  </div>
+  <div v-click class="agenda-right" style="--chapter: '6.'">
+    <h3>6. Agents IA avec KOOG</h3>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
+  </div>
+</div>
 
+
+---
+title: "Koog"
+level: 3
 ---
 
 # Koog
@@ -1365,6 +1562,10 @@ Les outils IA qui font office de client MCP sont :
   - Koog sur [github](https://github.com/JetBrains/koog)
   - Documentation Koog officielle : [https://docs.koog.ai/](https://docs.koog.ai/)
 
+
+---
+title: "Caractéristiques de Koog"
+level: 3
 ---
 
 # Caractéristiques de Koog
@@ -1379,6 +1580,10 @@ Les outils IA qui font office de client MCP sont :
 - Accessible avec Kotlin **Multiplatform**
 - Intégration avec [Ktor](https://docs.koog.ai/ktor-plugin/) et [Spring Boot](https://docs.koog.ai/spring-boot/)
 
+
+---
+title: "Fournisseurs de LLM accessibles"
+level: 3
 ---
 
 # Fournisseurs de LLM accessibles
@@ -1393,6 +1598,10 @@ Les outils IA qui font office de client MCP sont :
 - Ollama : permet d’interagir avec des LLM locaux
 - Bedrock
 
+
+---
+title: "Glossaire autour des Agents"
+level: 3
 ---
 
 # Glossaire autour des **Agents**
@@ -1405,6 +1614,10 @@ Les outils IA qui font office de client MCP sont :
 - **Contexte** : environnement fourni à un LLM composé de l’historique des conversations et de la liste des outils disponibles
 - **Session LLM**
 
+
+---
+title: "Architecture d’un agent Koog"
+level: 3
 ---
 
 # Architecture d’un agent Koog
@@ -1414,6 +1627,10 @@ Les outils IA qui font office de client MCP sont :
 - **tools** : l’agent utilise des outils pour interagir avec des sources externes ou d’autres services (via des MCP)
 - **features** : permettent d’augmenter les capacités de l’agent
 
+
+---
+title: "Typologies d’agents Koog"
+level: 3
 ---
 
 # Typologies d’agents Koog
@@ -1423,6 +1640,10 @@ Les outils IA qui font office de client MCP sont :
 - **Functional** : la logique de l’agent est implémentée comme une fonction qui utilise un input, interagit avec le LLM, appelle des outils puis produit un output
 - **Planner** : agents qui de façon autonome exécutent une suite de tâches de façon itérative jusqu’à obtenir un certain résultat
 
+
+---
+title: "agent Koog basic"
+level: 3
 ---
 
 # agent Koog basic
@@ -1449,6 +1670,9 @@ fun main() = runBlocking {
 
 </div>
 
+---
+title: "Tools"
+level: 3
 ---
 
 # Tools
@@ -1479,6 +1703,10 @@ val toolRegistry = ToolRegistry {
 
 </div>
 
+
+---
+title: "Itérations"
+level: 3
 ---
 
 # Itérations
@@ -1487,6 +1715,10 @@ val toolRegistry = ToolRegistry {
 - Cette limite doit être adaptée au type de tâches et de tools que l’agent doit exécuter
   - `10` par exemple est une bonne limite pour un agent simple
 
+
+---
+title: "Test et debug de l’agent"
+level: 3
 ---
 
 # Test et debug de l’agent
@@ -1510,6 +1742,10 @@ val agent = AIAgent(
 
 </div>
 
+
+---
+title: "Graph based Agents"
+level: 3
 ---
 
 # Graph based Agents
@@ -1526,6 +1762,10 @@ val agent = AIAgent(
 </div>
 
 
+
+---
+title: "Prompt"
+level: 3
 ---
 
 # Prompt
@@ -1539,6 +1779,10 @@ val agent = AIAgent(
 - On peut intégrer l’appel de tools parmi les messages du prompt
 - On peut ajouter aussi du contenu **multimodal** aux messages `user`
 
+
+---
+title: "Prompt Koog — Exemple"
+level: 3
 ---
 
 <div class="compact-code max-w-3xl mx-auto pt-2">
@@ -1568,6 +1812,10 @@ val prompt = prompt("calculator_example") {
 
 </div>
 
+
+---
+title: "Feature"
+level: 3
 ---
 
 # Feature
@@ -1579,6 +1827,10 @@ val prompt = prompt("calculator_example") {
 - Agent persistence
 - Open Telemetry
 
+
+---
+title: "Chat History"
+level: 3
 ---
 
 # Chat History
@@ -1629,6 +1881,10 @@ suspend fun main() {
 </template>
 </v-switch>
 
+
+---
+title: "Model Context Protocol"
+level: 3
 ---
 
 # [Model Context Protocol](https://docs.koog.ai/model-context-protocol/)
@@ -1649,6 +1905,10 @@ val toolRegistry = McpToolRegistryProvider.fromClient(
 
 </div>
 
+
+---
+title: "A2A dans Koog"
+level: 3
 ---
 
 # [A2A dans Koog](https://docs.koog.ai/a2a/)
@@ -1659,6 +1919,10 @@ val toolRegistry = McpToolRegistryProvider.fromClient(
 - L’intégration A2A de Koog est un ensemble de classes qui simplifient l’intégration de ce protocole au sein des agents Koog
   - toujours en beta
 
+
+---
+title: "ACP dans Koog"
+level: 3
 ---
 
 # [ACP dans Koog](https://docs.koog.ai/agent-client-protocol/)
@@ -1670,6 +1934,10 @@ val toolRegistry = McpToolRegistryProvider.fromClient(
   - implémenter les interfaces `AgentSupport` et `AgentSession`
     - redéfinition de la méthode `prompt()` qui renvoie un `Flow` de `Event`
 
+
+---
+title: "A2UI"
+level: 3
 ---
 
 # [A2UI](https://developer.android.com/develop/ui/compose/agentic)
@@ -1679,6 +1947,10 @@ val toolRegistry = McpToolRegistryProvider.fromClient(
 - [Vidéo de démo](https://developer.android.com/static/images/develop/ui/compose/agentic/compose-agentic-flow.mp4)
 - On peut tester le protocole avec le site [A2UI Composer](https://a2ui-project.github.io/composer/)
 
+
+---
+title: "AppFunctions"
+level: 3
 ---
 
 # [AppFunctions](https://developer.android.com/ai/appfunctions)
@@ -1692,20 +1964,29 @@ val toolRegistry = McpToolRegistryProvider.fromClient(
   - avec commentaires KDoc qui expliquent ce que fait la fonction
 - Exemple [ici](https://github.com/android/appfunctions)
 
+
+---
+title: "Edge AI"
+level: 1
 ---
 
 # Programmation Mobile et IA
 
-- Kotlin et IA
-  1. <Link to="3">IA et Smartphone</Link>
-  2. <Link to="10">Outils IA</Link>
-  3. <Link to="22">Google AI</Link>
-  4. <Link to="44">LLM via API REST</Link>
-  5. <Link to="50">MCP</Link>
-  6. <Link to="58">Agents IA avec KOOG</Link>
-  7. <span class="toc-active"><Link to="79">Edge AI</Link></span>
-  8. <Link to="96">ML avec Kotlin</Link>
+<div class="agenda-grid">
+  <div class="agenda-left">
+    <p>Chapitre 3 : Kotlin et IA</p>
+    <Toc maxDepth="1" />
+  </div>
+  <div v-click class="agenda-right" style="--chapter: '7.'">
+    <h3>7. Edge AI</h3>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
+  </div>
+</div>
 
+
+---
+title: "Edge AI"
+level: 3
 ---
 
 # Edge AI
@@ -1714,6 +1995,10 @@ val toolRegistry = McpToolRegistryProvider.fromClient(
 - Donc les modèles entraînés embarqués sur le smartphone rentrent dans cette catégorie
 - [https://ai.google.dev/edge](https://ai.google.dev/edge?hl=fr)
 
+
+---
+title: "Gemini Nano"
+level: 3
 ---
 
 # Gemini Nano
@@ -1728,6 +2013,10 @@ val toolRegistry = McpToolRegistryProvider.fromClient(
   - Exécuter les requêtes
 - Gemini Nano tourne grâce au service AICore de Android
 
+
+---
+title: "Avantage du modèle embarqué"
+level: 3
 ---
 
 # Avantage du modèle embarqué
@@ -1740,6 +2029,10 @@ val toolRegistry = McpToolRegistryProvider.fromClient(
 - Inconvénient : ce modèle plus petit est du coup moins performant et plus source d’erreurs dans les réponses
 - [https://github.com/android/ai-samples](https://github.com/android/ai-samples) pour un exemple d’utilisation
 
+
+---
+title: "Android AICore"
+level: 3
 ---
 
 # Android AICore
@@ -1764,6 +2057,10 @@ val toolRegistry = McpToolRegistryProvider.fromClient(
   <a href="https://play.google.com/store/apps/details?id=com.google.android.aicore">https://play.google.com/store/apps/details?id=com.google.android.aicore</a>
 </div>
 
+
+---
+title: "Modèles embarqués"
+level: 3
 ---
 
 # Modèles embarqués
@@ -1781,12 +2078,20 @@ val toolRegistry = McpToolRegistryProvider.fromClient(
     - [HuggingFace](https://huggingface.co/)
     - [Kaggle](https://www.kaggle.com/models?framework=tfLite)
 
+
+---
+title: "Kaggle LiteRT Models"
+level: 3
 ---
 
 <div class="flex justify-center items-center h-full pt-2">
   <img src="./assets/kaggle-litert-models.png" alt="Kaggle LiteRT Models" class="ppt-img-card !max-h-108" />
 </div>
 
+
+---
+title: "LiteRT"
+level: 3
 ---
 
 # LiteRT
@@ -1800,6 +2105,10 @@ val toolRegistry = McpToolRegistryProvider.fromClient(
   <img src="./assets/litert-logo.png" alt="LiteRT Logo" class="h-24 object-contain rounded-lg bg-white px-3 py-1" />
 </div>
 
+
+---
+title: "LiteRT-RM"
+level: 3
 ---
 
 # [LiteRT-RM](https://developers.google.com/edge/litert-lm)
@@ -1809,6 +2118,10 @@ val toolRegistry = McpToolRegistryProvider.fromClient(
   - pour lancer des modèles `.litertlm` sur Linux, macOS, Android, et Raspberry Pi
 - [Exemples LiteRT sur Github](https://github.com/google-ai-edge/litert-samples)
 
+
+---
+title: "Exemple LiteRT"
+level: 3
 ---
 
 # Exemple LiteRT
@@ -1838,6 +2151,10 @@ val output = outputBuffers.get(0).readFloat()
 
 </div>
 
+
+---
+title: "Bibliothèque ModelMaker"
+level: 3
 ---
 
 # Bibliothèque [ModelMaker](https://developers.google.com/edge/litert/libraries/modify)
@@ -1852,6 +2169,10 @@ val output = outputBuffers.get(0).readFloat()
   - Recommendation
   - Searcher
 
+
+---
+title: "Android Studio Model Binding"
+level: 3
 ---
 
 # Android Studio Model Binding
@@ -1919,6 +2240,10 @@ model.close()
 </template>
 </v-switch>
 
+
+---
+title: "MediaPipe"
+level: 3
 ---
 
 # MediaPipe
@@ -1932,6 +2257,10 @@ model.close()
   - tâches MediaPipe
   - modèles pré-entraînés MediaPipe
 
+
+---
+title: "MediaPipe Solutions"
+level: 3
 ---
 
 # MediaPipe Solutions
@@ -1953,6 +2282,10 @@ model.close()
 </div>
 </div>
 
+
+---
+title: "Exemple"
+level: 3
 ---
 
 # Exemple
@@ -1983,6 +2316,10 @@ logger.atInfo().log("result: $result")
 
 </div>
 
+
+---
+title: "Google AI Edge Gallery"
+level: 3
 ---
 
 # [Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)
@@ -1991,6 +2328,10 @@ logger.atInfo().log("result: $result")
   <img src="./assets/ai-edge-gallery.png" alt="Google AI Edge Gallery" class="ppt-img-card !max-h-92" />
 </div>
 
+
+---
+title: "MediaPipe Studio"
+level: 3
 ---
 
 # MediaPipe Studio
@@ -2007,20 +2348,29 @@ logger.atInfo().log("result: $result")
 </div>
 </div>
 
+
+---
+title: "ML avec Kotlin"
+level: 1
 ---
 
 # Programmation Mobile et IA
 
-- Kotlin et IA
-  1. <Link to="3">IA et Smartphone</Link>
-  2. <Link to="10">Outils IA</Link>
-  3. <Link to="22">Google AI</Link>
-  4. <Link to="44">LLM via API REST</Link>
-  5. <Link to="50">MCP</Link>
-  6. <Link to="58">Agents IA avec KOOG</Link>
-  7. <Link to="79">Edge AI</Link>
-  8. <span class="toc-active"><Link to="96">ML avec Kotlin</Link></span>
+<div class="agenda-grid">
+  <div class="agenda-left">
+    <p>Chapitre 3 : Kotlin et IA</p>
+    <Toc maxDepth="1" />
+  </div>
+  <div v-click class="agenda-right" style="--chapter: '8.'">
+    <h3>8. ML avec Kotlin</h3>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
+  </div>
+</div>
 
+
+---
+title: "AI Friendly"
+level: 3
 ---
 
 # [AI Friendly](https://blog.jetbrains.com/ai/)
@@ -2029,6 +2379,10 @@ logger.atInfo().log("result: $result")
   <img src="./assets/ai-friendly-kotlin.png" alt="AI-Friendly Programming Languages" class="ppt-img-card !max-h-80" />
 </div>
 
+
+---
+title: "Kotlin Dataframe"
+level: 3
 ---
 
 # Kotlin Dataframe
@@ -2041,6 +2395,10 @@ logger.atInfo().log("result: $result")
   <img src="./assets/kotlin-dataframe-logo.png" alt="Kotlin DataFrame" class="h-16 object-contain rounded bg-white px-3 py-1.5" />
 </div>
 
+
+---
+title: "Exemple d’utilisation des DataFrame"
+level: 3
 ---
 
 # Exemple d’utilisation des DataFrame
@@ -2068,6 +2426,10 @@ df.groupBy { pclass }.aggregate {
 
 </div>
 
+
+---
+title: "Kandy"
+level: 3
 ---
 
 # Kandy
@@ -2088,6 +2450,10 @@ df.groupBy { pclass }.aggregate {
 </div>
 </div>
 
+
+---
+title: "ML KIT"
+level: 3
 ---
 
 # [ML KIT](https://developers.google.com/ml-kit?hl=fr)
@@ -2106,6 +2472,10 @@ df.groupBy { pclass }.aggregate {
 </div>
 </div>
 
+
+---
+title: "ADK pour Android"
+level: 3
 ---
 
 # [ADK](https://developer.android.com/ai/adk) pour Android
@@ -2115,6 +2485,10 @@ df.groupBy { pclass }.aggregate {
 - ADK pour Android permet de créer des agents avancés directement dans l’app Android
 - Alternative à Koog
 
+
+---
+title: "Kotlin DeepLearning"
+level: 3
 ---
 
 # Kotlin DeepLearning
@@ -2137,6 +2511,9 @@ df.groupBy { pclass }.aggregate {
 </div>
 
 ---
+title: "LeNet avec KotlinDL"
+level: 3
+---
 
 # LeNet avec KotlinDL
 
@@ -2157,6 +2534,10 @@ df.groupBy { pclass }.aggregate {
 </div>
 </div>
 
+
+---
+title: "ONNX Runtime"
+level: 3
 ---
 
 # ONNX Runtime

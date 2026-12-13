@@ -19,6 +19,7 @@ fonts:
   mono: JetBrains Mono, Fira Code, Consolas, monospace
   provider: none
 class: cover-slide
+hideInToc: true
 ---
 
 <div class="cover-hero">
@@ -34,6 +35,10 @@ class: cover-slide
   <img src="./assets/cover-android-kotlin.png" alt="Android et Kotlin" class="cover-cube" />
 </div>
 
+
+---
+title: "Objectifs"
+level: 1
 ---
 
 # Objectifs
@@ -44,6 +49,10 @@ class: cover-slide
 - Étendre ces concepts à d’autres plateformes avec **KMP**
 - Utiliser Kotlin pour intégrer l’**IA** dans une application
 
+
+---
+title: "Plan"
+level: 3
 ---
 
 # Plan
@@ -55,6 +64,10 @@ Quatre parties :
 3. **Kotlin Multiplatform (KMP)** et Compose Multiplatform
 4. **Écosystème Kotlin pour l’Intelligence Artificielle**
 
+
+---
+title: "Évaluation"
+level: 3
 ---
 
 # Évaluation
@@ -64,6 +77,10 @@ Quatre parties :
 - **TD2** en Android : **15 %**
 - **TD3** avec IA : **15 %**
 
+
+---
+title: "Support de cours"
+level: 3
 ---
 
 # Support de cours
@@ -77,6 +94,10 @@ Quatre parties :
   - faire des commits et des push pour mettre à jour le repo classroom
   - en respectant les délais
 
+
+---
+title: "Pré-requis"
+level: 3
 ---
 
 # Pré-requis
@@ -86,6 +107,10 @@ Quatre parties :
 - **Git** et **GitHub**
 - Outils d’automatisation de build : **Maven / Gradle**
 
+
+---
+title: "Histoire d’Android"
+level: 1
 ---
 
 # Histoire d’Android
@@ -109,6 +134,10 @@ Quatre parties :
 </div>
 </div>
 
+
+---
+title: "Android et Kotlin"
+level: 3
 ---
 
 # Android et Kotlin
@@ -129,6 +158,10 @@ Quatre parties :
 </div>
 </div>
 
+
+---
+title: "Android Moderne"
+level: 3
 ---
 
 # Android Moderne
@@ -153,6 +186,10 @@ Quatre parties :
 </div>
 </div>
 
+
+---
+title: "Histoire de Kotlin"
+level: 1
 ---
 
 # Histoire de [Kotlin](https://kotlinlang.org/)
@@ -173,6 +210,10 @@ Quatre parties :
 </div>
 </div>
 
+
+---
+title: "JetBrains"
+level: 3
 ---
 
 # JetBrains
@@ -198,6 +239,10 @@ Quatre parties :
 </div>
 </div>
 
+
+---
+title: "Île de Kotline"
+level: 3
 ---
 
 # Île de Kotline
@@ -212,6 +257,9 @@ Quatre parties :
 </div>
 
 ---
+title: "Objectifs du langage"
+level: 3
+---
 
 # Objectifs du langage
 
@@ -223,6 +271,10 @@ Quatre parties :
 - Faciliter le développement d’applications Android
 - Ajouter plus de sécurité et de testabilité
 
+
+---
+title: "Caractéristiques du langage"
+level: 3
 ---
 
 # Caractéristiques du langage
@@ -236,6 +288,10 @@ Quatre parties :
 - Asynchronicité
 - Important écosystème
 
+
+---
+title: "Kotlin vs. Java dans Android"
+level: 3
 ---
 
 # Kotlin vs. Java dans Android
@@ -259,6 +315,10 @@ Quatre parties :
 </div>
 </div>
 
+
+---
+title: "Écosystème Kotlin"
+level: 3
 ---
 
 # Écosystème Kotlin
@@ -275,6 +335,10 @@ Aujourd’hui Kotlin n’est plus seulement dans le monde Android :
 - Kotlin pour le Machine Learning avec **Kotlin Notebooks**
 - Kotlin pour développer des agents IA avec **Koog**
 
+
+---
+title: "JetBrains et IA"
+level: 3
 ---
 
 # JetBrains et IA
@@ -299,6 +363,9 @@ Aujourd’hui Kotlin n’est plus seulement dans le monde Android :
 </div>
 </div>
 
+---
+title: "JetBrains Education"
+level: 3
 ---
 
 # JetBrains Education

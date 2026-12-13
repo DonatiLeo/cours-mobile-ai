@@ -19,6 +19,7 @@ fonts:
   mono: JetBrains Mono, Fira Code, Consolas, monospace
   provider: none
 class: cover-slide
+hideInToc: true
 ---
 
 <div class="cover-hero">
@@ -33,19 +34,29 @@ class: cover-slide
   </div>
 </div>
 
+
+---
+title: "Kotlin Multiplatform"
+level: 1
 ---
 
 # Programmation Mobile et IA
 
-<div class="agenda-single">
-  <p>• KMP</p>
-  <ol>
-    <li class="active"><Link to="3">Kotlin Multiplatform</Link></li>
-    <li><Link to="17">Compose Multiplatform</Link></li>
-    <li><Link to="25">Exemples</Link></li>
-  </ol>
+<div class="agenda-grid">
+  <div class="agenda-left">
+    <p>Chapitre 4 : Kotlin Multiplatform</p>
+    <Toc maxDepth="1" />
+  </div>
+  <div v-click class="agenda-right" style="--chapter: '1.'">
+    <h3>1. Kotlin Multiplatform</h3>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
+  </div>
 </div>
 
+
+---
+title: "Kotlin Multiplatform"
+level: 3
 ---
 
 # Kotlin Multiplatform
@@ -54,6 +65,10 @@ class: cover-slide
   <img src="./assets/kmp-hero.png" alt="Kotlin Multiplatform — Android, iOS, Web, Desktop, Server" class="ppt-img-card !max-h-[410px]" />
 </div>
 
+
+---
+title: "Kotlin Multiplatform"
+level: 3
 ---
 
 # [Kotlin Multiplatform](https://kotlinlang.org/multiplatform/)
@@ -61,6 +76,9 @@ class: cover-slide
 - **Kotlin Multiplatform (KMP)** est une technologie qui permet de créer des applications sur différentes plateformes et de réutiliser de façon efficace le même code tout en conservant les avantages du développement natif.
 - En **2024**, Google annonce le support de KMP pour Android de façon à partager la *Business Logic* des applications sur différentes plateformes.
 
+---
+title: "Plateformes cibles"
+level: 3
 ---
 
 # Plateformes cibles
@@ -82,6 +100,10 @@ class: cover-slide
 
 </div>
 
+
+---
+title: "Fonctionnement"
+level: 3
 ---
 
 # Fonctionnement
@@ -96,6 +118,10 @@ class: cover-slide
   - on utilise **Compose Multiplatform** pour définir des UI modernes communes pour macOS, Windows ou Linux via la JVM
 - [https://www.jetbrains.com/kotlin-multiplatform/](https://www.jetbrains.com/kotlin-multiplatform/)
 
+
+---
+title: "Target"
+level: 3
 ---
 
 # Target
@@ -106,6 +132,10 @@ class: cover-slide
 - En plus du code spécifique à chaque target, il y a le code partagé dans `commonMain`
   - ne peut rien utiliser de spécifique à une plateforme, mais peut utiliser la librairie multiplateforme
 
+
+---
+title: "Système de fichiers"
+level: 3
 ---
 
 # Système de fichiers
@@ -114,6 +144,10 @@ class: cover-slide
   <img src="./assets/kmp-filesystem.png" alt="Arborescence des source sets KMP" class="ppt-img-card !max-h-[380px]" />
 </div>
 
+
+---
+title: "Hiérarchie d’un projet KMP"
+level: 3
 ---
 
 # Hiérarchie d’un projet KMP
@@ -135,6 +169,10 @@ kotlin {
 </div>
 </div>
 
+
+---
+title: "Dépendances"
+level: 3
 ---
 
 # Dépendances
@@ -167,6 +205,10 @@ sourceSets {
 
 </div>
 
+
+---
+title: "Assemblage des modules"
+level: 3
 ---
 
 # Assemblage des modules
@@ -177,6 +219,10 @@ sourceSets {
   <img src="./assets/kmp-gradle-modules.png" alt="Gradle assemble commonMain avec androidMain et iosMain" class="ppt-img-card !max-h-[320px] ppt-diagram-light" />
 </div>
 
+
+---
+title: "expect / actual"
+level: 3
 ---
 
 # expect / actual
@@ -186,6 +232,10 @@ sourceSets {
   - dans le source set spécifique à une target, on déclare le même code (fonction ou classe) avec le mot-clé `actual`
 - C’est lors de la compilation pour une cible donnée que le compilateur fait le lien entre les déclarations `expect` et celles `actual` pour intégrer le code spécifique.
 
+
+---
+title: "Exemple expect / actual"
+level: 3
 ---
 
 # Exemple `expect` / `actual`
@@ -238,6 +288,10 @@ actual fun buildIdentity() = Identity(
 </div>
 </div>
 
+
+---
+title: "Cross-platform frameworks"
+level: 3
 ---
 
 # Cross-platform frameworks
@@ -259,6 +313,10 @@ actual fun buildIdentity() = Identity(
 Source : <a href="https://kotlinlang.org/docs/multiplatform/cross-platform-mobile-development.html#cross-platform-framework-comparison">kotlinlang.org/docs/multiplatform/cross-platform-mobile-development.html</a>
 </p>
 
+
+---
+title: "Use cases pour KMP"
+level: 3
 ---
 
 # [Use cases pour KMP](https://kotlinlang.org/case-studies/?type=multiplatform)
@@ -277,19 +335,29 @@ Source : <a href="https://kotlinlang.org/docs/multiplatform/cross-platform-mobil
   <img src="./assets/usecase-11.png" alt="Use case 11" class="max-h-20 rounded shadow" />
 </div>
 
+
+---
+title: "Compose Multiplatform"
+level: 1
 ---
 
 # Programmation Mobile et IA
 
-<div class="agenda-single">
-  <p>• Partie IV : KMP</p>
-  <ol>
-    <li><Link to="3">Présentation</Link></li>
-    <li class="active"><Link to="17">Compose Multiplatform</Link></li>
-    <li><Link to="25">Exemples</Link></li>
-  </ol>
+<div class="agenda-grid">
+  <div class="agenda-left">
+    <p>Chapitre 4 : Kotlin Multiplatform</p>
+    <Toc maxDepth="1" />
+  </div>
+  <div v-click class="agenda-right" style="--chapter: '2.'">
+    <h3>2. Compose Multiplatform</h3>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
+  </div>
 </div>
 
+
+---
+title: "Compose Multiplatform"
+level: 3
 ---
 
 # [Compose Multiplatform](https://kotlinlang.org/compose-multiplatform/)
@@ -310,6 +378,10 @@ Source : <a href="https://kotlinlang.org/docs/multiplatform/cross-platform-mobil
 </div>
 </div>
 
+
+---
+title: "Plateformes supportées"
+level: 3
 ---
 
 # Plateformes supportées
@@ -318,6 +390,10 @@ Source : <a href="https://kotlinlang.org/docs/multiplatform/cross-platform-mobil
   <img src="./assets/compose-supported-platforms.png" alt="Supported platforms: iOS Stable, Android via Jetpack Compose, Desktop, Web Alpha" class="ppt-img-card !max-h-[380px]" />
 </div>
 
+
+---
+title: "Référence"
+level: 3
 ---
 
 # Référence
@@ -334,6 +410,10 @@ Source : <a href="https://kotlinlang.org/docs/multiplatform/cross-platform-mobil
 </div>
 </div>
 
+
+---
+title: "Jetpack Compose vs Compose Multiplatform"
+level: 3
 ---
 
 # Jetpack Compose vs Compose Multiplatform
@@ -344,6 +424,10 @@ Source : <a href="https://kotlinlang.org/docs/multiplatform/cross-platform-mobil
   <img src="./assets/jetpack-vs-cmp.png" alt="Jetpack Compose by Google vs Compose Multiplatform by JetBrains" class="ppt-img-card !max-h-[350px]" />
 </div>
 
+
+---
+title: "Navigation 3"
+level: 3
 ---
 
 # Navigation 3
@@ -355,6 +439,10 @@ Source : <a href="https://kotlinlang.org/docs/multiplatform/cross-platform-mobil
   - `NavDisplay`
   - `EntryProvider`
 
+
+---
+title: "ViewModel"
+level: 3
 ---
 
 # [ViewModel](https://kotlinlang.org/docs/multiplatform/compose-viewmodel.html)
@@ -362,6 +450,10 @@ Source : <a href="https://kotlinlang.org/docs/multiplatform/cross-platform-mobil
 - Compose Multiplatform propose d’utiliser des **ViewModels** dans le code commun (`commonMain`) et non seulement du côté d’Android
 - Utilise l’injection de dépendances (**DI**) via **Koin**
 
+
+---
+title: "API Compose spécifique à Desktop"
+level: 3
 ---
 
 # API Compose [spécifique à Desktop](https://www.jetbrains.com/help/kotlin-multiplatform-dev/compose-desktop-components.html)
@@ -381,19 +473,29 @@ Source : <a href="https://kotlinlang.org/docs/multiplatform/cross-platform-mobil
 </div>
 </div>
 
+
+---
+title: "Exemples"
+level: 1
 ---
 
 # Programmation Mobile
 
-<div class="agenda-single">
-  <p>• Partie IV : KMP</p>
-  <ol>
-    <li><Link to="3">Présentation</Link></li>
-    <li><Link to="17">Compose Multiplatform</Link></li>
-    <li class="active"><Link to="25">Exemples</Link></li>
-  </ol>
+<div class="agenda-grid">
+  <div class="agenda-left">
+    <p>Chapitre 4 : Kotlin Multiplatform</p>
+    <Toc maxDepth="1" />
+  </div>
+  <div v-click class="agenda-right" style="--chapter: '3.'">
+    <h3>3. Exemples</h3>
+    <Toc minDepth="2" maxDepth="2" mode="onlyCurrentTree" />
+  </div>
 </div>
 
+
+---
+title: "KMP Plugin"
+level: 3
 ---
 
 # KMP Plugin
@@ -404,6 +506,10 @@ Source : <a href="https://kotlinlang.org/docs/multiplatform/cross-platform-mobil
   <img src="./assets/kmp-plugin.png" alt="Kotlin Multiplatform Plugin JetBrains" class="ppt-img-card !max-h-[300px] ppt-diagram-light" />
 </div>
 
+
+---
+title: "Création d’un projet KMP"
+level: 3
 ---
 
 # Création d’un projet KMP
@@ -412,6 +518,10 @@ Source : <a href="https://kotlinlang.org/docs/multiplatform/cross-platform-mobil
   <img src="./assets/kmp-new-project.png" alt="Assistant New Project Kotlin Multiplatform dans IntelliJ IDEA" class="ppt-img-card !max-h-[410px]" />
 </div>
 
+
+---
+title: "Kotlin Multiplatform Wizard"
+level: 3
 ---
 
 # Kotlin Multiplatform Wizard
@@ -419,6 +529,10 @@ Source : <a href="https://kotlinlang.org/docs/multiplatform/cross-platform-mobil
 - Pour créer un projet KMP en ligne, utiliser le **Kotlin Multiplatform Wizard** :
   - [https://kmp.jetbrains.com/](https://kmp.jetbrains.com/)
 
+
+---
+title: "ImageViewer"
+level: 3
 ---
 
 # ImageViewer
