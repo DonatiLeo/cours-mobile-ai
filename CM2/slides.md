@@ -523,11 +523,11 @@ level: 2
    - puis quitter la composition.
 - La **recomposition** est déclenchée par Compose lorsque  **son état a changé.** 
 
-- Les composables sont par défaut sans état (*stateless*) : seuls pêuvent changer ses paramètres.
+- Les composables sont par défaut sans état (*stateless*) : seuls peuvent changer leurs paramètres.
 
 - Pour indiquer à Compose qu'il doit suivre l'état d'un objet, il doit y avoir dans le corps de la fonction composable une variable d'état locale d'un des types :
-  - [State<T>](https://developer.android.com/reference/kotlin/androidx/compose/runtime/State?hl=fr)
-  - [MutableState<T>](https://developer.android.com/reference/kotlin/androidx/compose/runtime/MutableState?hl=fr).
+  - [State\<T\>](https://developer.android.com/reference/kotlin/androidx/compose/runtime/State?hl=fr)
+  - [MutableState\<T\>](https://developer.android.com/reference/kotlin/androidx/compose/runtime/MutableState?hl=fr).
   
 </div>
 
@@ -726,7 +726,7 @@ level: 2
 
 
 ---
-title: "ViewModel"
+title: "MVVM"
 level: 3
 ---
 
@@ -741,7 +741,7 @@ level: 3
 
 
 ---
-title: "Exemple"
+title: "Exemple de ViewModel"
 level: 3
 ---
 
@@ -1168,11 +1168,17 @@ level: 2
 ---
 title: "Méthodes de Modifier"
 level: 3
+---
+
 # Fonctions de [modifier](https://developer.android.com/develop/ui/compose/modifiers)
 - `padding` : ajoute de l’espace autour d’un élément
 - `size` : pour changer la hauteur et largeur du composant
 - `fillMaxWidth` : pour occuper tout l’espace horizontal disponible
 - `clickable` : rend l’objet cliquable en lui donnant l’expression lambda à exécuter
+
+---
+title: "Couches"
+level: 1
 ---
 
 # Programmation Mobile et IA
@@ -1326,7 +1332,7 @@ level: 3
 
 ---
 title: "Repository"
-level: 3
+level: 2
 ---
 
 # Repository
@@ -1633,47 +1639,7 @@ level: 2
 <div class="ppt-cols-wide-code">
 <div>
 
-- **Persistence** : sauvegarde locale des données
 - **Room** est une librairie Jetpack qui offre une couche d’abstraction au-dessus de SQLite
-
-</div>
-<div class="code-2xs">
-
-```kotlin {lines:false}
-dependencies {
-    val room_version = "2.6.1"
-
-    implementation("androidx.room:room-runtime:$room_version")
-
-    // If this project uses any Kotlin source, use Kotlin Symbol Processing (KSP)
-    ksp("androidx.room:room-compiler:$room_version")
-
-    // If this project only uses Java source, use the Java annotationProcessor
-    annotationProcessor("androidx.room:room-compiler:$room_version")
-
-    // optional - Kotlin Extensions and Coroutines support for Room
-    implementation("androidx.room:room-ktx:$room_version")
-
-    // optional - RxJava2 / RxJava3 / Guava support for Room
-    implementation("androidx.room:room-rxjava2:$room_version")
-    implementation("androidx.room:room-rxjava3:$room_version")
-    implementation("androidx.room:room-guava:$room_version")
-}
-```
-
-</div>
-</div>
-
-
----
-title: "Composants de Room"
-level: 3
----
-
-# Composants de Room
-
-<div class="ppt-cols items-center">
-<div>
 
 - Trois principaux composants :
   - la classe **database** qui représente la BD
@@ -1681,10 +1647,12 @@ level: 3
   - le **DAO** (*Data Access Object*) qui offre les méthodes que l’app peut appeler pour accéder aux données : `query`, `update`, `insert`, `delete`
 
 </div>
+
 <div class="flex justify-center">
   <img src="./assets/room-architecture.png" alt="Architecture de Room" class="max-h-82 w-auto ppt-diagram-light" />
 </div>
 </div>
+
 
 
 ---
