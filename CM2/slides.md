@@ -71,7 +71,6 @@ level: 2
   - Prend en charge le build incrémental et/ou parallèle
 - Les versions plus récentes de Gradle utilisent des [catalogues de versions](https://developer.android.com/build/migrate-to-catalogs) (`toml`)
 
-
 ---
 title: "Fichiers de configuration"
 level: 2
