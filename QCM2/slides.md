@@ -55,7 +55,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Qu'est-ce qui caractérise l'approche déclarative de Jetpack Compose ?"
-  options-json="[{&quot;text&quot;:&quot;On décrit ce que l'interface doit être en fonction de l'état, et le framework décide comment la mettre à jour&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;On définit les vues dans des fichiers XML que l'on manipule ensuite depuis le code Kotlin&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;On décrit pas à pas les modifications à appliquer aux vues avec des appels setXXX()&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;On met à jour manuellement l'arbre des vues à chaque changement de données&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;On met à jour manuellement l&#x27;arbre des vues à chaque changement de données&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;On décrit pas à pas les modifications à appliquer aux vues avec des appels setXXX()&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;On décrit ce que l&#x27;interface doit être en fonction de l&#x27;état, et le framework décide comment la mettre à jour&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;On définit les vues dans des fichiers XML que l&#x27;on manipule ensuite depuis le code Kotlin&quot;,&quot;weight&quot;:0}]"
   feedback="Compose, comme SwiftUI ou React, déclare le résultat attendu et non les étapes : l'UI est une fonction de l'état."
 />
 
@@ -91,7 +91,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Dans Jetpack Compose, qu'appelle-t-on la recomposition ?"
-  options-json="[{&quot;text&quot;:&quot;Le redémarrage complet de l'activité après une rotation de l'écran&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La création de la composition lors de la première exécution des composables&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La ré-exécution des composables concernés lorsque l'état qu'ils lisent change, pour produire une nouvelle version de l'UI&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;La compilation incrémentale des fonctions composables par Gradle&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;La ré-exécution des composables concernés lorsque l&#x27;état qu&#x27;ils lisent change, pour produire une nouvelle version de l&#x27;UI&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;La compilation incrémentale des fonctions composables par Gradle&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Le redémarrage complet de l&#x27;activité après une rotation de l&#x27;écran&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La création de la composition lors de la première exécution des composables&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -109,7 +109,7 @@ class: cover-slide
   type="single"
   :is-html="true"
   prompt="Un composable déclare une simple variable locale &lt;code&gt;var compteur = 0&lt;/code&gt; et l'incrémente au clic sur un bouton. Que se passe-t-il ?"
-  options-json="[{&quot;text&quot;:&quot;L'affichage se met correctement à jour à chaque clic&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La valeur est automatiquement sauvegardée dans le ViewModel&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;L'affichage ne se met pas à jour : la variable n'est pas observée par Compose et elle est réinitialisée à chaque recomposition&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Le compilateur refuse de compiler le composable&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;La valeur est automatiquement sauvegardée dans le ViewModel&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;L&#x27;affichage ne se met pas à jour : la variable n&#x27;est pas observée par Compose et elle est réinitialisée à chaque recomposition&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Le compilateur refuse de compiler le composable&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;L&#x27;affichage se met correctement à jour à chaque clic&quot;,&quot;weight&quot;:0}]"
   feedback="Pour conserver un état il faut à la fois un état observable (mutableStateOf) et le mémoriser dans la composition (remember)."
 />
 
@@ -127,7 +127,7 @@ class: cover-slide
   type="single"
   :is-html="true"
   prompt="Dans l'instruction &lt;code&gt;var revenue by remember { mutableStateOf(0) }&lt;/code&gt;, quel est le rôle de &lt;code&gt;remember&lt;/code&gt; ?"
-  options-json="[{&quot;text&quot;:&quot;Sauvegarder la valeur sur le disque pour qu'elle survive à la fermeture de l'application&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Exécuter le calcul de la valeur dans une coroutine en arrière-plan&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Mémoriser la valeur dans la Composition lors de la composition initiale et la restituer lors des recompositions&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Rendre la valeur observable pour déclencher la recomposition&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Exécuter le calcul de la valeur dans une coroutine en arrière-plan&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Sauvegarder la valeur sur le disque pour qu&#x27;elle survive à la fermeture de l&#x27;application&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Rendre la valeur observable pour déclencher la recomposition&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Mémoriser la valeur dans la Composition lors de la composition initiale et la restituer lors des recompositions&quot;,&quot;weight&quot;:100}]"
   feedback="C'est mutableStateOf qui rend la valeur observable ; remember la rend persistante entre les recompositions."
 />
 
@@ -145,7 +145,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Dans le cadre du « state hoisting » (remontée de l'état), où faut-il héberger un état partagé ?"
-  options-json="[{&quot;text&quot;:&quot;Toujours dans le composable racine passé à setContent&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans chaque composable qui l'utilise, sous forme de copie locale&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans une variable globale (top-level) du fichier Kotlin&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans le plus petit ancêtre commun à tous les composables qui lisent et/ou écrivent cet état&quot;,&quot;weight&quot;:100}]"
+  options-json="[{&quot;text&quot;:&quot;Dans une variable globale (top-level) du fichier Kotlin&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans le plus petit ancêtre commun à tous les composables qui lisent et/ou écrivent cet état&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Dans chaque composable qui l&#x27;utilise, sous forme de copie locale&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Toujours dans le composable racine passé à setContent&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -163,7 +163,7 @@ class: cover-slide
   type="single"
   :is-html="true"
   prompt="On compare &lt;code&gt;Modifier.padding(16.dp).clickable { ... }&lt;/code&gt; et &lt;code&gt;Modifier.clickable { ... }.padding(16.dp)&lt;/code&gt;. Quelle affirmation est correcte ?"
-  options-json="[{&quot;text&quot;:&quot;Les deux écritures sont strictement équivalentes&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans le second cas la zone cliquable inclut le padding, dans le premier cas elle ne l'inclut pas&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Dans les deux cas le padding est ignoré car clickable redéfinit la taille&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La première écriture ne compile pas car clickable doit être appelé en premier&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Dans les deux cas le padding est ignoré car clickable redéfinit la taille&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La première écriture ne compile pas car clickable doit être appelé en premier&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans le second cas la zone cliquable inclut le padding, dans le premier cas elle ne l&#x27;inclut pas&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Les deux écritures sont strictement équivalentes&quot;,&quot;weight&quot;:0}]"
   feedback="L'ordre d'appel des fonctions de Modifier est important : chaque modificateur s'applique au résultat du précédent."
 />
 
@@ -199,7 +199,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Quel est l'avantage principal d'un ViewModel par rapport à un état stocké dans un composable avec remember ?"
-  options-json="[{&quot;text&quot;:&quot;Il conserve les données de l'UI lors des changements de configuration (rotation d'écran) et centralise la logique hors de l'UI&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Il permet de dessiner les composants Material plus rapidement&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Il remplace la couche de données et accède directement à la base SQLite&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Il supprime le besoin de recomposition&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Il conserve les données de l&#x27;UI lors des changements de configuration (rotation d&#x27;écran) et centralise la logique hors de l&#x27;UI&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Il supprime le besoin de recomposition&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Il remplace la couche de données et accède directement à la base SQLite&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Il permet de dessiner les composants Material plus rapidement&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -217,7 +217,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Que signifie le principe UDF (Unidirectional Data Flow) dans une application Compose ?"
-  options-json="[{&quot;text&quot;:&quot;L'UI et le ViewModel modifient librement le même état mutable&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Chaque composable possède sa propre copie modifiable de l'état&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;L'état descend du ViewModel vers l'UI et les événements remontent de l'UI vers le ViewModel&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Les données circulent uniquement de l'UI vers la base de données&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Chaque composable possède sa propre copie modifiable de l&#x27;état&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;L&#x27;UI et le ViewModel modifient librement le même état mutable&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Les données circulent uniquement de l&#x27;UI vers la base de données&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;L&#x27;état descend du ViewModel vers l&#x27;UI et les événements remontent de l&#x27;UI vers le ViewModel&quot;,&quot;weight&quot;:100}]"
   feedback=""
 />
 
@@ -235,7 +235,7 @@ class: cover-slide
   type="single"
   :is-html="true"
   prompt="Dans un ViewModel on trouve :&lt;br&gt;&lt;code&gt;private val _uiState = MutableStateFlow(UiState())&lt;/code&gt;&lt;br&gt;&lt;code&gt;val uiState: StateFlow&amp;lt;UiState&amp;gt; = _uiState.asStateFlow()&lt;/code&gt;&lt;br&gt;Pourquoi cette double déclaration ?"
-  options-json="[{&quot;text&quot;:&quot;Parce qu'un MutableStateFlow ne peut pas être lu par un composable&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour doubler les performances en ayant deux copies de l'état&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour exposer à l'UI un état en lecture seule, seul le ViewModel pouvant le modifier (source unique de vérité)&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Pour permettre à l'UI de modifier l'état sans passer par le ViewModel&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Parce qu&#x27;un MutableStateFlow ne peut pas être lu par un composable&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour permettre à l&#x27;UI de modifier l&#x27;état sans passer par le ViewModel&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour exposer à l&#x27;UI un état en lecture seule, seul le ViewModel pouvant le modifier (source unique de vérité)&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Pour doubler les performances en ayant deux copies de l&#x27;état&quot;,&quot;weight&quot;:0}]"
   feedback="SSOT : le propriétaire des données expose un type immuable et propose des fonctions pour le modifier."
 />
 
@@ -253,7 +253,7 @@ class: cover-slide
   type="single"
   :is-html="true"
   prompt="Pourquoi lance-t-on les traitements longs d'un ViewModel avec &lt;code&gt;viewModelScope.launch { ... }&lt;/code&gt; ?"
-  options-json="[{&quot;text&quot;:&quot;Parce que viewModelScope crée un nouveau thread système pour chaque appel&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour que la coroutine continue de s'exécuter après la fermeture de l'application&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Les coroutines sont liées au cycle de vie du ViewModel et sont automatiquement annulées lorsqu'il est détruit, sans bloquer le thread UI&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Pour exécuter le code de façon synchrone sur le thread principal&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Pour que la coroutine continue de s&#x27;exécuter après la fermeture de l&#x27;application&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour exécuter le code de façon synchrone sur le thread principal&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Les coroutines sont liées au cycle de vie du ViewModel et sont automatiquement annulées lorsqu&#x27;il est détruit, sans bloquer le thread UI&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Parce que viewModelScope crée un nouveau thread système pour chaque appel&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -271,7 +271,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Quelle est la différence essentielle entre un Flow et une fonction suspend ?"
-  options-json="[{&quot;text&quot;:&quot;Un Flow peut émettre plusieurs valeurs de manière séquentielle, une fonction suspend ne renvoie qu'une seule valeur&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Une fonction suspend peut émettre plusieurs valeurs, un Flow une seule&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Il n'y a aucune différence, ce sont deux noms pour le même concept&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Un Flow est toujours exécuté sur le thread UI, une fonction suspend jamais&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Une fonction suspend peut émettre plusieurs valeurs, un Flow une seule&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Un Flow peut émettre plusieurs valeurs de manière séquentielle, une fonction suspend ne renvoie qu&#x27;une seule valeur&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Il n&#x27;y a aucune différence, ce sont deux noms pour le même concept&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Un Flow est toujours exécuté sur le thread UI, une fonction suspend jamais&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -289,7 +289,7 @@ class: cover-slide
   type="single"
   :is-html="true"
   prompt="Dans le code suivant, quel est le rôle de &lt;code&gt;emit&lt;/code&gt; ?&lt;br&gt;&lt;code&gt;val ticks: Flow&amp;lt;Int&amp;gt; = flow { for (i in 1..3) { delay(1000); emit(i) } }&lt;/code&gt;"
-  options-json="[{&quot;text&quot;:&quot;Terminer immédiatement le flux&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Filtrer les valeurs paires du flux&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Émettre une valeur dans le flux, à destination du consommateur&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Collecter les valeurs du flux et les afficher&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Terminer immédiatement le flux&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Collecter les valeurs du flux et les afficher&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Filtrer les valeurs paires du flux&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Émettre une valeur dans le flux, à destination du consommateur&quot;,&quot;weight&quot;:100}]"
   feedback=""
 />
 
@@ -325,7 +325,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Qu'est-ce que Room ?"
-  options-json="[{&quot;text&quot;:&quot;Un framework HTTP de JetBrains pour appeler des API REST&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Une bibliothèque Jetpack de persistance qui fournit une couche d'abstraction au-dessus de SQLite, avec vérification des requêtes SQL à la compilation&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Une bibliothèque SQL côté serveur conçue pour Ktor&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Une base de données NoSQL hébergée dans le cloud par Google&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Une bibliothèque Jetpack de persistance qui fournit une couche d&#x27;abstraction au-dessus de SQLite, avec vérification des requêtes SQL à la compilation&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Un framework HTTP de JetBrains pour appeler des API REST&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Une base de données NoSQL hébergée dans le cloud par Google&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Une bibliothèque SQL côté serveur conçue pour Ktor&quot;,&quot;weight&quot;:0}]"
   feedback="Côté serveur (Ktor) on utilisera plutôt Exposed ; côté client Android on préfère Room."
 />
 
@@ -361,7 +361,7 @@ class: cover-slide
   type="single"
   :is-html="true"
   prompt="Un DAO déclare :&lt;br&gt;&lt;code&gt;@Query(&quot;SELECT * FROM pizza&quot;)&lt;/code&gt;&lt;br&gt;&lt;code&gt;fun getAll(): Flow&amp;lt;List&amp;lt;Pizza&amp;gt;&amp;gt;&lt;/code&gt;&lt;br&gt;Quel est l'intérêt de renvoyer un Flow ?"
-  options-json="[{&quot;text&quot;:&quot;Le Flow permet d'exécuter la requête sur le thread UI sans risque&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Le Flow transforme la requête SQL en appel HTTP&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La requête n'est exécutée qu'une seule fois, au démarrage de l'application&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Room émet automatiquement une nouvelle liste à chaque modification de la table, et l'UI se met à jour de façon réactive&quot;,&quot;weight&quot;:100}]"
+  options-json="[{&quot;text&quot;:&quot;Le Flow transforme la requête SQL en appel HTTP&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La requête n&#x27;est exécutée qu&#x27;une seule fois, au démarrage de l&#x27;application&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Room émet automatiquement une nouvelle liste à chaque modification de la table, et l&#x27;UI se met à jour de façon réactive&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Le Flow permet d&#x27;exécuter la requête sur le thread UI sans risque&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -379,7 +379,7 @@ class: cover-slide
   type="single"
   :is-html="true"
   prompt="Pourquoi déclare-t-on typiquement &lt;code&gt;@Insert suspend fun insert(pizza: Pizza)&lt;/code&gt; avec le mot-clé &lt;code&gt;suspend&lt;/code&gt; ?"
-  options-json="[{&quot;text&quot;:&quot;Pour que l'insertion soit exécutée à la compilation&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour que l'accès à la base ne bloque pas le thread principal et soit appelé depuis une coroutine&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Pour que l'insertion soit annulée automatiquement si elle échoue&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Parce que Room interdit toute fonction non suspendue dans un DAO&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Pour que l&#x27;accès à la base ne bloque pas le thread principal et soit appelé depuis une coroutine&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Pour que l&#x27;insertion soit annulée automatiquement si elle échoue&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Parce que Room interdit toute fonction non suspendue dans un DAO&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour que l&#x27;insertion soit exécutée à la compilation&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -397,7 +397,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Dans l'architecture recommandée, où se place l'accès à la base Room ?"
-  options-json="[{&quot;text&quot;:&quot;Dans la couche de données, comme source de données utilisée par un repository&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Dans le thème Material de l'application&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans l'activité principale, dans la méthode onCreate()&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Directement dans les fonctions composables qui affichent les données&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Directement dans les fonctions composables qui affichent les données&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans la couche de données, comme source de données utilisée par un repository&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Dans le thème Material de l&#x27;application&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans l&#x27;activité principale, dans la méthode onCreate()&quot;,&quot;weight&quot;:0}]"
   feedback="Le repository abstrait les sources de données (BD locale, API distante, cache) et sert de source unique de vérité."
 />
 
@@ -433,7 +433,7 @@ class: cover-slide
   type="single"
   :is-html="true"
   prompt="Avec Ktor côté client, &lt;code&gt;client.get(url)&lt;/code&gt; est une fonction &lt;code&gt;suspend&lt;/code&gt;. Qu'en déduit-on ?"
-  options-json="[{&quot;text&quot;:&quot;Elle ne peut être utilisée que dans un serveur Ktor&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Elle doit être appelée depuis une coroutine (par exemple dans viewModelScope ou dans un repository suspendu)&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Elle peut être appelée directement dans le corps d'une fonction composable&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Elle bloque le thread principal jusqu'à la réception de la réponse&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Elle peut être appelée directement dans le corps d&#x27;une fonction composable&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Elle ne peut être utilisée que dans un serveur Ktor&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Elle bloque le thread principal jusqu&#x27;à la réception de la réponse&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Elle doit être appelée depuis une coroutine (par exemple dans viewModelScope ou dans un repository suspendu)&quot;,&quot;weight&quot;:100}]"
   feedback=""
 />
 
@@ -451,7 +451,7 @@ class: cover-slide
   type="single"
   :is-html="true"
   prompt="À quoi sert la configuration suivante d'un &lt;code&gt;HttpClient&lt;/code&gt; Ktor ?&lt;br&gt;&lt;code&gt;install(ContentNegotiation) { json() }&lt;/code&gt;"
-  options-json="[{&quot;text&quot;:&quot;Installer le plugin de sérialisation JSON pour convertir automatiquement les réponses en objets Kotlin (par exemple avec body())&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Activer l'authentification par jeton JWT&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Journaliser (logger) toutes les requêtes HTTP&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Démarrer un serveur HTTP local sur le port 8080&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Journaliser (logger) toutes les requêtes HTTP&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Installer le plugin de sérialisation JSON pour convertir automatiquement les réponses en objets Kotlin (par exemple avec body())&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Activer l&#x27;authentification par jeton JWT&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Démarrer un serveur HTTP local sur le port 8080&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -469,7 +469,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Dans une application Android bien architecturée, où doivent se trouver les appels réseau Ktor ?"
-  options-json="[{&quot;text&quot;:&quot;Dans les composables, au moment de la recomposition&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans le fichier libs.versions.toml&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans le NavDisplay, à chaque changement d'écran&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans la couche de données (data source distante appelée par un repository)&quot;,&quot;weight&quot;:100}]"
+  options-json="[{&quot;text&quot;:&quot;Dans le fichier libs.versions.toml&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans le NavDisplay, à chaque changement d&#x27;écran&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans les composables, au moment de la recomposition&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dans la couche de données (data source distante appelée par un repository)&quot;,&quot;weight&quot;:100}]"
   feedback=""
 />
 
@@ -505,7 +505,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Avec Navigation 3, comment provoque-t-on la navigation vers un nouvel écran ?"
-  options-json="[{&quot;text&quot;:&quot;En appelant navController.navigate(\&quot;route/uri\&quot;) avec une chaîne de caractères&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;En démarrant une nouvelle Activity pour chaque écran&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;En modifiant directement le contenu affiché par setContent&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;En ajoutant une clé représentant la destination dans le back stack, ce qui entraîne la recomposition de NavDisplay&quot;,&quot;weight&quot;:100}]"
+  options-json="[{&quot;text&quot;:&quot;En ajoutant une clé représentant la destination dans le back stack, ce qui entraîne la recomposition de NavDisplay&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;En démarrant une nouvelle Activity pour chaque écran&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;En appelant navController.navigate(\&quot;route/uri\&quot;) avec une chaîne de caractères&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;En modifiant directement le contenu affiché par setContent&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -523,7 +523,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Quel est le rôle de NavDisplay dans Navigation 3 ?"
-  options-json="[{&quot;text&quot;:&quot;C'est la fonction composable qui observe le back stack (liste de clés) et affiche le contenu de l'entrée correspondante&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;C'est une classe qui stocke l'historique sous forme d'URI&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;C'est le plugin Gradle qui génère le graphe de navigation&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;C'est un composant Material qui affiche une barre de navigation en bas de l'écran&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;C&#x27;est la fonction composable qui observe le back stack (liste de clés) et affiche le contenu de l&#x27;entrée correspondante&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;C&#x27;est le plugin Gradle qui génère le graphe de navigation&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;C&#x27;est un composant Material qui affiche une barre de navigation en bas de l&#x27;écran&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;C&#x27;est une classe qui stocke l&#x27;historique sous forme d&#x27;URI&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -541,7 +541,7 @@ class: cover-slide
   type="single"
   :is-html="true"
   prompt="Dans Navigation 3, quel est le rôle de &lt;code&gt;entryProvider&lt;/code&gt; (avec ses appels &lt;code&gt;entry&amp;lt;Detail&amp;gt; { key -&gt; ... }&lt;/code&gt;) ?"
-  options-json="[{&quot;text&quot;:&quot;Ajouter une clé au back stack pour naviguer&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Associer chaque type de clé à une NavEntry contenant le composable à afficher pour cette destination&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Définir les animations de transition entre les écrans uniquement&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Supprimer la dernière destination du back stack&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Supprimer la dernière destination du back stack&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Définir les animations de transition entre les écrans uniquement&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Associer chaque type de clé à une NavEntry contenant le composable à afficher pour cette destination&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Ajouter une clé au back stack pour naviguer&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -559,7 +559,7 @@ class: cover-slide
   type="single"
   :is-html="true"
   prompt="Dans &lt;code&gt;NavDisplay(backStack = backStack, onBack = { ... }, entryProvider = ...)&lt;/code&gt;, quel code placer dans &lt;code&gt;onBack&lt;/code&gt; pour revenir à l'écran précédent ?"
-  options-json="[{&quot;text&quot;:&quot;backStack.removeLastOrNull()&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;backStack.add(Home)&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;backStack.clear()&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;navController.popBackStack(\&quot;home\&quot;)&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;backStack.clear()&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;backStack.removeLastOrNull()&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;navController.popBackStack(\&quot;home\&quot;)&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;backStack.add(Home)&quot;,&quot;weight&quot;:0}]"
   feedback="Le développeur possède le back stack : enlever la dernière clé provoque la recomposition et le retour à l'écran précédent."
 />
 
@@ -577,7 +577,7 @@ class: cover-slide
   type="single"
   :is-html="true"
   prompt="Pourquoi représente-t-on les destinations par des objets ou classes &lt;code&gt;@Serializable&lt;/code&gt; (par ex. &lt;code&gt;data class Detail(val id: Int)&lt;/code&gt;) plutôt que par des chaînes de type URI ?"
-  options-json="[{&quot;text&quot;:&quot;Les routes sont typées : les paramètres sont des attributs vérifiés à la compilation, ce qui évite les textes en dur et les erreurs d'analyse d'URI&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Parce que les chaînes de caractères sont interdites en Kotlin&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour que les écrans soient automatiquement sauvegardés dans la base Room&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour pouvoir envoyer les routes au serveur Ktor&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Parce que les chaînes de caractères sont interdites en Kotlin&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Les routes sont typées : les paramètres sont des attributs vérifiés à la compilation, ce qui évite les textes en dur et les erreurs d&#x27;analyse d&#x27;URI&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Pour pouvoir envoyer les routes au serveur Ktor&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour que les écrans soient automatiquement sauvegardés dans la base Room&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 

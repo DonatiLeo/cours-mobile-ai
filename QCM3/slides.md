@@ -55,7 +55,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Quel a été le premier assistant vocal grand public intégré dans un smartphone ?"
-  options-json="[{&quot;text&quot;:&quot;Siri (Apple, 2011)&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Alexa (Amazon)&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Google Assistant&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Cortana (Microsoft)&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Alexa (Amazon)&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Google Assistant&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Siri (Apple, 2011)&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Cortana (Microsoft)&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -73,7 +73,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Pourquoi les fabricants ont-ils intégré des NPU (unités de traitement neuronal) dans les processeurs mobiles ?"
-  options-json="[{&quot;text&quot;:&quot;Pour augmenter la capacité de stockage du téléphone&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour accélérer localement les calculs des algorithmes de machine learning (reconnaissance faciale, photo, réalité augmentée)&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Pour permettre la connexion aux réseaux 5G&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour remplacer le GPU dans l'affichage de l'interface&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Pour permettre la connexion aux réseaux 5G&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour remplacer le GPU dans l&#x27;affichage de l&#x27;interface&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour accélérer localement les calculs des algorithmes de machine learning (reconnaissance faciale, photo, réalité augmentée)&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Pour augmenter la capacité de stockage du téléphone&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -109,7 +109,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Pour utiliser les modèles de GitHub Models Marketplace via l'API REST, que sert-on comme clé d'API ?"
-  options-json="[{&quot;text&quot;:&quot;Un Personal Access Token du compte GitHub&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Aucune clé, l'accès est anonyme&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Le fichier google-services.json&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La clé SSH utilisée pour pousser sur GitHub&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Un Personal Access Token du compte GitHub&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Le fichier google-services.json&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La clé SSH utilisée pour pousser sur GitHub&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Aucune clé, l&#x27;accès est anonyme&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -145,7 +145,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Qu'est-ce qui distingue les modèles Gemma des modèles Gemini Pro / Flash ?"
-  options-json="[{&quot;text&quot;:&quot;Ce sont des modèles ouverts conçus pour une exécution locale ou embarquée&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Ce sont des modèles accessibles uniquement via Vertex AI&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Ce sont des modèles qui ne traitent que des images&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Ce sont des modèles exclusivement dédiés à la génération de vidéos&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Ce sont des modèles accessibles uniquement via Vertex AI&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Ce sont des modèles qui ne traitent que des images&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Ce sont des modèles exclusivement dédiés à la génération de vidéos&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Ce sont des modèles ouverts conçus pour une exécution locale ou embarquée&quot;,&quot;weight&quot;:100}]"
   feedback=""
 />
 
@@ -181,7 +181,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Dans une application Android qui appelle directement l'API Gemini, comment le cours recommande-t-il de gérer la clé d'API ?"
-  options-json="[{&quot;text&quot;:&quot;En la stockant dans le fichier libs.versions.toml&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;En la passant comme paramètre dans l'URL de navigation&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Avec le Secrets Gradle Plugin, la clé étant placée dans local.properties&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;En l'écrivant en dur dans le code source d'un composable&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Avec le Secrets Gradle Plugin, la clé étant placée dans local.properties&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;En l&#x27;écrivant en dur dans le code source d&#x27;un composable&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;En la passant comme paramètre dans l&#x27;URL de navigation&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;En la stockant dans le fichier libs.versions.toml&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -199,7 +199,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Quel est l'avantage principal de passer par Firebase AI Logic pour appeler Gemini depuis une application Android ?"
-  options-json="[{&quot;text&quot;:&quot;Le modèle Gemini est téléchargé et exécuté sur le téléphone&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Firebase sert d'intermédiaire entre l'app et le LLM : la clé d'API n'est pas exposée côté client&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Firebase remplace Jetpack Compose pour afficher les réponses&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Firebase rend tous les appels aux modèles gratuits sans limite&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Firebase sert d&#x27;intermédiaire entre l&#x27;app et le LLM : la clé d&#x27;API n&#x27;est pas exposée côté client&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Firebase rend tous les appels aux modèles gratuits sans limite&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Firebase remplace Jetpack Compose pour afficher les réponses&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Le modèle Gemini est téléchargé et exécuté sur le téléphone&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -217,7 +217,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Lors de la mise en place de Firebase AI Logic, quel fichier de configuration télécharge-t-on depuis la console Firebase pour l'ajouter au projet Android Studio ?"
-  options-json="[{&quot;text&quot;:&quot;mcp.json&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;project.yaml&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;google-services.json&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;local.properties&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;local.properties&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;mcp.json&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;google-services.json&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;project.yaml&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -235,7 +235,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Pourquoi le format de l'API OpenAI est-il devenu un standard de fait ?"
-  options-json="[{&quot;text&quot;:&quot;C'est une norme officielle publiée par le W3C&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Parce qu'il n'utilise pas JSON&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;OpenAI a été le premier à fournir une API REST pour les modèles génératifs, et les autres fournisseurs (et serveurs locaux) ont repris ce format&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;C'est le seul format compatible avec Kotlin&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;C&#x27;est le seul format compatible avec Kotlin&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;OpenAI a été le premier à fournir une API REST pour les modèles génératifs, et les autres fournisseurs (et serveurs locaux) ont repris ce format&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Parce qu&#x27;il n&#x27;utilise pas JSON&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;C&#x27;est une norme officielle publiée par le W3C&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -253,7 +253,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Quels sont les trois rôles des messages dans une requête de « chat completion » au format OpenAI ?"
-  options-json="[{&quot;text&quot;:&quot;system, user, assistant&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;admin, user, guest&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;prompt, context, tool&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;client, server, proxy&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;prompt, context, tool&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;system, user, assistant&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;admin, user, guest&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;client, server, proxy&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -289,7 +289,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Que se passe-t-il si l'on diminue la valeur du paramètre temperature dans la requête ?"
-  options-json="[{&quot;text&quot;:&quot;La réponse devient plus longue&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La sortie devient plus déterministe (moins aléatoire)&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Le modèle change automatiquement de fournisseur&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Le modèle répond plus rapidement car il utilise moins de tokens&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Le modèle change automatiquement de fournisseur&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La sortie devient plus déterministe (moins aléatoire)&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Le modèle répond plus rapidement car il utilise moins de tokens&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La réponse devient plus longue&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -307,7 +307,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Pourquoi la classe Character du cours conserve-t-elle la liste des messages, y compris ceux de rôle « assistant » renvoyés par le modèle ?"
-  options-json="[{&quot;text&quot;:&quot;Parce que l'API est sans état : il faut renvoyer l'historique à chaque requête pour maintenir le contexte de la conversation&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Pour pouvoir facturer l'utilisateur à la fin de la session&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Parce que le serveur refuse une requête qui ne contient qu'un seul message&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour compresser les réponses avant de les afficher&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Parce que le serveur refuse une requête qui ne contient qu&#x27;un seul message&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour compresser les réponses avant de les afficher&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour pouvoir facturer l&#x27;utilisateur à la fin de la session&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Parce que l&#x27;API est sans état : il faut renvoyer l&#x27;historique à chaque requête pour maintenir le contexte de la conversation&quot;,&quot;weight&quot;:100}]"
   feedback="Avec Ktor (client HTTP, POST, logging) et kotlinx.serialization (JSON), on renvoie à chaque appel le prompt system et tout l'historique."
 />
 
@@ -325,7 +325,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Qu'est-ce que le Model Context Protocol (MCP) ?"
-  options-json="[{&quot;text&quot;:&quot;Une bibliothèque Google pour entraîner des réseaux de neurones&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Un format de fichier pour stocker les poids d'un modèle sur un smartphone&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Un protocole standardisé permettant à un LLM de dialoguer avec des outils, bases de données, API ou environnements externes sans intégration spécifique à chaque modèle&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Un protocole de compression des prompts&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Un protocole de compression des prompts&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Un protocole standardisé permettant à un LLM de dialoguer avec des outils, bases de données, API ou environnements externes sans intégration spécifique à chaque modèle&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Un format de fichier pour stocker les poids d&#x27;un modèle sur un smartphone&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Une bibliothèque Google pour entraîner des réseaux de neurones&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -361,7 +361,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Quelle entreprise a introduit le protocole MCP (novembre 2024), adopté ensuite par OpenAI et Google DeepMind ?"
-  options-json="[{&quot;text&quot;:&quot;Anthropic&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;JetBrains&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Microsoft&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Meta&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;JetBrains&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Meta&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Microsoft&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Anthropic&quot;,&quot;weight&quot;:100}]"
   feedback=""
 />
 
@@ -379,7 +379,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Dans l'architecture MCP, quel est le rôle d'un serveur MCP ?"
-  options-json="[{&quot;text&quot;:&quot;Un programme externe (local ou distant) qui implémente le protocole et publie ses capacités&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Un annuaire qui recense les serveurs disponibles&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;L'IDE ou l'application de chat qui interroge le LLM&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Le LLM lui-même, hébergé dans le cloud&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Le LLM lui-même, hébergé dans le cloud&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Un programme externe (local ou distant) qui implémente le protocole et publie ses capacités&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;L&#x27;IDE ou l&#x27;application de chat qui interroge le LLM&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Un annuaire qui recense les serveurs disponibles&quot;,&quot;weight&quot;:0}]"
   feedback="Le client MCP est construit autour d'un LLM (IDE, application de chat...) et invoque les services publiés par les serveurs."
 />
 
@@ -397,7 +397,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Le MCP Kotlin SDK est composé de trois modules. Lequel permet de créer un serveur MCP et d'y ajouter des outils (en s'appuyant sur Ktor) ?"
-  options-json="[{&quot;text&quot;:&quot;kotlin-sdk-client&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;kotlin-sdk-core&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;kotlin-sdk-server&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;kotlin-sdk-ktor&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;kotlin-sdk-server&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;kotlin-sdk-core&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;kotlin-sdk-ktor&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;kotlin-sdk-client&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -415,7 +415,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Qu'est-ce que Koog ?"
-  options-json="[{&quot;text&quot;:&quot;Un serveur MCP officiel de GitHub&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Un LLM développé par JetBrains&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Un framework open source de JetBrains pour construire des agents IA en Kotlin / JVM&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Un outil Google pour convertir des modèles TensorFlow&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Un framework open source de JetBrains pour construire des agents IA en Kotlin / JVM&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Un outil Google pour convertir des modèles TensorFlow&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Un serveur MCP officiel de GitHub&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Un LLM développé par JetBrains&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -451,7 +451,7 @@ class: cover-slide
   type="single"
   :is-html="true"
   prompt="Comment définit-on un outil (tool) utilisable par un agent Koog ?"
-  options-json="[{&quot;text&quot;:&quot;Une entrée dans le fichier libs.versions.toml&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Une fonction composable annotée avec &lt;code&gt;@Composable&lt;/code&gt;&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Une classe Java héritant de Thread et déclarée dans le manifeste Android&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Une fonction Kotlin annotée avec &lt;code&gt;@Tool&lt;/code&gt; et &lt;code&gt;@LLMDescription&lt;/code&gt;, ajoutée à un &lt;code&gt;ToolRegistry&lt;/code&gt; passé à l'agent&quot;,&quot;weight&quot;:100}]"
+  options-json="[{&quot;text&quot;:&quot;Une entrée dans le fichier libs.versions.toml&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Une classe Java héritant de Thread et déclarée dans le manifeste Android&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Une fonction composable annotée avec &lt;code&gt;@Composable&lt;/code&gt;&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Une fonction Kotlin annotée avec &lt;code&gt;@Tool&lt;/code&gt; et &lt;code&gt;@LLMDescription&lt;/code&gt;, ajoutée à un &lt;code&gt;ToolRegistry&lt;/code&gt; passé à l&#x27;agent&quot;,&quot;weight&quot;:100}]"
   feedback=""
 />
 
@@ -469,7 +469,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Pourquoi doit-on limiter le nombre d'itérations d'un agent Koog ?"
-  options-json="[{&quot;text&quot;:&quot;Parce que Koog ne peut appeler qu'un seul outil par session&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour réduire la taille du modèle en mémoire&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour empêcher l'agent d'entrer dans une boucle infinie&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Pour accélérer la compilation du projet&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Parce que Koog ne peut appeler qu&#x27;un seul outil par session&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour accélérer la compilation du projet&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour réduire la taille du modèle en mémoire&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour empêcher l&#x27;agent d&#x27;entrer dans une boucle infinie&quot;,&quot;weight&quot;:100}]"
   feedback=""
 />
 
@@ -487,7 +487,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Quel type d'agent Koog donne un contrôle total des étapes du workflow, avec plusieurs LLM, validation et boucles ?"
-  options-json="[{&quot;text&quot;:&quot;Graph-based&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Functional&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Planner&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Basic&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Functional&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Basic&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Graph-based&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Planner&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -523,7 +523,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Que désigne l'Edge AI ?"
-  options-json="[{&quot;text&quot;:&quot;L'utilisation d'un LLM hébergé sur un serveur distant via une API REST&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;L'intégration d'un navigateur dans un IDE agentique&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;L'entraînement de modèles sur des grappes de serveurs GPU&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;L'exécution d'algorithmes d'IA directement sur l'appareil (smartphone, capteur) plutôt que dans le cloud&quot;,&quot;weight&quot;:100}]"
+  options-json="[{&quot;text&quot;:&quot;L&#x27;exécution d&#x27;algorithmes d&#x27;IA directement sur l&#x27;appareil (smartphone, capteur) plutôt que dans le cloud&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;L&#x27;intégration d&#x27;un navigateur dans un IDE agentique&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;L&#x27;entraînement de modèles sur des grappes de serveurs GPU&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;L&#x27;utilisation d&#x27;un LLM hébergé sur un serveur distant via une API REST&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -559,7 +559,7 @@ class: cover-slide
   type="single"
   :is-html="false"
   prompt="Gemini Nano s'exécute sur les téléphones Android compatibles grâce à un service système. Lequel ?"
-  options-json="[{&quot;text&quot;:&quot;LiteRT-LM CLI&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;MediaPipe Studio&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;AICore&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Firebase AI Logic&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Firebase AI Logic&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;AICore&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;LiteRT-LM CLI&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;MediaPipe Studio&quot;,&quot;weight&quot;:0}]"
   feedback=""
 />
 
@@ -577,7 +577,7 @@ class: cover-slide
   type="truefalse"
   :is-html="false"
   prompt="LiteRT est le nouveau nom de TensorFlow Lite, l'environnement d'exécution de Google pour l'IA sur l'appareil."
-  options-json="[{&quot;text&quot;:&quot;Vrai&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Faux&quot;,&quot;weight&quot;:0}]"
+  options-json="[{&quot;text&quot;:&quot;Faux&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Vrai&quot;,&quot;weight&quot;:100}]"
   feedback=""
 />
 
