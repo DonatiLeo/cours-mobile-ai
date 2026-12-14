@@ -1634,7 +1634,7 @@ title: "Room"
 level: 2
 ---
 
-# Room
+# [Room](https://developer.android.com/training/data-storage/room)
 
 <div class="ppt-cols-wide-code">
 <div>
@@ -1646,6 +1646,7 @@ level: 2
   - les **Data Entities** qui représentent les tables dans la BD
   - le **DAO** (*Data Access Object*) qui offre les méthodes que l’app peut appeler pour accéder aux données : `query`, `update`, `insert`, `delete`
 
+- [Room 3](https://android-developers.googleblog.com/2026/03/room-30-modernizing-room.html) est encore en alpha ;
 </div>
 
 <div class="flex justify-center">
@@ -1664,8 +1665,8 @@ level: 3
 
 - L’entité doit contenir des champs pour chaque colonne de la table
   - Doit avoir au moins une clé primaire
-- L’annotation `@ColumnInfo` permet de changer le nom de la colonne par rapport au nom de l’attribut
-- <https://developer.android.com/training/data-storage/room/defining-data>
+  - L’annotation `@ColumnInfo` permet de changer le nom de la colonne par rapport au nom de l’attribut
+
 
 <div class="max-w-170 mx-auto mt-2 code-sm">
 
