@@ -24,13 +24,13 @@ class: cover-slide
 <div class="cover-hero">
   <h1 class="cover-title">
     QCM 2 — Android Moderne<br />
-    <span style="font-size: 0.55em; font-weight: 400; opacity: 0.85;">30 questions — Auto-évaluation notée sur 20</span>
+    <span style="font-size: 0.55em; font-weight: 400; opacity: 0.85;">45 questions — Auto-évaluation notée sur 20</span>
   </h1>
   <div class="mt-6 flex gap-3">
     <button type="button" class="quiz-btn primary" @click="$slidev.nav.go(2)">
       Commencer le QCM →
     </button>
-    <button type="button" class="quiz-btn secondary" @click="$slidev.nav.go(32)">
+    <button type="button" class="quiz-btn secondary" @click="$slidev.nav.go(47)">
       Voir ma note
     </button>
   </div>
@@ -48,7 +48,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="1"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="2"
   id="Compose_Q01_declaratif"
   category="Jetpack Compose"
@@ -66,7 +66,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="2"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="3"
   id="Compose_Q02_composable"
   category="Jetpack Compose"
@@ -84,7 +84,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="3"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="4"
   id="Compose_Q03_recomposition"
   category="Jetpack Compose"
@@ -102,7 +102,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="4"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="5"
   id="Compose_Q04_variable_locale"
   category="Jetpack Compose"
@@ -120,7 +120,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="5"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="6"
   id="Compose_Q05_remember"
   category="Jetpack Compose"
@@ -138,7 +138,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="6"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="7"
   id="Compose_Q06_state_hoisting"
   category="Jetpack Compose"
@@ -156,7 +156,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="7"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="8"
   id="Compose_Q07_modifier_ordre"
   category="Jetpack Compose"
@@ -174,7 +174,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="8"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="9"
   id="Compose_Q08_conteneurs"
   category="Jetpack Compose"
@@ -192,7 +192,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="9"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="10"
   id="VM_Q09_role"
   category="ViewModel et flux"
@@ -210,7 +210,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="10"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="11"
   id="VM_Q10_udf"
   category="ViewModel et flux"
@@ -228,7 +228,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="11"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="12"
   id="VM_Q11_ssot_stateflow"
   category="ViewModel et flux"
@@ -246,7 +246,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="12"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="13"
   id="VM_Q12_viewModelScope"
   category="ViewModel et flux"
@@ -264,7 +264,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="13"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="14"
   id="VM_Q13_flow_vs_suspend"
   category="ViewModel et flux"
@@ -282,7 +282,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="14"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="15"
   id="VM_Q14_flow_builder"
   category="ViewModel et flux"
@@ -300,7 +300,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="15"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="16"
   id="VM_Q15_collect"
   category="ViewModel et flux"
@@ -318,7 +318,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="16"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="17"
   id="Room_Q16_definition"
   category="Room"
@@ -336,7 +336,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="17"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="18"
   id="Room_Q17_annotations"
   category="Room"
@@ -354,7 +354,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="18"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="19"
   id="Room_Q18_dao_flow"
   category="Room"
@@ -372,7 +372,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="19"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="20"
   id="Room_Q19_suspend"
   category="Room"
@@ -390,7 +390,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="20"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="21"
   id="Room_Q20_architecture"
   category="Room"
@@ -408,7 +408,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="21"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="22"
   id="Ktor_Q21_caracteristiques"
   category="Ktor"
@@ -426,7 +426,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="22"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="23"
   id="Ktor_Q22_httpclient"
   category="Ktor"
@@ -444,7 +444,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="23"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="24"
   id="Ktor_Q23_content_negotiation"
   category="Ktor"
@@ -462,7 +462,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="24"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="25"
   id="Ktor_Q24_architecture"
   category="Ktor"
@@ -480,7 +480,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="25"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="26"
   id="Ktor_Q25_serveur"
   category="Ktor"
@@ -498,7 +498,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="26"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="27"
   id="Nav3_Q26_backstack"
   category="Navigation 3"
@@ -516,7 +516,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="27"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="28"
   id="Nav3_Q27_navdisplay"
   category="Navigation 3"
@@ -534,7 +534,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="28"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="29"
   id="Nav3_Q28_entryprovider"
   category="Navigation 3"
@@ -552,7 +552,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="29"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="30"
   id="Nav3_Q29_retour"
   category="Navigation 3"
@@ -570,7 +570,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm2"
   :question-index="30"
-  :total-questions="30"
+  :total-questions="45"
   :slide-page="31"
   id="Nav3_Q30_routes_typees"
   category="Navigation 3"
@@ -583,10 +583,280 @@ class: cover-slide
 
 ---
 
+# QCM 2 — Question 31
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="31"
+  :total-questions="45"
+  :slide-page="32"
+  id="Gradle_Q31_kotlin_dsl"
+  category="Gradle"
+  type="single"
+  :is-html="true"
+  prompt="Quel est l'avantage principal de &lt;code&gt;build.gradle.kts&lt;/code&gt; (Kotlin DSL) par rapport à l'ancien format XML de Maven ?"
+  options-json="[{&quot;text&quot;:&quot;Il supprime complètement le besoin de dépendances externes&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Il est plus lisible, concis, typé et offre l&#x27;auto-complétion dans l&#x27;IDE&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Il compile directement le code Kotlin en binaire iOS&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Il remplace la base de données Room&quot;,&quot;weight&quot;:0}]"
+  feedback="Le Kotlin DSL rend la configuration de build plus lisible, vérifiée par le compilateur et assistée par l'IDE."
+/>
+
+---
+
+# QCM 2 — Question 32
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="32"
+  :total-questions="45"
+  :slide-page="33"
+  id="Gradle_Q32_version_catalog"
+  category="Gradle"
+  type="single"
+  :is-html="true"
+  prompt="Quel est le rôle du fichier &lt;code&gt;gradle/libs.versions.toml&lt;/code&gt; ?"
+  options-json="[{&quot;text&quot;:&quot;Déclarer les écrans de l&#x27;application Compose&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Stocker les clés d&#x27;API secrètes en clair&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Définir les tables SQLite de Room&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Centraliser les versions, bibliothèques et plugins du projet (catalogue de versions)&quot;,&quot;weight&quot;:100}]"
+  feedback="Le catalogue de versions (.toml) centralise et partage proprement les versions et dépendances entre tous les modules."
+/>
+
+---
+
+# QCM 2 — Question 33
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="33"
+  :total-questions="45"
+  :slide-page="34"
+  id="Gradle_Q33_wrapper"
+  category="Gradle"
+  type="single"
+  :is-html="true"
+  prompt="À quoi sert le Gradle Wrapper (&lt;code&gt;./gradlew&lt;/code&gt;) ?"
+  options-json="[{&quot;text&quot;:&quot;Télécharger et exécuter la version exacte de Gradle prévue par le projet sans installation préalable&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Générer automatiquement les icônes Material 3&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Remplacer le compilateur Kotlin par javac&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Déployer l&#x27;application directement sur le Play Store&quot;,&quot;weight&quot;:0}]"
+  feedback="gradlew garantit que toute l'équipe et la CI utilisent exactement la même version de Gradle."
+/>
+
+---
+
+# QCM 2 — Question 34
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="34"
+  :total-questions="45"
+  :slide-page="35"
+  id="Activite_Q34_single_activity"
+  category="Activité"
+  type="single"
+  :is-html="true"
+  prompt="Que caractérise l'architecture &lt;b&gt;Single-Activity&lt;/b&gt; dans une application Android moderne avec Compose ?"
+  options-json="[{&quot;text&quot;:&quot;Chaque écran doit obligatoirement hériter d&#x27;une Activity distincte&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;L&#x27;application n&#x27;a aucune Activity et démarre directement dans un ViewModel&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Une seule ComponentActivity héberge l&#x27;interface via setContent { ... } et la navigation se fait entre Composables&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Les écrans sont écrits en XML et chargés avec setContentView()&quot;,&quot;weight&quot;:0}]"
+  feedback="En Android moderne, une seule Activity sert de point d'entrée et héberge le graphe d'écrans Composables."
+/>
+
+---
+
+# QCM 2 — Question 35
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="35"
+  :total-questions="45"
+  :slide-page="36"
+  id="Activite_Q35_lifecycle"
+  category="Activité"
+  type="single"
+  :is-html="true"
+  prompt="Quelle méthode du cycle de vie d'une &lt;code&gt;Activity&lt;/code&gt; est appelée en premier à sa création pour initialiser l'interface ?"
+  options-json="[{&quot;text&quot;:&quot;onResume()&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;onCreate()&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;onStart()&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;onDestroy()&quot;,&quot;weight&quot;:0}]"
+  feedback="onCreate() est le premier callback appelé lors de la création de l'Activity ; c'est là qu'on appelle setContent { ... }."
+/>
+
+---
+
+# QCM 2 — Question 36
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="36"
+  :total-questions="45"
+  :slide-page="37"
+  id="Compose_Q36_modifier_role"
+  category="Jetpack Compose"
+  type="single"
+  :is-html="true"
+  prompt="Quel est le rôle d'un &lt;code&gt;Modifier&lt;/code&gt; passé en paramètre à un Composable ?"
+  options-json="[{&quot;text&quot;:&quot;Remplacer le ViewModel pour stocker les données métier&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Créer une nouvelle coroutine en arrière-plan&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Définir les routes de navigation entre écrans&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Décorer ou configurer le Composable (taille, marges, fond, clics, accessibilité) depuis l&#x27;appelant&quot;,&quot;weight&quot;:100}]"
+  feedback="Un Modifier permet à l'appelant de personnaliser l'apparence, la taille, le placement et les interactions d'un Composable."
+/>
+
+---
+
+# QCM 2 — Question 37
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="37"
+  :total-questions="45"
+  :slide-page="38"
+  id="Material_Q37_material3"
+  category="Material 3"
+  type="single"
+  :is-html="true"
+  prompt="Dans Material 3, à quoi servent les rôles de couleurs (&lt;code&gt;primary&lt;/code&gt;, &lt;code&gt;surface&lt;/code&gt;, &lt;code&gt;onSurface&lt;/code&gt;, etc.) ?"
+  options-json="[{&quot;text&quot;:&quot;Garantir la cohérence visuelle, le contraste et l&#x27;adaptation automatique aux thèmes clair/sombre et couleurs dynamiques&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Encoder les requêtes HTTP en JSON&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Fixer des couleurs hexadécimales identiques quel que soit le mode sombre&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Configurer les permissions Android dans le Manifest&quot;,&quot;weight&quot;:0}]"
+  feedback="Utiliser MaterialTheme.colorScheme évite de coder des couleurs en dur et assure l'adaptation clair/sombre."
+/>
+
+---
+
+# QCM 2 — Question 38
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="38"
+  :total-questions="45"
+  :slide-page="39"
+  id="VM_Q38_delegation"
+  category="ViewModel et flux"
+  type="single"
+  :is-html="true"
+  prompt="Dans &lt;code&gt;val vm: MyViewModel by viewModels()&lt;/code&gt; ou &lt;code&gt;var count by remember { mutableStateOf(0) }&lt;/code&gt;, quel mécanisme Kotlin est utilisé ?"
+  options-json="[{&quot;text&quot;:&quot;L&#x27;héritage multiple de classes&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La sérialisation automatique en JSON&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;La délégation de propriété via le mot-clé by&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;La réflexion Java dynamique uniquement&quot;,&quot;weight&quot;:0}]"
+  feedback="Le mot-clé by délègue les getters/setters (getValue / setValue) à un objet délégué."
+/>
+
+---
+
+# QCM 2 — Question 39
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="39"
+  :total-questions="45"
+  :slide-page="40"
+  id="Arch_Q39_repository_ssot"
+  category="Architecture"
+  type="single"
+  :is-html="false"
+  prompt="Dans l'architecture recommandée Android, quel est le rôle du Repository vis-à-vis du principe SSOT (Single Source of Truth) ?"
+  options-json="[{&quot;text&quot;:&quot;Dessiner directement les boutons Material 3 à l&#x27;écran&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Centraliser l&#x27;accès aux sources de données (Room, réseau) et exposer une source de vérité unique et fiable&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Remplacer le NavHost pour la navigation&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Exécuter les tests unitaires Kotest en production&quot;,&quot;weight&quot;:0}]"
+  feedback="Le Repository isole la couche Données (locale et distante) et expose des données cohérentes au ViewModel."
+/>
+
+---
+
+# QCM 2 — Question 40
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="40"
+  :total-questions="45"
+  :slide-page="41"
+  id="Nav_Q40_nav2_vs_nav3"
+  category="Navigation 3"
+  type="single"
+  :is-html="true"
+  prompt="Quelle est la différence majeure entre Navigation 2 (&lt;code&gt;NavController&lt;/code&gt; / &lt;code&gt;NavHost&lt;/code&gt;) et Navigation 3 ?"
+  options-json="[{&quot;text&quot;:&quot;Navigation 2 utilise Compose alors que Navigation 3 n&#x27;est compatible qu&#x27;avec XML&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Navigation 3 interdit le passage d&#x27;arguments entre écrans&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Navigation 2 ne gère pas de back stack&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;En Nav 2 le back stack est encapsulé dans NavController, alors qu&#x27;en Nav 3 il devient un état explicite détenu par l&#x27;app et observé par NavDisplay&quot;,&quot;weight&quot;:100}]"
+  feedback="Navigation 3 adopte une approche Compose-first où l'application possède et modifie directement le back stack."
+/>
+
+---
+
+# QCM 2 — Question 41
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="41"
+  :total-questions="45"
+  :slide-page="42"
+  id="Libs_Q41_koin"
+  category="Autres librairies"
+  type="single"
+  :is-html="false"
+  prompt="Quel est le rôle principal de Koin dans un projet Kotlin / Android ?"
+  options-json="[{&quot;text&quot;:&quot;Framework d&#x27;injection de dépendances léger, Kotlin-first et sans génération de code&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Bibliothèque de chargement d&#x27;images distantes&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Moteur de base de données SQLite embarqué&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Serveur web HTTP concurrent&quot;,&quot;weight&quot;:0}]"
+  feedback="Koin déclare des modules (single, factory, viewModel) en DSL Kotlin et résout les dépendances via inject() / koinViewModel()."
+/>
+
+---
+
+# QCM 2 — Question 42
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="42"
+  :total-questions="45"
+  :slide-page="43"
+  id="Libs_Q42_coil"
+  category="Autres librairies"
+  type="single"
+  :is-html="true"
+  prompt="Que fait le composable &lt;code&gt;AsyncImage&lt;/code&gt; de la bibliothèque COIL ?"
+  options-json="[{&quot;text&quot;:&quot;Il compresse des vidéos en MP4 sur le thread principal&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Il remplace LazyColumn pour afficher des listes de texte&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Il charge et affiche une image de façon asynchrone via les coroutines avec gestion du cache&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Il génère des icônes vectorielles à la compilation&quot;,&quot;weight&quot;:0}]"
+  feedback="COIL (Coroutine Image Loader) charge les images sans bloquer l'UI et gère automatiquement le cache mémoire/disque."
+/>
+
+---
+
+# QCM 2 — Question 43
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="43"
+  :total-questions="45"
+  :slide-page="44"
+  id="Libs_Q43_exposed"
+  category="Autres librairies"
+  type="single"
+  :is-html="false"
+  prompt="Dans quel contexte utilise-t-on généralement Exposed plutôt que Room ?"
+  options-json="[{&quot;text&quot;:&quot;Pour gérer la navigation entre Composables sur Android&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Côté serveur (par ex. avec Ktor) comme DSL/ORM SQL Kotlin&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Pour dessiner des graphiques Material 3 sur smartphone&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Pour remplacer le Gradle Wrapper&quot;,&quot;weight&quot;:0}]"
+  feedback="Exposed est une librairie SQL JetBrains orientée serveur (Ktor), tandis que Room est privilégiée côté client Android."
+/>
+
+---
+
+# QCM 2 — Question 44
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="44"
+  :total-questions="45"
+  :slide-page="45"
+  id="Libs_Q44_kotest"
+  category="Autres librairies"
+  type="single"
+  :is-html="true"
+  prompt="À quoi sert la bibliothèque &lt;code&gt;Kotest&lt;/code&gt; (&lt;code&gt;FunSpec&lt;/code&gt;, &lt;code&gt;shouldBe&lt;/code&gt;, ...) ?"
+  options-json="[{&quot;text&quot;:&quot;Déployer un serveur REST Ktor&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Injecter des dépendances dans un ViewModel&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Collecter des logs multiplateformes&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Écrire des tests Kotlin expressifs avec une riche bibliothèque d&#x27;assertions, compatible KMP&quot;,&quot;weight&quot;:100}]"
+  feedback="Kotest est un framework de test multiplateforme pour Kotlin avec DSL (FunSpec) et assertions (shouldBe)."
+/>
+
+---
+
+# QCM 2 — Question 45
+
+<QuizQuestion
+  quiz-id="qcm2"
+  :question-index="45"
+  :total-questions="45"
+  :slide-page="46"
+  id="Libs_Q45_kermit"
+  category="Autres librairies"
+  type="single"
+  :is-html="false"
+  prompt="Quel est le rôle de Kermit dans l'écosystème Kotlin / KMP ?"
+  options-json="[{&quot;text&quot;:&quot;Bibliothèque de logging KMP reposant sur Logger, LogWriter et Severity&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Compilateur natif LLVM pour iOS&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Outil de génération de thèmes Material Kolor&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Plugin Gradle pour sérialiser les routes Navigation 3&quot;,&quot;weight&quot;:0}]"
+  feedback="Kermit fournit un logging structuré et multiplateforme avec Logger, LogWriter et Severity."
+/>
+
+---
+
 # Bilan & Note finale
 
 <QuizSummary
   quiz-id="qcm2"
-  :total-questions="30"
-  questions-meta-json="[{&quot;index&quot;:1,&quot;id&quot;:&quot;Compose_Q01_declaratif&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:2},{&quot;index&quot;:2,&quot;id&quot;:&quot;Compose_Q02_composable&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:3},{&quot;index&quot;:3,&quot;id&quot;:&quot;Compose_Q03_recomposition&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:4},{&quot;index&quot;:4,&quot;id&quot;:&quot;Compose_Q04_variable_locale&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:5},{&quot;index&quot;:5,&quot;id&quot;:&quot;Compose_Q05_remember&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:6},{&quot;index&quot;:6,&quot;id&quot;:&quot;Compose_Q06_state_hoisting&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:7},{&quot;index&quot;:7,&quot;id&quot;:&quot;Compose_Q07_modifier_ordre&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:8},{&quot;index&quot;:8,&quot;id&quot;:&quot;Compose_Q08_conteneurs&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:9},{&quot;index&quot;:9,&quot;id&quot;:&quot;VM_Q09_role&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:10},{&quot;index&quot;:10,&quot;id&quot;:&quot;VM_Q10_udf&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:11},{&quot;index&quot;:11,&quot;id&quot;:&quot;VM_Q11_ssot_stateflow&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:12},{&quot;index&quot;:12,&quot;id&quot;:&quot;VM_Q12_viewModelScope&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:13},{&quot;index&quot;:13,&quot;id&quot;:&quot;VM_Q13_flow_vs_suspend&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:14},{&quot;index&quot;:14,&quot;id&quot;:&quot;VM_Q14_flow_builder&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:15},{&quot;index&quot;:15,&quot;id&quot;:&quot;VM_Q15_collect&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:16},{&quot;index&quot;:16,&quot;id&quot;:&quot;Room_Q16_definition&quot;,&quot;category&quot;:&quot;Room&quot;,&quot;slidePage&quot;:17},{&quot;index&quot;:17,&quot;id&quot;:&quot;Room_Q17_annotations&quot;,&quot;category&quot;:&quot;Room&quot;,&quot;slidePage&quot;:18},{&quot;index&quot;:18,&quot;id&quot;:&quot;Room_Q18_dao_flow&quot;,&quot;category&quot;:&quot;Room&quot;,&quot;slidePage&quot;:19},{&quot;index&quot;:19,&quot;id&quot;:&quot;Room_Q19_suspend&quot;,&quot;category&quot;:&quot;Room&quot;,&quot;slidePage&quot;:20},{&quot;index&quot;:20,&quot;id&quot;:&quot;Room_Q20_architecture&quot;,&quot;category&quot;:&quot;Room&quot;,&quot;slidePage&quot;:21},{&quot;index&quot;:21,&quot;id&quot;:&quot;Ktor_Q21_caracteristiques&quot;,&quot;category&quot;:&quot;Ktor&quot;,&quot;slidePage&quot;:22},{&quot;index&quot;:22,&quot;id&quot;:&quot;Ktor_Q22_httpclient&quot;,&quot;category&quot;:&quot;Ktor&quot;,&quot;slidePage&quot;:23},{&quot;index&quot;:23,&quot;id&quot;:&quot;Ktor_Q23_content_negotiation&quot;,&quot;category&quot;:&quot;Ktor&quot;,&quot;slidePage&quot;:24},{&quot;index&quot;:24,&quot;id&quot;:&quot;Ktor_Q24_architecture&quot;,&quot;category&quot;:&quot;Ktor&quot;,&quot;slidePage&quot;:25},{&quot;index&quot;:25,&quot;id&quot;:&quot;Ktor_Q25_serveur&quot;,&quot;category&quot;:&quot;Ktor&quot;,&quot;slidePage&quot;:26},{&quot;index&quot;:26,&quot;id&quot;:&quot;Nav3_Q26_backstack&quot;,&quot;category&quot;:&quot;Navigation 3&quot;,&quot;slidePage&quot;:27},{&quot;index&quot;:27,&quot;id&quot;:&quot;Nav3_Q27_navdisplay&quot;,&quot;category&quot;:&quot;Navigation 3&quot;,&quot;slidePage&quot;:28},{&quot;index&quot;:28,&quot;id&quot;:&quot;Nav3_Q28_entryprovider&quot;,&quot;category&quot;:&quot;Navigation 3&quot;,&quot;slidePage&quot;:29},{&quot;index&quot;:29,&quot;id&quot;:&quot;Nav3_Q29_retour&quot;,&quot;category&quot;:&quot;Navigation 3&quot;,&quot;slidePage&quot;:30},{&quot;index&quot;:30,&quot;id&quot;:&quot;Nav3_Q30_routes_typees&quot;,&quot;category&quot;:&quot;Navigation 3&quot;,&quot;slidePage&quot;:31}]"
+  :total-questions="45"
+  questions-meta-json="[{&quot;index&quot;:1,&quot;id&quot;:&quot;Compose_Q01_declaratif&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:2},{&quot;index&quot;:2,&quot;id&quot;:&quot;Compose_Q02_composable&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:3},{&quot;index&quot;:3,&quot;id&quot;:&quot;Compose_Q03_recomposition&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:4},{&quot;index&quot;:4,&quot;id&quot;:&quot;Compose_Q04_variable_locale&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:5},{&quot;index&quot;:5,&quot;id&quot;:&quot;Compose_Q05_remember&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:6},{&quot;index&quot;:6,&quot;id&quot;:&quot;Compose_Q06_state_hoisting&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:7},{&quot;index&quot;:7,&quot;id&quot;:&quot;Compose_Q07_modifier_ordre&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:8},{&quot;index&quot;:8,&quot;id&quot;:&quot;Compose_Q08_conteneurs&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:9},{&quot;index&quot;:9,&quot;id&quot;:&quot;VM_Q09_role&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:10},{&quot;index&quot;:10,&quot;id&quot;:&quot;VM_Q10_udf&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:11},{&quot;index&quot;:11,&quot;id&quot;:&quot;VM_Q11_ssot_stateflow&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:12},{&quot;index&quot;:12,&quot;id&quot;:&quot;VM_Q12_viewModelScope&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:13},{&quot;index&quot;:13,&quot;id&quot;:&quot;VM_Q13_flow_vs_suspend&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:14},{&quot;index&quot;:14,&quot;id&quot;:&quot;VM_Q14_flow_builder&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:15},{&quot;index&quot;:15,&quot;id&quot;:&quot;VM_Q15_collect&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:16},{&quot;index&quot;:16,&quot;id&quot;:&quot;Room_Q16_definition&quot;,&quot;category&quot;:&quot;Room&quot;,&quot;slidePage&quot;:17},{&quot;index&quot;:17,&quot;id&quot;:&quot;Room_Q17_annotations&quot;,&quot;category&quot;:&quot;Room&quot;,&quot;slidePage&quot;:18},{&quot;index&quot;:18,&quot;id&quot;:&quot;Room_Q18_dao_flow&quot;,&quot;category&quot;:&quot;Room&quot;,&quot;slidePage&quot;:19},{&quot;index&quot;:19,&quot;id&quot;:&quot;Room_Q19_suspend&quot;,&quot;category&quot;:&quot;Room&quot;,&quot;slidePage&quot;:20},{&quot;index&quot;:20,&quot;id&quot;:&quot;Room_Q20_architecture&quot;,&quot;category&quot;:&quot;Room&quot;,&quot;slidePage&quot;:21},{&quot;index&quot;:21,&quot;id&quot;:&quot;Ktor_Q21_caracteristiques&quot;,&quot;category&quot;:&quot;Ktor&quot;,&quot;slidePage&quot;:22},{&quot;index&quot;:22,&quot;id&quot;:&quot;Ktor_Q22_httpclient&quot;,&quot;category&quot;:&quot;Ktor&quot;,&quot;slidePage&quot;:23},{&quot;index&quot;:23,&quot;id&quot;:&quot;Ktor_Q23_content_negotiation&quot;,&quot;category&quot;:&quot;Ktor&quot;,&quot;slidePage&quot;:24},{&quot;index&quot;:24,&quot;id&quot;:&quot;Ktor_Q24_architecture&quot;,&quot;category&quot;:&quot;Ktor&quot;,&quot;slidePage&quot;:25},{&quot;index&quot;:25,&quot;id&quot;:&quot;Ktor_Q25_serveur&quot;,&quot;category&quot;:&quot;Ktor&quot;,&quot;slidePage&quot;:26},{&quot;index&quot;:26,&quot;id&quot;:&quot;Nav3_Q26_backstack&quot;,&quot;category&quot;:&quot;Navigation 3&quot;,&quot;slidePage&quot;:27},{&quot;index&quot;:27,&quot;id&quot;:&quot;Nav3_Q27_navdisplay&quot;,&quot;category&quot;:&quot;Navigation 3&quot;,&quot;slidePage&quot;:28},{&quot;index&quot;:28,&quot;id&quot;:&quot;Nav3_Q28_entryprovider&quot;,&quot;category&quot;:&quot;Navigation 3&quot;,&quot;slidePage&quot;:29},{&quot;index&quot;:29,&quot;id&quot;:&quot;Nav3_Q29_retour&quot;,&quot;category&quot;:&quot;Navigation 3&quot;,&quot;slidePage&quot;:30},{&quot;index&quot;:30,&quot;id&quot;:&quot;Nav3_Q30_routes_typees&quot;,&quot;category&quot;:&quot;Navigation 3&quot;,&quot;slidePage&quot;:31},{&quot;index&quot;:31,&quot;id&quot;:&quot;Gradle_Q31_kotlin_dsl&quot;,&quot;category&quot;:&quot;Gradle&quot;,&quot;slidePage&quot;:32},{&quot;index&quot;:32,&quot;id&quot;:&quot;Gradle_Q32_version_catalog&quot;,&quot;category&quot;:&quot;Gradle&quot;,&quot;slidePage&quot;:33},{&quot;index&quot;:33,&quot;id&quot;:&quot;Gradle_Q33_wrapper&quot;,&quot;category&quot;:&quot;Gradle&quot;,&quot;slidePage&quot;:34},{&quot;index&quot;:34,&quot;id&quot;:&quot;Activite_Q34_single_activity&quot;,&quot;category&quot;:&quot;Activité&quot;,&quot;slidePage&quot;:35},{&quot;index&quot;:35,&quot;id&quot;:&quot;Activite_Q35_lifecycle&quot;,&quot;category&quot;:&quot;Activité&quot;,&quot;slidePage&quot;:36},{&quot;index&quot;:36,&quot;id&quot;:&quot;Compose_Q36_modifier_role&quot;,&quot;category&quot;:&quot;Jetpack Compose&quot;,&quot;slidePage&quot;:37},{&quot;index&quot;:37,&quot;id&quot;:&quot;Material_Q37_material3&quot;,&quot;category&quot;:&quot;Material 3&quot;,&quot;slidePage&quot;:38},{&quot;index&quot;:38,&quot;id&quot;:&quot;VM_Q38_delegation&quot;,&quot;category&quot;:&quot;ViewModel et flux&quot;,&quot;slidePage&quot;:39},{&quot;index&quot;:39,&quot;id&quot;:&quot;Arch_Q39_repository_ssot&quot;,&quot;category&quot;:&quot;Architecture&quot;,&quot;slidePage&quot;:40},{&quot;index&quot;:40,&quot;id&quot;:&quot;Nav_Q40_nav2_vs_nav3&quot;,&quot;category&quot;:&quot;Navigation 3&quot;,&quot;slidePage&quot;:41},{&quot;index&quot;:41,&quot;id&quot;:&quot;Libs_Q41_koin&quot;,&quot;category&quot;:&quot;Autres librairies&quot;,&quot;slidePage&quot;:42},{&quot;index&quot;:42,&quot;id&quot;:&quot;Libs_Q42_coil&quot;,&quot;category&quot;:&quot;Autres librairies&quot;,&quot;slidePage&quot;:43},{&quot;index&quot;:43,&quot;id&quot;:&quot;Libs_Q43_exposed&quot;,&quot;category&quot;:&quot;Autres librairies&quot;,&quot;slidePage&quot;:44},{&quot;index&quot;:44,&quot;id&quot;:&quot;Libs_Q44_kotest&quot;,&quot;category&quot;:&quot;Autres librairies&quot;,&quot;slidePage&quot;:45},{&quot;index&quot;:45,&quot;id&quot;:&quot;Libs_Q45_kermit&quot;,&quot;category&quot;:&quot;Autres librairies&quot;,&quot;slidePage&quot;:46}]"
 />
