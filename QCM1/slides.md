@@ -24,13 +24,13 @@ class: cover-slide
 <div class="cover-hero">
   <h1 class="cover-title">
     QCM 1 — Le Langage Kotlin<br />
-    <span style="font-size: 0.55em; font-weight: 400; opacity: 0.85;">30 questions — Auto-évaluation notée sur 20</span>
+    <span style="font-size: 0.55em; font-weight: 400; opacity: 0.85;">40 questions — Auto-évaluation notée sur 20</span>
   </h1>
   <div class="mt-6 flex gap-3">
     <button type="button" class="quiz-btn primary" @click="$slidev.nav.go(2)">
       Commencer le QCM →
     </button>
-    <button type="button" class="quiz-btn secondary" @click="$slidev.nav.go(32)">
+    <button type="button" class="quiz-btn secondary" @click="$slidev.nav.go(42)">
       Voir ma note
     </button>
   </div>
@@ -48,7 +48,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="1"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="2"
   id="Kotlin_Q01_val_var"
   category="Le Langage Kotlin"
@@ -66,7 +66,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="2"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="3"
   id="Kotlin_Q02_var"
   category="Le Langage Kotlin"
@@ -84,7 +84,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="3"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="4"
   id="Kotlin_Q03_inference"
   category="Le Langage Kotlin"
@@ -102,7 +102,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="4"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="5"
   id="Kotlin_Q04_nullable"
   category="Le Langage Kotlin"
@@ -120,7 +120,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="5"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="6"
   id="Kotlin_Q05_safe_call"
   category="Le Langage Kotlin"
@@ -138,7 +138,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="6"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="7"
   id="Kotlin_Q06_elvis"
   category="Le Langage Kotlin"
@@ -156,7 +156,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="7"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="8"
   id="Kotlin_Q07_not_null"
   category="Le Langage Kotlin"
@@ -174,7 +174,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="8"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="9"
   id="Kotlin_Q08_string_interpolation"
   category="Le Langage Kotlin"
@@ -192,7 +192,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="9"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="10"
   id="Kotlin_Q09_array"
   category="Le Langage Kotlin"
@@ -210,7 +210,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="10"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="11"
   id="Kotlin_Q10_intarray"
   category="Le Langage Kotlin"
@@ -228,7 +228,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="11"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="12"
   id="Kotlin_Q11_listof"
   category="Le Langage Kotlin"
@@ -246,7 +246,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="12"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="13"
   id="Kotlin_Q12_mutablelist"
   category="Le Langage Kotlin"
@@ -264,7 +264,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="13"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="14"
   id="Kotlin_Q13_set"
   category="Le Langage Kotlin"
@@ -282,7 +282,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="14"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="15"
   id="Kotlin_Q14_map"
   category="Le Langage Kotlin"
@@ -300,7 +300,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="15"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="16"
   id="Kotlin_Q15_range"
   category="Le Langage Kotlin"
@@ -318,7 +318,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="16"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="17"
   id="Kotlin_Q16_if_expression"
   category="Le Langage Kotlin"
@@ -336,7 +336,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="17"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="18"
   id="Kotlin_Q17_when"
   category="Le Langage Kotlin"
@@ -354,7 +354,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="18"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="19"
   id="Kotlin_Q18_for"
   category="Le Langage Kotlin"
@@ -372,7 +372,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="19"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="20"
   id="Kotlin_Q19_repeat"
   category="Le Langage Kotlin"
@@ -390,7 +390,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="20"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="21"
   id="Kotlin_Q20_fun"
   category="Le Langage Kotlin"
@@ -408,7 +408,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="21"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="22"
   id="Kotlin_Q21_lambda"
   category="Le Langage Kotlin"
@@ -426,7 +426,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="22"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="23"
   id="Kotlin_Q22_it"
   category="Le Langage Kotlin"
@@ -444,7 +444,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="23"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="24"
   id="Kotlin_Q23_hof"
   category="Le Langage Kotlin"
@@ -462,7 +462,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="24"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="25"
   id="Kotlin_Q24_map_collection"
   category="Le Langage Kotlin"
@@ -480,7 +480,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="25"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="26"
   id="Kotlin_Q25_filter"
   category="Le Langage Kotlin"
@@ -498,7 +498,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="26"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="27"
   id="Kotlin_Q26_data_class"
   category="Le Langage Kotlin"
@@ -516,7 +516,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="27"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="28"
   id="Kotlin_Q27_open"
   category="Le Langage Kotlin"
@@ -534,7 +534,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="28"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="29"
   id="Kotlin_Q28_object"
   category="Le Langage Kotlin"
@@ -552,7 +552,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="29"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="30"
   id="Kotlin_Q29_launch_async"
   category="Le Langage Kotlin"
@@ -570,7 +570,7 @@ class: cover-slide
 <QuizQuestion
   quiz-id="qcm1"
   :question-index="30"
-  :total-questions="30"
+  :total-questions="40"
   :slide-page="31"
   id="Kotlin_Q30_flow"
   category="Le Langage Kotlin"
@@ -583,10 +583,190 @@ class: cover-slide
 
 ---
 
+# QCM 1 — Question 31
+
+<QuizQuestion
+  quiz-id="qcm1"
+  :question-index="31"
+  :total-questions="40"
+  :slide-page="32"
+  id="Kotlin_Q31_range_open"
+  category="Le Langage Kotlin"
+  type="single"
+  :is-html="false"
+  prompt="Quelle expression crée un intervalle (range) d’entiers de 1 à 4 inclus (5 exclu) ?"
+  options-json="[{&quot;text&quot;:&quot;1..&lt;5&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;1..5&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;1..5 step 0&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;5 downTo 1&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 1 — Question 32
+
+<QuizQuestion
+  quiz-id="qcm1"
+  :question-index="32"
+  :total-questions="40"
+  :slide-page="33"
+  id="Kotlin_Q32_range_downto_step"
+  category="Le Langage Kotlin"
+  type="single"
+  :is-html="false"
+  prompt="Quelles valeurs produit la boucle for (x in 9 downTo 0 step 3) ?"
+  options-json="[{&quot;text&quot;:&quot;9, 6, 3, 0&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;0, 3, 6, 9&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;9, 6, 3&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;9, 8, 7, 6&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 1 — Question 33
+
+<QuizQuestion
+  quiz-id="qcm1"
+  :question-index="33"
+  :total-questions="40"
+  :slide-page="34"
+  id="Kotlin_Q33_scope_it"
+  category="Le Langage Kotlin"
+  type="single"
+  :is-html="false"
+  prompt="Parmi les fonctions de portée, lesquelles référencent l’objet cible avec it (et non this) ?"
+  options-json="[{&quot;text&quot;:&quot;let et also&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;apply et run&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;with et apply&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;run et also&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 1 — Question 34
+
+<QuizQuestion
+  quiz-id="qcm1"
+  :question-index="34"
+  :total-questions="40"
+  :slide-page="35"
+  id="Kotlin_Q34_scope_return_obj"
+  category="Le Langage Kotlin"
+  type="single"
+  :is-html="false"
+  prompt="Quelles fonctions de portée renvoient l’objet manipulé lui-même (et non le résultat de la lambda) ?"
+  options-json="[{&quot;text&quot;:&quot;apply et also&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;let et run&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;with et let&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;run et with&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 1 — Question 35
+
+<QuizQuestion
+  quiz-id="qcm1"
+  :question-index="35"
+  :total-questions="40"
+  :slide-page="36"
+  id="Kotlin_Q35_scope_safe_let"
+  category="Le Langage Kotlin"
+  type="single"
+  :is-html="false"
+  prompt="Quel est l’usage idiomatique de name?.let { println(it.length) } ?"
+  options-json="[{&quot;text&quot;:&quot;Exécuter le bloc uniquement si name n’est pas null&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Lever une NullPointerException si name vaut null&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Convertir name en var mutable&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Lancer une coroutine en arrière-plan&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 1 — Question 36
+
+<QuizQuestion
+  quiz-id="qcm1"
+  :question-index="36"
+  :total-questions="40"
+  :slide-page="37"
+  id="Kotlin_Q36_suspend"
+  category="Le Langage Kotlin"
+  type="single"
+  :is-html="false"
+  prompt="Que caractérise une fonction marquée suspend en Kotlin ?"
+  options-json="[{&quot;text&quot;:&quot;Elle peut suspendre son exécution sans bloquer le thread et s’appelle depuis une coroutine ou une autre fonction suspend&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Elle crée automatiquement un nouveau thread système à chaque appel&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Elle bloque le thread courant jusqu’à la fin de l’opération&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Elle ne peut jamais retourner de valeur&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 1 — Question 37
+
+<QuizQuestion
+  quiz-id="qcm1"
+  :question-index="37"
+  :total-questions="40"
+  :slide-page="38"
+  id="Kotlin_Q37_dispatchers"
+  category="Le Langage Kotlin"
+  type="single"
+  :is-html="false"
+  prompt="Quel Dispatcher est adapté aux opérations d’entrées/sorties (réseau, fichiers, base de données) ?"
+  options-json="[{&quot;text&quot;:&quot;Dispatchers.IO&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Dispatchers.Main&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dispatchers.Unconfined&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Dispatchers.UI&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 1 — Question 38
+
+<QuizQuestion
+  quiz-id="qcm1"
+  :question-index="38"
+  :total-questions="40"
+  :slide-page="39"
+  id="Kotlin_Q38_async_await"
+  category="Le Langage Kotlin"
+  type="single"
+  :is-html="false"
+  prompt="Quelle méthode suspendue permet de récupérer le résultat d’un Deferred créé par async { ... } ?"
+  options-json="[{&quot;text&quot;:&quot;await()&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;join()&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;collect()&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;emit()&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 1 — Question 39
+
+<QuizQuestion
+  quiz-id="qcm1"
+  :question-index="39"
+  :total-questions="40"
+  :slide-page="40"
+  id="Kotlin_Q39_flow_emit_collect"
+  category="Le Langage Kotlin"
+  type="single"
+  :is-html="false"
+  prompt="Dans un Flow Kotlin, quelles fonctions permettent respectivement d’émettre une valeur et de consommer le flux ?"
+  options-json="[{&quot;text&quot;:&quot;emit() dans flow { ... } et collect { ... } côté consommateur&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;yield() dans flow { ... } et subscribe { ... } côté consommateur&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;send() dans flow { ... } et await() côté consommateur&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;return dans flow { ... } et forEach { ... } côté consommateur&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
+# QCM 1 — Question 40
+
+<QuizQuestion
+  quiz-id="qcm1"
+  :question-index="40"
+  :total-questions="40"
+  :slide-page="41"
+  id="Kotlin_Q40_stateflow"
+  category="Le Langage Kotlin"
+  type="single"
+  :is-html="false"
+  prompt="Quelle particularité distingue StateFlow d’un Flow froid classique ?"
+  options-json="[{&quot;text&quot;:&quot;C’est un flux chaud qui conserve toujours une valeur courante (.value) et la transmet aux nouveaux collecteurs&quot;,&quot;weight&quot;:100},{&quot;text&quot;:&quot;Il ne peut être collecté que par un seul observateur à la fois&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Il s’arrête définitivement dès qu’il n’y a plus de collecteur&quot;,&quot;weight&quot;:0},{&quot;text&quot;:&quot;Il ne fonctionne pas avec les coroutines&quot;,&quot;weight&quot;:0}]"
+  feedback=""
+/>
+
+---
+
 # Bilan & Note finale
 
 <QuizSummary
   quiz-id="qcm1"
-  :total-questions="30"
-  questions-meta-json="[{&quot;index&quot;:1,&quot;id&quot;:&quot;Kotlin_Q01_val_var&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:2},{&quot;index&quot;:2,&quot;id&quot;:&quot;Kotlin_Q02_var&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:3},{&quot;index&quot;:3,&quot;id&quot;:&quot;Kotlin_Q03_inference&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:4},{&quot;index&quot;:4,&quot;id&quot;:&quot;Kotlin_Q04_nullable&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:5},{&quot;index&quot;:5,&quot;id&quot;:&quot;Kotlin_Q05_safe_call&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:6},{&quot;index&quot;:6,&quot;id&quot;:&quot;Kotlin_Q06_elvis&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:7},{&quot;index&quot;:7,&quot;id&quot;:&quot;Kotlin_Q07_not_null&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:8},{&quot;index&quot;:8,&quot;id&quot;:&quot;Kotlin_Q08_string_interpolation&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:9},{&quot;index&quot;:9,&quot;id&quot;:&quot;Kotlin_Q09_array&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:10},{&quot;index&quot;:10,&quot;id&quot;:&quot;Kotlin_Q10_intarray&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:11},{&quot;index&quot;:11,&quot;id&quot;:&quot;Kotlin_Q11_listof&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:12},{&quot;index&quot;:12,&quot;id&quot;:&quot;Kotlin_Q12_mutablelist&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:13},{&quot;index&quot;:13,&quot;id&quot;:&quot;Kotlin_Q13_set&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:14},{&quot;index&quot;:14,&quot;id&quot;:&quot;Kotlin_Q14_map&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:15},{&quot;index&quot;:15,&quot;id&quot;:&quot;Kotlin_Q15_range&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:16},{&quot;index&quot;:16,&quot;id&quot;:&quot;Kotlin_Q16_if_expression&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:17},{&quot;index&quot;:17,&quot;id&quot;:&quot;Kotlin_Q17_when&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:18},{&quot;index&quot;:18,&quot;id&quot;:&quot;Kotlin_Q18_for&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:19},{&quot;index&quot;:19,&quot;id&quot;:&quot;Kotlin_Q19_repeat&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:20},{&quot;index&quot;:20,&quot;id&quot;:&quot;Kotlin_Q20_fun&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:21},{&quot;index&quot;:21,&quot;id&quot;:&quot;Kotlin_Q21_lambda&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:22},{&quot;index&quot;:22,&quot;id&quot;:&quot;Kotlin_Q22_it&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:23},{&quot;index&quot;:23,&quot;id&quot;:&quot;Kotlin_Q23_hof&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:24},{&quot;index&quot;:24,&quot;id&quot;:&quot;Kotlin_Q24_map_collection&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:25},{&quot;index&quot;:25,&quot;id&quot;:&quot;Kotlin_Q25_filter&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:26},{&quot;index&quot;:26,&quot;id&quot;:&quot;Kotlin_Q26_data_class&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:27},{&quot;index&quot;:27,&quot;id&quot;:&quot;Kotlin_Q27_open&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:28},{&quot;index&quot;:28,&quot;id&quot;:&quot;Kotlin_Q28_object&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:29},{&quot;index&quot;:29,&quot;id&quot;:&quot;Kotlin_Q29_launch_async&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:30},{&quot;index&quot;:30,&quot;id&quot;:&quot;Kotlin_Q30_flow&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:31}]"
+  :total-questions="40"
+  questions-meta-json="[{&quot;index&quot;:1,&quot;id&quot;:&quot;Kotlin_Q01_val_var&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:2},{&quot;index&quot;:2,&quot;id&quot;:&quot;Kotlin_Q02_var&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:3},{&quot;index&quot;:3,&quot;id&quot;:&quot;Kotlin_Q03_inference&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:4},{&quot;index&quot;:4,&quot;id&quot;:&quot;Kotlin_Q04_nullable&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:5},{&quot;index&quot;:5,&quot;id&quot;:&quot;Kotlin_Q05_safe_call&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:6},{&quot;index&quot;:6,&quot;id&quot;:&quot;Kotlin_Q06_elvis&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:7},{&quot;index&quot;:7,&quot;id&quot;:&quot;Kotlin_Q07_not_null&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:8},{&quot;index&quot;:8,&quot;id&quot;:&quot;Kotlin_Q08_string_interpolation&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:9},{&quot;index&quot;:9,&quot;id&quot;:&quot;Kotlin_Q09_array&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:10},{&quot;index&quot;:10,&quot;id&quot;:&quot;Kotlin_Q10_intarray&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:11},{&quot;index&quot;:11,&quot;id&quot;:&quot;Kotlin_Q11_listof&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:12},{&quot;index&quot;:12,&quot;id&quot;:&quot;Kotlin_Q12_mutablelist&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:13},{&quot;index&quot;:13,&quot;id&quot;:&quot;Kotlin_Q13_set&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:14},{&quot;index&quot;:14,&quot;id&quot;:&quot;Kotlin_Q14_map&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:15},{&quot;index&quot;:15,&quot;id&quot;:&quot;Kotlin_Q15_range&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:16},{&quot;index&quot;:16,&quot;id&quot;:&quot;Kotlin_Q16_if_expression&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:17},{&quot;index&quot;:17,&quot;id&quot;:&quot;Kotlin_Q17_when&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:18},{&quot;index&quot;:18,&quot;id&quot;:&quot;Kotlin_Q18_for&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:19},{&quot;index&quot;:19,&quot;id&quot;:&quot;Kotlin_Q19_repeat&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:20},{&quot;index&quot;:20,&quot;id&quot;:&quot;Kotlin_Q20_fun&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:21},{&quot;index&quot;:21,&quot;id&quot;:&quot;Kotlin_Q21_lambda&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:22},{&quot;index&quot;:22,&quot;id&quot;:&quot;Kotlin_Q22_it&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:23},{&quot;index&quot;:23,&quot;id&quot;:&quot;Kotlin_Q23_hof&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:24},{&quot;index&quot;:24,&quot;id&quot;:&quot;Kotlin_Q24_map_collection&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:25},{&quot;index&quot;:25,&quot;id&quot;:&quot;Kotlin_Q25_filter&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:26},{&quot;index&quot;:26,&quot;id&quot;:&quot;Kotlin_Q26_data_class&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:27},{&quot;index&quot;:27,&quot;id&quot;:&quot;Kotlin_Q27_open&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:28},{&quot;index&quot;:28,&quot;id&quot;:&quot;Kotlin_Q28_object&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:29},{&quot;index&quot;:29,&quot;id&quot;:&quot;Kotlin_Q29_launch_async&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:30},{&quot;index&quot;:30,&quot;id&quot;:&quot;Kotlin_Q30_flow&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:31},{&quot;index&quot;:31,&quot;id&quot;:&quot;Kotlin_Q31_range_open&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:32},{&quot;index&quot;:32,&quot;id&quot;:&quot;Kotlin_Q32_range_downto_step&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:33},{&quot;index&quot;:33,&quot;id&quot;:&quot;Kotlin_Q33_scope_it&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:34},{&quot;index&quot;:34,&quot;id&quot;:&quot;Kotlin_Q34_scope_return_obj&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:35},{&quot;index&quot;:35,&quot;id&quot;:&quot;Kotlin_Q35_scope_safe_let&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:36},{&quot;index&quot;:36,&quot;id&quot;:&quot;Kotlin_Q36_suspend&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:37},{&quot;index&quot;:37,&quot;id&quot;:&quot;Kotlin_Q37_dispatchers&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:38},{&quot;index&quot;:38,&quot;id&quot;:&quot;Kotlin_Q38_async_await&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:39},{&quot;index&quot;:39,&quot;id&quot;:&quot;Kotlin_Q39_flow_emit_collect&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:40},{&quot;index&quot;:40,&quot;id&quot;:&quot;Kotlin_Q40_stateflow&quot;,&quot;category&quot;:&quot;Le Langage Kotlin&quot;,&quot;slidePage&quot;:41}]"
 />
