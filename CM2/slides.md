@@ -1797,19 +1797,51 @@ level: 1
 </div>
 
 ---
-title: "NavController"
+title: "Navigation"
 level: 2
 ---
 
-# NavController
+# La Navigation en Android Moderne
+
+<div class="ppt-cols-equal text-[0.92rem] mt-2">
+<div>
+
+- **Principe en Android Moderne (*Single-Activity*)**
+  - Une seule `Activity` héberge l’ensemble des écrans **Composables** de l’application
+  - La bibliothèque de navigation gère la **pile de retour** (*back stack*), le passage d’**arguments typés**, les transitions, le bouton *Retour* et les *deep links*
+  - Alignée sur l’**UDF** : la navigation est pilotée par l’état et les événements UI
+
+</div>
+<div>
+
+- **Navigation 2 vs Navigation 3**
+  - **Navigation 2** *(historique)* :
+    - Le *back stack* est **encapsulé** dans `NavController` (`navigate()`, `popBackStack()`)
+    - Graphe centralisé dans `NavHost` via `composable<Route> { ... }`
+  - **Navigation 3** *(Compose-first, déclarative)* :
+    - Le *back stack* est un **état explicite** (`SnapshotStateList`) détenu par l’application : on ajoute/retire directement des clés
+    - `NavDisplay` + `entryProvider` observent la pile et gèrent naturellement les layouts adaptatifs (tablette, multi-panneaux)
+
+</div>
+</div>
+
+
+
+
+---
+title: "Navigation 2"
+level: 2
+---
+
+# Navigation 2
 
 <div class="ppt-cols items-center">
 <div>
 
-- Élément central de la navigation
+- **NavControler** est l'élément central de la navigation
   - Contient le graphe de Navigation
   - Propose des méthodes pour que l’app se déplace entre les destinations
-  - Garde la trace des destinations visitées
+  - Garde la trace des destinations visitées (*backstack*)
 
 </div>
 <div class="code-sm">
@@ -1851,7 +1883,7 @@ level: 3
 
 ---
 title: "NavHost"
-level: 2
+level: 3
 ---
 
 # NavHost
@@ -1883,7 +1915,7 @@ level: 2
 
 ---
 title: "Routes"
-level: 2
+level: 3
 ---
 
 # Routes
@@ -1918,27 +1950,32 @@ level: 3
 <div class="ppt-cols code-2xs">
 <div>
 
-```kotlin
-enum class NavigationScreen {
-    Start,
-    Detail,
-    Summary
-}
+```kotlin [Type-Safe Routes]
+@kotlinx.serialization.Serializable
+object RouteSimple1
+
+@kotlinx.serialization.Serializable
+object RouteSimple1
+
+@kotlinx.serialization.Serializable
+data class RouteAvecData(val id : Int)
+```
+
+```kotlin [Fonction composable pour les destinations]
+@Composable
+fun Destination1(...) {}
 
 @Composable
-fun Destination1() {}
+fun Destination2(...) {}
 
 @Composable
-fun Destination2() {}
-
-@Composable
-fun Destination3() {}
+fun Destination3(id: Int, ...) {}
 ```
 
 </div>
 <div>
 
-```kotlin
+```kotlin [NavHost]
 @Composable
 fun ExempleApp(
     navController: NavHostController = rememberNavController()
@@ -1948,23 +1985,26 @@ fun ExempleApp(
         innerPadding ->
         NavHost(
             navController = navController,
-            startDestination = NavigationScreen.Start.name,
+            startDestination = RouteSimple1,
             modifier = Modifier
                 .padding(innerPadding)
         ) {
-            composable(route = NavigationScreen.Start.name) {
+            composable<RouteSimple1> {
                 Destination1(
                     ...
                  )
             }
-            composable(route = NavigationScreen.Detail.name) {
+            composable<RouteSimple2> {
                 Destination2(
                     ...
                 )
             }
-            composable(route = NavigationScreen.Summary.name) {
+            composable<RouteAvecData> {
+                backStackEntry ->
+                routeDestination = backStackEntry.toRoute<RouteAvecData>()
                 Destination3(
-                    ...
+                  id = routeDestination.id,
+                  ...
                 )
             }
         }
@@ -1983,13 +2023,13 @@ level: 2
 
 # [Navigation 3](https://developer.android.com/guide/navigation/navigation-3)
 
-- **Navigation 3** est la nouvelle bibliothèque de navigation pour Jetpack Compose (blog de [mai 2025](https://android-developers.googleblog.com/2025/05/announcing-jetpack-navigation-3-for-compose.html), [v1.0 en nov. 2025](https://android-developers.googleblog.com/2025/11/jetpack-navigation-3-is-stable.html))
+- **Navigation 3** est la nouvelle bibliothèque de navigation pour Jetpack Compose et KMP
 - Gros changements :
   - gestion fine du **backstack** qui contient des clés vers le contenu
 - **NavEntry** contrôle comment l’état du backstack est affiché :
   - classe qui contient une fonction composable
 - **NavDisplay** est une fonction composable où a lieu la navigation
-- **entryProvider** ajoute une entrée au catalogue des destinations
+- **EntryProvider** ajoute une entrée au catalogue des destinations
 
 
 ---
@@ -2002,7 +2042,7 @@ class: visual-slide
 
 
 ---
-title: "navDisplay"
+title: "NavDisplay"
 level: 3
 ---
 
@@ -2023,40 +2063,6 @@ level: 3
   - en enlevant des clés
 
 </div>
-</div>
-
-
----
-title: "Core Navigation 3 libraries"
-level: 3
-class: visual-slide
----
-
-<div class="w-full max-w-205 code-2xs">
-
-```toml [gradle/libs.versions.toml] {lines:false}
-[versions]
-nav3Core = "1.0.1"
-lifecycleViewmodelNav3 = "2.11.0-alpha02"
-kotlinSerialization = "2.2.21"
-kotlinxSerializationCore = "1.9.0"
-material3AdaptiveNav3 = "1.3.0-alpha09"
-
-[libraries]
-# Core Navigation 3 libraries
-androidx-navigation3-runtime = { module = "androidx.navigation3:navigation3-runtime", version.ref = "nav3Core" }
-androidx-navigation3-ui = { module = "androidx.navigation3:navigation3-ui", version.ref = "nav3Core" }
-
-# Optional add-on libraries
-androidx-lifecycle-viewmodel-navigation3 = { module = "androidx.lifecycle:lifecycle-viewmodel-navigation3", version.ref = "lifecycleViewmodelNav3" }
-kotlinx-serialization-core = { module = "org.jetbrains.kotlinx:kotlinx-serialization-core", version.ref = "kotlinxSerializationCore" }
-androidx-material3-adaptive-navigation3 = { group = "androidx.compose.material3.adaptive", name = "adaptive-navigation3", version.ref = "material3AdaptiveNav3" }
-
-[plugins]
-# Optional plugins
-jetbrains-kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlinSerialization"}
-```
-
 </div>
 
 
