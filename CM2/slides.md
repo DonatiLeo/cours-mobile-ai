@@ -2171,8 +2171,8 @@ level: 2
 - Ktor est le framework JetBrains pour construire des applications asynchrones
   - [côté serveur](https://ktor.io/docs/server-create-a-new-project.html)
   - [côté client](https://ktor.io/docs/client-create-new-application.html)
-- Actuellement version `3.6.0`
-  - basé sur les coroutines Kotlin
+
+- Basé sur les coroutines Kotlin
 - Open source
 - Multiplateforme
 
@@ -2332,11 +2332,35 @@ level: 2
   <h1><a href="https://coil-kt.github.io/coil/" target="_blank" rel="noopener noreferrer">COIL</a></h1>
 </div>
 
+<div class="ppt-cols items-center">
+<div>
+
 - **Coroutine Image Loader**
 - Librairie pour charger et afficher des images
-- Pour Android et Compose Multiplatform
-- *Kotlin-first*
-  - utilise nativement les coroutines
+  - Pour Android et Compose Multiplatform
+  - *Kotlin-first* : utilise nativement les coroutines
+- `AsyncImage` : composable qui charge l’image en asynchrone (sans bloquer l’UI), gère le **cache** (mémoire/disque) et l’affichage des états (*placeholder*, erreur)
+
+</div>
+<div class="code-sm">
+
+```kotlin
+import coil3.compose.AsyncImage
+
+@Composable
+fun UserAvatar(url: String) {
+    AsyncImage(
+        model = url,
+        contentDescription = "Avatar",
+        modifier = Modifier
+            .size(64.dp)
+            .clip(CircleShape)
+    )
+}
+```
+
+</div>
+</div>
 
 
 ---
@@ -2346,8 +2370,11 @@ level: 2
 
 <div class="ppt-title-bar">
   <img src="./assets/exposed-logo.png" alt="Exposed" class="ppt-title-logo" />
-  <h1>Exposed</h1>
+  <h1><a href="https://www.jetbrains.com/exposed/" target="_blank" rel="noopener noreferrer">Exposed</a></h1>
 </div>
+
+<div class="ppt-cols-wide-code items-start">
+<div>
 
 - Une librairie SQL Kotlin développée par JetBrains
   - DSL pour écrire des requêtes
@@ -2356,15 +2383,8 @@ level: 2
 - Plutôt orienté côté serveur (Ktor)
 - Côté client on préfère **Room**
 
-
----
-title: "Exemple"
-level: 3
----
-
-# Exemple
-
-<div class="max-w-180 mx-auto code-xs mt-1">
+</div>
+<div class="code-xs">
 
 ```kotlin
 // Create
@@ -2388,6 +2408,7 @@ object TaxiRide : Table("taxi_rides") {
 ```
 
 </div>
+</div>
 
 
 ---
@@ -2400,17 +2421,46 @@ level: 2
   <h1><a href="https://kotest.io/" target="_blank" rel="noopener noreferrer">Kotest</a></h1>
 </div>
 
+<div class="ppt-cols-wide-code items-start">
+<div>
+
 - Framework de test pour Kotlin
 - Riche bibliothèque d’assertions
 - Totalement KMP (*Kotlin Multiplatform*)
 
+</div>
+<div class="code-sm">
+
+```kotlin
+package unica.miage.ia2.KoNet
+
+import io.kotest.core.spec.style.FunSpec
+import io.kotest.matchers.shouldBe
+
+class ActivationFunctionTest : FunSpec({
+
+    test("ReLU activation and derivative") {
+        ReLU.activate(3.5) shouldBe 3.5
+        ReLU.derivative(3.5) shouldBe 1.0
+
+        ReLU.activate(-2.0) shouldBe 0.0
+        ReLU.derivative(-2.0) shouldBe 0.0
+    }
+})
+```
+
+</div>
+</div>
 
 ---
-title: "kermit"
+title: "Kermit"
 level: 2
 ---
 
 # [kermit](https://kermit.touchlab.co/)
+
+<div class="ppt-cols items-center">
+<div>
 
 - Bibliothèque de logging KMP
 - Les éléments de log de Kotlin deviennent des fonctions composables
@@ -2418,3 +2468,24 @@ level: 2
   - `Logger` envoie les logs à une instance de `LogWriter`
   - `LogWriter` envoie le message sur la sortie de log
   - `Severity` définit la sévérité du message du `Logger`
+
+</div>
+<div class="code-sm">
+
+```kotlin
+import co.touchlab.kermit.Logger
+import co.touchlab.kermit.Severity
+
+val log = Logger.withTag("MainScreen")
+
+fun loadData() {
+    Logger.setMinSeverity(Severity.Debug)
+    log.d { "Chargement démarré" }
+    log.i { "Données prêtes" }
+    log.e(IllegalStateException("Réseau")) { "Échec" }
+}
+```
+
+</div>
+</div>
+
