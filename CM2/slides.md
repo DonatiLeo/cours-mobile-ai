@@ -207,7 +207,7 @@ level: 2
 </div>
 <div class="code-sm mt-4">
 
-```shell
+```bash {lines:false}
 ./gradlew [tache] // Linux ou OSX
 
 gradlew.bat [tache] // Windows
@@ -508,28 +508,29 @@ level: 3
 
 
 ---
-title: "Composition"
+title: "Cycle de vie d’un composable"
 level: 2
 ---
 
-# Composition
+# Cycle de vie d’un composable
 
-- La **composition** est la description de l’UI produite par Jetpack Compose en exécutant les composables
-- La composition initiale est la création de la composition lors de la première exécution des composables
-- On parle de **recomposition** lorsqu’on ré-exécute certains composables pour mettre à jour l’UI
-  - cela arrive lorsque l’état change
+<div class="text-[0.98rem]">
 
+- Les fonctions composables ont leur propre cycle de vie, qui est indépendant de celui de l'activité. 
+- Cycle de vie d'une fonction composable : 
+   - accéder à la composition, 
+   - exécuter zéro ou plusieurs recompositions, 
+   - puis quitter la composition.
+- La **recomposition** est déclenchée par Compose lorsque  **son état a changé.** 
 
----
-title: "Recomposition"
-level: 3
----
+- Les composables sont par défaut sans état (*stateless*) : seuls pêuvent changer ses paramètres.
 
-# Recomposition
+- Pour indiquer à Compose qu'il doit suivre l'état d'un objet, il doit y avoir dans le corps de la fonction composable une variable d'état locale d'un des types :
+  - [State<T>](https://developer.android.com/reference/kotlin/androidx/compose/runtime/State?hl=fr)
+  - [MutableState<T>](https://developer.android.com/reference/kotlin/androidx/compose/runtime/MutableState?hl=fr).
+  
+</div>
 
-- Les composables sont par défaut sans état (*stateless*)
-  - Ils reçoivent les données dont ils ont besoin et les méthodes pour réagir aux actions en tant qu’arguments
-- Chaque fois que les données dont ils dépendent changent (l’état), il y a une phase de recomposition => les composables impliqués sont recalculés et une nouvelle version de l’UI est produite
 
 
 ---
@@ -544,40 +545,15 @@ level: 2
 - Solution : il faut explicitement définir la variable comme
   - Représentant un état avec `stateOf` ou `mutableStateOf`
   - Persistante : avec `remember`
+- Une valeur calculée par **remember** est mémorisée dans la Composition durant la composition initiale et la valeur stockée est renvoyée durant la recomposition
 
-
----
-title: "remember"
-level: 3
----
-
-# remember
-
-- Les fonctions composables peuvent utiliser l’API **remember** pour stocker un objet dans la mémoire de la fonction.
-  - une valeur calculée par **remember** est mémorisée dans la Composition durant la composition initiale et la valeur stockée est renvoyée durant la recomposition
-
-
----
-title: "MutableStateOf"
-level: 3
----
-
-# MutableStateOf
-
-- **`MutableState<T>`** définit un type `T` observable intégré au runtime de Compose
-- Des modifications à la valeur `MutableState` provoquent la recomposition de toutes les fonctions observables qui lisent cette valeur
-- Typiquement :
-
-<div class="max-w-130 my-3 code-sm">
+<div class="max-w-140 mx-auto mt-3 code-sm">
 
 ```kotlin {lines:false}
-val etatMutable = mutableStateOf(42)
+val revenue by remember { mutableStateOf(0) }
 ```
 
 </div>
-
-- alors le type de *etatMutable* est `MutableState<Int>`
-
 
 ---
 title: "Ajouter un état"
@@ -589,7 +565,7 @@ level: 3
 <div class="ppt-cols items-center mt-2">
 <div class="code-sm">
 
-```kotlin {lines:false}
+```kotlin [Variable d'état locale] {lines:false}
 @Composable
 fun MyTextField() {
     val data = remember { mutableStateOf("") }
@@ -720,29 +696,6 @@ level: 2
 
 
 ---
-title: "Cycle de vie d’un composable"
-level: 3
----
-
-# Cycle de vie d’un composable
-
-<div class="text-[0.98rem]">
-
-- Les fonctions composables ont leur propre cycle de vie, qui est indépendant de celui de l'activité. Son cycle de vie est constitué des événements suivants : accéder à la composition, exécuter zéro ou plusieurs recompositions, puis quitter la composition.
-- Pour que Compose puisse suivre et déclencher une recomposition, il doit savoir à quel moment l'état a changé. Pour indiquer à Compose qu'il doit suivre l'état d'un objet, celui-ci doit être de type [State](https://developer.android.com/reference/kotlin/androidx/compose/runtime/State?hl=fr) ou [MutableState](https://developer.android.com/reference/kotlin/androidx/compose/runtime/MutableState?hl=fr). Le type `State` est immuable et peut seulement être lu. Un type `MutableState` est modifiable, et autorise les lectures et les écritures.
-
-</div>
-
-<div class="max-w-140 mx-auto mt-3 code-sm">
-
-```kotlin {lines:false}
-var revenue by remember { mutableStateOf(0) }
-```
-
-</div>
-
-
----
 title: "UDF : Unique Direction of Flow"
 level: 2
 ---
@@ -800,7 +753,6 @@ level: 3
 
 ```kotlin
 class CounterViewModel : ViewModel() {
-    // Pas besoin de "var" ici car mutableStateOf rend la valeur mutable
     private val _count = mutableStateOf(0)
     val count: State<Int> = _count
 
