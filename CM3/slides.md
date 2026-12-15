@@ -2,7 +2,7 @@
 favicon: ./assets/favicon.svg
 theme: slidev-theme-mobileai
 title: Programmation Mobile et IA — Kotlin et IA
-titleTemplate: '%s — MIAGE Nice'
+titleTemplate: "%s — MIAGE Nice"
 author: Leo Donati
 info: |
   ## Programmation Mobile et IA — Kotlin et IA
@@ -35,7 +35,6 @@ hideInToc: true
 </div>
 
 ---
-
 title: "IA et Smartphone"
 level: 1
 ---
@@ -54,7 +53,6 @@ level: 1
 </div>
 
 ---
-
 title: "IA et smartphones"
 level: 2
 ---
@@ -76,7 +74,6 @@ level: 2
 </div>
 
 ---
-
 title: "Assistants vocaux"
 level: 2
 ---
@@ -94,7 +91,6 @@ level: 2
   - Microsoft avec Cortana
 
 ---
-
 title: "Apparition du Machine Learning"
 level: 2
 ---
@@ -120,7 +116,6 @@ level: 2
 </div>
 
 ---
-
 title: "IA et Photographie"
 level: 2
 ---
@@ -135,7 +130,6 @@ level: 2
 - Google a été à l’avant-garde avec son Pixel et son traitement d’image assisté par l’IA, tandis qu’Apple et Samsung ont rapidement suivi avec des fonctionnalités similaires dans leurs appareils.
 
 ---
-
 title: "Personnalisation de l’UX"
 level: 3
 ---
@@ -149,7 +143,6 @@ level: 3
   - ajuster les paramètres de notification pour minimiser les distractions.
 
 ---
-
 title: "Apple Intelligence"
 level: 2
 ---
@@ -164,7 +157,6 @@ level: 2
 - [Communiqué de presse : 28 octobre 2024](https://www.apple.com/fr/newsroom/2024/10/apple-intelligence-is-available-today-on-iphone-ipad-and-mac/)
 
 ---
-
 title: "Outils IA"
 level: 1
 ---
@@ -183,7 +175,6 @@ level: 1
 </div>
 
 ---
-
 title: "Assistant du développeur"
 level: 2
 ---
@@ -213,7 +204,6 @@ level: 2
 </div>
 
 ---
-
 title: "Utiliser un LLM dans une app"
 level: 2
 ---
@@ -230,7 +220,6 @@ level: 2
   - Comment avoir du code portable et évolutif capable d’interroger des LLM différents ?
 
 ---
-
 title: "LM Studio"
 level: 2
 ---
@@ -243,7 +232,6 @@ level: 2
 - LM Studio permet de lancer un serveur local que l’on peut interroger avec l’API OpenAI
 
 ---
-
 title: "LM Studio"
 level: 3
 ---
@@ -255,7 +243,6 @@ level: 3
 </div>
 
 ---
-
 title: "Ollama"
 level: 2
 ---
@@ -280,7 +267,6 @@ ollama run gemma4
 - On peut l’utiliser comme une API locale sur <http://127.0.0.1:11434>
 
 ---
-
 title: "Hugging Face Hub"
 level: 2
 class: visual-slide
@@ -289,7 +275,6 @@ class: visual-slide
 <img src="./assets/huggingface-hub.png" alt="Hugging Face Hub" class="ppt-img-card !max-h-112" />
 
 ---
-
 title: "Kaggle"
 level: 3
 ---
@@ -301,7 +286,6 @@ level: 3
 </div>
 
 ---
-
 title: "Github Models on Marketplace"
 level: 2
 ---
@@ -320,7 +304,6 @@ level: 2
   - Clé API = *Personal Access Token* du compte GitHub
 
 ---
-
 title: "GitHub Models Marketplace — Ministral 3B"
 level: 3
 class: visual-slide
@@ -329,7 +312,6 @@ class: visual-slide
 <img src="./assets/github-models-ministral.png" alt="GitHub Models Marketplace — Ministral 3B" class="ppt-img-card !max-h-110" />
 
 ---
-
 title: "Google AI"
 level: 1
 ---
@@ -348,7 +330,6 @@ level: 1
 </div>
 
 ---
-
 title: "Google AI"
 level: 2
 ---
@@ -373,7 +354,6 @@ level: 2
 </div>
 
 ---
-
 title: "Google AI Studio"
 level: 3
 ---
@@ -385,7 +365,6 @@ level: 3
 </div>
 
 ---
-
 title: "Famille Gemini"
 level: 3
 ---
@@ -415,7 +394,6 @@ level: 3
 </div>
 
 ---
-
 title: "Antigravity"
 level: 2
 ---
@@ -439,7 +417,6 @@ level: 2
 </div>
 
 ---
-
 title: "agy"
 level: 3
 ---
@@ -475,7 +452,6 @@ level: 3
 </div>
 
 ---
-
 title: "android cli"
 level: 3
 ---
@@ -492,7 +468,6 @@ level: 3
 - Donne aux agents accès à la base de connaissances Android (**android skills**)
 
 ---
-
 title: "android skills"
 level: 3
 ---
@@ -510,7 +485,6 @@ level: 3
 - Dans Android Studio on peut directement activer un skill avec `@skill-name`
 
 ---
-
 title: "Stitch"
 level: 3
 ---
@@ -522,7 +496,6 @@ level: 3
 </div>
 
 ---
-
 title: "Gemini API Starter"
 level: 3
 ---
@@ -547,7 +520,6 @@ level: 3
 </div>
 
 ---
-
 title: "SDK Gemini"
 level: 2
 ---
@@ -565,7 +537,6 @@ level: 2
 - Depuis 2025, pour Android, Google conseille [Firebase AI Logic](https://firebase.google.com/products/firebase-ai-logic)
 
 ---
-
 title: "Clé d’API"
 level: 3
 ---
@@ -581,7 +552,6 @@ level: 3
   - sur Android on utilise le ***Secrets Gradle Plugin***
 
 ---
-
 title: "Installation du Secrets Gradle Plugin"
 level: 3
 ---
@@ -617,7 +587,6 @@ apiKey=YOUR_API_KEY
 </div>
 
 ---
-
 title: "generative-ai SDK"
 level: 2
 ---
@@ -660,7 +629,6 @@ fun main() : Unit = runBlocking {
 </div>
 
 ---
-
 title: "Android simple avec generative-ai"
 level: 3
 ---
@@ -740,7 +708,6 @@ fun QuestionReponse(
 </div>
 
 ---
-
 title: "kotlin genai SDK"
 level: 2
 ---
@@ -781,7 +748,6 @@ fun main() {
 </div>
 
 ---
-
 title: "Firebase"
 level: 2
 ---
@@ -800,7 +766,6 @@ level: 2
   - Les clés d’API ne sont pas exposées dans le front
 
 ---
-
 title: "Firebase AI Logic"
 level: 3
 ---
@@ -825,7 +790,6 @@ level: 3
 </div>
 
 ---
-
 title: "Firebase AI Logic"
 level: 3
 ---
@@ -849,7 +813,6 @@ level: 3
 </div>
 
 ---
-
 title: "Exemple avec firebase"
 level: 3
 ---
@@ -878,7 +841,6 @@ print(response.text)
 </div>
 
 ---
-
 title: "Modèles accessibles via Firebase"
 level: 3
 ---
@@ -904,7 +866,6 @@ level: 3
 </div>
 
 ---
-
 title: "ViewModel de chat"
 level: 3
 ---
@@ -917,7 +878,6 @@ level: 3
   - L’historique du chat devient flux qui distribue des `ChatMessage`
 
 ---
-
 title: "LLM via API REST"
 level: 1
 ---
@@ -936,7 +896,6 @@ level: 1
 </div>
 
 ---
-
 title: "API OpenAI"
 level: 2
 ---
@@ -954,7 +913,6 @@ level: 2
   - `assistant`
 
 ---
-
 title: "OpenAI API format"
 level: 2
 ---
@@ -1002,7 +960,6 @@ level: 2
 </div>
 
 ---
-
 title: "Format de réponse"
 level: 3
 ---
@@ -1045,7 +1002,6 @@ level: 3
 </div>
 
 ---
-
 title: "Accès REST en kotlin"
 level: 2
 ---
@@ -1068,7 +1024,6 @@ level: 2
     - Expose une méthode `chat` qui prend une question (`String`) et renvoie la réponse (`String`)
 
 ---
-
 title: "Ktor-REST"
 level: 2
 ---
@@ -1307,7 +1262,6 @@ class LLM(
 </v-switch>
 
 ---
-
 title: "MCP"
 level: 1
 ---
@@ -1326,7 +1280,6 @@ level: 1
 </div>
 
 ---
-
 title: "Model Context Protocol"
 level: 2
 ---
@@ -1354,7 +1307,6 @@ level: 2
 </div>
 
 ---
-
 title: "Architecture générale"
 level: 2
 ---
@@ -1383,7 +1335,6 @@ level: 2
 </div>
 
 ---
-
 title: "Annuaire des serveurs MCP"
 level: 2
 ---
@@ -1398,7 +1349,6 @@ level: 2
 </div>
 
 ---
-
 title: "Exemples de serveurs MCP"
 level: 3
 ---
@@ -1459,7 +1409,6 @@ level: 3
 </div>
 
 ---
-
 title: "Quels clients MCP ?"
 level: 2
 ---
@@ -1493,7 +1442,6 @@ Les outils IA qui font office de client MCP sont :
 </div>
 
 ---
-
 title: "Ajouter un serveur MCP"
 level: 3
 ---
@@ -1512,7 +1460,6 @@ level: 3
     - **disabled** : booléen pour activer ou désactiver le serveur dans cette configuration
 
 ---
-
 title: "Ecrire un serveur MCP en kotlin"
 level: 2
 ---
@@ -1532,7 +1479,6 @@ level: 2
 - [Voir sur github](https://github.com/modelcontextprotocol/kotlin-sdk)
 
 ---
-
 title: "Agents IA avec KOOG"
 level: 1
 ---
@@ -1551,7 +1497,6 @@ level: 1
 </div>
 
 ---
-
 title: "Koog"
 level: 2
 ---
@@ -1570,7 +1515,6 @@ level: 2
   - Documentation Koog officielle : [https://docs.koog.ai/](https://docs.koog.ai/)
 
 ---
-
 title: "Caractéristiques de Koog"
 level: 3
 ---
@@ -1588,7 +1532,6 @@ level: 3
 - Intégration avec [Ktor](https://docs.koog.ai/ktor-plugin/) et [Spring Boot](https://docs.koog.ai/spring-boot/)
 
 ---
-
 title: "Fournisseurs de LLM accessibles"
 level: 3
 ---
@@ -1606,7 +1549,6 @@ level: 3
 - Bedrock
 
 ---
-
 title: "Glossaire autour des Agents"
 level: 3
 ---
@@ -1622,7 +1564,6 @@ level: 3
 - **Session LLM**
 
 ---
-
 title: "Architecture d’un agent Koog"
 level: 2
 ---
@@ -1635,7 +1576,6 @@ level: 2
 - **features** : permettent d’augmenter les capacités de l’agent
 
 ---
-
 title: "Typologies d’agents Koog"
 level: 3
 ---
@@ -1648,7 +1588,6 @@ level: 3
 - **Planner** : agents qui de façon autonome exécutent une suite de tâches de façon itérative jusqu’à obtenir un certain résultat
 
 ---
-
 title: "agent Koog basic"
 level: 3
 ---
@@ -1678,7 +1617,6 @@ fun main() = runBlocking {
 </div>
 
 ---
-
 title: "Tools"
 level: 2
 ---
@@ -1712,7 +1650,6 @@ val toolRegistry = ToolRegistry {
 </div>
 
 ---
-
 title: "Itérations"
 level: 3
 ---
@@ -1724,7 +1661,6 @@ level: 3
   - `10` par exemple est une bonne limite pour un agent simple
 
 ---
-
 title: "Test et debug de l’agent"
 level: 3
 ---
@@ -1751,7 +1687,6 @@ val agent = AIAgent(
 </div>
 
 ---
-
 title: "Graph based Agents"
 level: 2
 ---
@@ -1770,7 +1705,6 @@ level: 2
 </div>
 
 ---
-
 title: "Prompt"
 level: 2
 ---
@@ -1787,7 +1721,6 @@ level: 2
 - On peut ajouter aussi du contenu **multimodal** aux messages `user`
 
 ---
-
 title: "Prompt Koog — Exemple"
 level: 3
 ---
@@ -1820,7 +1753,6 @@ val prompt = prompt("calculator_example") {
 </div>
 
 ---
-
 title: "Feature"
 level: 2
 ---
@@ -1835,7 +1767,6 @@ level: 2
 - Open Telemetry
 
 ---
-
 title: "Chat History"
 level: 3
 ---
@@ -1889,7 +1820,6 @@ suspend fun main() {
 </v-switch>
 
 ---
-
 title: "Model Context Protocol"
 level: 2
 ---
@@ -1913,7 +1843,6 @@ val toolRegistry = McpToolRegistryProvider.fromClient(
 </div>
 
 ---
-
 title: "A2A dans Koog"
 level: 3
 ---
@@ -1927,7 +1856,6 @@ level: 3
   - toujours en beta
 
 ---
-
 title: "ACP dans Koog"
 level: 3
 ---
@@ -1942,7 +1870,6 @@ level: 3
     - redéfinition de la méthode `prompt()` qui renvoie un `Flow` de `Event`
 
 ---
-
 title: "A2UI"
 level: 3
 ---
@@ -1955,7 +1882,6 @@ level: 3
 - On peut tester le protocole avec le site [A2UI Composer](https://a2ui-project.github.io/composer/)
 
 ---
-
 title: "AppFunctions"
 level: 3
 ---
@@ -1972,7 +1898,6 @@ level: 3
 - Exemple [ici](https://github.com/android/appfunctions)
 
 ---
-
 title: "Edge AI"
 level: 1
 ---
@@ -1991,7 +1916,6 @@ level: 1
 </div>
 
 ---
-
 title: "Edge AI"
 level: 2
 ---
@@ -2003,7 +1927,6 @@ level: 2
 - [https://ai.google.dev/edge](https://ai.google.dev/edge?hl=fr)
 
 ---
-
 title: "Gemini Nano"
 level: 2
 ---
@@ -2021,7 +1944,6 @@ level: 2
 - Gemini Nano tourne grâce au service AICore de Android
 
 ---
-
 title: "Avantage du modèle embarqué"
 level: 3
 ---
@@ -2037,7 +1959,6 @@ level: 3
 - [https://github.com/android/ai-samples](https://github.com/android/ai-samples) pour un exemple d’utilisation
 
 ---
-
 title: "Android AICore"
 level: 2
 ---
@@ -2065,7 +1986,6 @@ level: 2
 </div>
 
 ---
-
 title: "Modèles embarqués"
 level: 3
 ---
@@ -2086,7 +2006,6 @@ level: 3
     - [Kaggle](https://www.kaggle.com/models?framework=tfLite)
 
 ---
-
 title: "Kaggle LiteRT Models"
 level: 3
 ---
@@ -2096,7 +2015,6 @@ level: 3
 </div>
 
 ---
-
 title: "LiteRT"
 level: 2
 ---
@@ -2113,7 +2031,6 @@ level: 2
 </div>
 
 ---
-
 title: "LiteRT-RM"
 level: 3
 ---
@@ -2126,7 +2043,6 @@ level: 3
 - [Exemples LiteRT sur Github](https://github.com/google-ai-edge/litert-samples)
 
 ---
-
 title: "Exemple LiteRT"
 level: 3
 ---
@@ -2159,7 +2075,6 @@ val output = outputBuffers.get(0).readFloat()
 </div>
 
 ---
-
 title: "Bibliothèque ModelMaker"
 level: 3
 ---
@@ -2177,7 +2092,6 @@ level: 3
   - Searcher
 
 ---
-
 title: "Android Studio Model Binding"
 level: 3
 ---
@@ -2248,7 +2162,6 @@ model.close()
 </v-switch>
 
 ---
-
 title: "MediaPipe"
 level: 2
 ---
@@ -2265,7 +2178,6 @@ level: 2
   - modèles pré-entraînés MediaPipe
 
 ---
-
 title: "MediaPipe Solutions"
 level: 3
 ---
@@ -2290,7 +2202,6 @@ level: 3
 </div>
 
 ---
-
 title: "Exemple"
 level: 3
 ---
@@ -2324,7 +2235,6 @@ logger.atInfo().log("result: $result")
 </div>
 
 ---
-
 title: "Google AI Edge Gallery"
 level: 3
 ---
@@ -2336,7 +2246,6 @@ level: 3
 </div>
 
 ---
-
 title: "MediaPipe Studio"
 level: 3
 ---
@@ -2356,7 +2265,6 @@ level: 3
 </div>
 
 ---
-
 title: "ML avec Kotlin"
 level: 1
 ---
@@ -2375,7 +2283,6 @@ level: 1
 </div>
 
 ---
-
 title: "AI Friendly"
 level: 2
 ---
@@ -2387,7 +2294,6 @@ level: 2
 </div>
 
 ---
-
 title: "Kotlin Dataframe"
 level: 2
 ---
@@ -2403,7 +2309,6 @@ level: 2
 </div>
 
 ---
-
 title: "Exemple d’utilisation des DataFrame"
 level: 3
 ---
@@ -2434,7 +2339,6 @@ df.groupBy { pclass }.aggregate {
 </div>
 
 ---
-
 title: "Kandy"
 level: 2
 ---
@@ -2458,7 +2362,6 @@ level: 2
 </div>
 
 ---
-
 title: "ML KIT"
 level: 2
 ---
@@ -2480,7 +2383,6 @@ level: 2
 </div>
 
 ---
-
 title: "ADK pour Android"
 level: 3
 ---
@@ -2493,7 +2395,6 @@ level: 3
 - Alternative à Koog
 
 ---
-
 title: "Kotlin DeepLearning"
 level: 2
 ---
@@ -2518,7 +2419,6 @@ level: 2
 </div>
 
 ---
-
 title: "LeNet avec KotlinDL"
 level: 3
 ---
@@ -2543,7 +2443,6 @@ level: 3
 </div>
 
 ---
-
 title: "ONNX Runtime"
 level: 2
 ---
