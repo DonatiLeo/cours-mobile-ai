@@ -2074,6 +2074,38 @@ level: 2
 </div>
 
 ---
+title: "Exemple LiteRT"
+level: 3
+---
+
+# Exemple LiteRT
+
+<div class="compact-code max-w-2xl mt-2">
+
+```kotlin {lines:false}
+// Load model and initialize runtime
+val compiledModel = CompiledModel.create(
+    "/path/to/mymodel.tflite",
+    CompiledModel.Options(Accelerator.CPU))
+
+// Preallocate input/output buffers
+val inputBuffers = compiledModel.createInputBuffers()
+val outputBuffers = compiledModel.createOutputBuffers()
+
+// Fill the input buffer
+inputBuffers.get(0).writeFloat(input0)
+inputBuffers.get(1).writeFloat(input1)
+
+// Invoke
+compiledModel.run(inputBuffers, outputBuffers)
+
+// Read the output
+val output = outputBuffers.get(0).readFloat()
+```
+
+</div>
+
+---
 title: "LiteRT-LM"
 level: 3
 ---
@@ -2115,38 +2147,6 @@ suspend fun main() {
 ```
 
 </div>
-</div>
-
----
-title: "Exemple LiteRT"
-level: 3
----
-
-# Exemple LiteRT
-
-<div class="compact-code max-w-2xl mt-2">
-
-```kotlin {lines:false}
-// Load model and initialize runtime
-val compiledModel = CompiledModel.create(
-    "/path/to/mymodel.tflite",
-    CompiledModel.Options(Accelerator.CPU))
-
-// Preallocate input/output buffers
-val inputBuffers = compiledModel.createInputBuffers()
-val outputBuffers = compiledModel.createOutputBuffers()
-
-// Fill the input buffer
-inputBuffers.get(0).writeFloat(input0)
-inputBuffers.get(1).writeFloat(input1)
-
-// Invoke
-compiledModel.run(inputBuffers, outputBuffers)
-
-// Read the output
-val output = outputBuffers.get(0).readFloat()
-```
-
 </div>
 
 ---
