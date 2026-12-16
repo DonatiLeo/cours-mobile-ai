@@ -879,7 +879,7 @@ level: 3
 
 ---
 title: "Agent Development Kit (ADK)"
-level: 3
+level: 2
 ---
 
 # [Agent Development Kit (ADK)](https://adk.dev/)
@@ -894,8 +894,13 @@ level: 3
 - **ADK pour Android** ([developer.android.com/ai/adk](https://developer.android.com/ai/adk)) :
   - Exécution locale (*Gemini Nano* / *LiteRT-LM*) ou hybride (*Firebase AI Logic*)
   - Intégration Gradle/KSP et persistance de session (Room)
-
+- **ADK Kotlin 2.0** ([https://adk.dev/2.0/adk-kotlin/](https://adk.dev/2.0/adk-kotlin/)) vient de sortir. 
+  - Nouveaux outils pour définir des agents IA plus complexes et performants (basés sur des graphes, collaboratifs,...)
 </div>
+<div>
+  <div class="flex justify-center mb-3">
+    <img src="./assets/adk-logo.png" alt="Agent Development Kit (ADK)" class="h-24 w-auto object-contain rounded-lg" />
+  </div>
 <div class="code-xs">
 
 ```kotlin
@@ -911,6 +916,7 @@ val agent = LlmAgent(
 )
 ```
 
+</div>
 </div>
 </div>
 
