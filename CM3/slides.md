@@ -2449,31 +2449,42 @@ level: 2
 
 # [ML KIT](https://developers.google.com/ml-kit?hl=fr)
 
-<div class="grid grid-cols-12 gap-5 items-start">
-<div class="col-span-9">
+<div class="ppt-cols-wide-code items-start">
+<div class="text-[0.94rem]">
 
-- Framework Google pour utiliser du ML dans une application mobile
-  - IA générative avec Gemini Nano
-  - API Vision
-  - API Langage Naturel
+- SDK Google clé-en-main pour intégrer du **Machine Learning embarqué** (*on-device*) dans une app mobile
+  - Fonctionne **hors ligne**, gratuit et à faible latence
+  - **IA générative** avec Gemini Nano (résumé, réécriture, description d’image)
+  - **API Vision** : OCR, lecture de codes-barres, détection de visages/objets
+  - **API Langage Naturel** : détection de langue, traduction, réponses intelligentes
+  - Supporte aussi des modèles personnalisés **LiteRT**
 
 </div>
-<div class="col-span-3 flex justify-center">
-  <img src="./assets/mlkit-logo.png" alt="ML Kit" class="h-24 object-contain rounded-lg bg-white p-2" />
+<div>
+  <div class="flex items-center gap-3 mb-2">
+    <img src="./assets/mlkit-logo.png" alt="ML Kit" class="h-14 object-contain rounded-lg bg-white p-1.5" />
+    <span class="text-sm opacity-85">APIs prêtes à l’emploi </span>
+  </div>
+<div class="code-xs">
+
+```kotlin
+val image = InputImage.fromBitmap(bitmap, 0)
+val recognizer = TextRecognition.getClient(
+    TextRecognizerOptions.DEFAULT_OPTIONS
+)
+
+recognizer.process(image)
+    .addOnSuccessListener { visionText ->
+        println(visionText.text)
+    }
+    .addOnFailureListener { e ->
+        Log.e("MLKit", "Erreur OCR", e)
+    }
+```
+
 </div>
 </div>
-
----
-title: "ADK pour Android"
-level: 3
----
-
-# [ADK](https://developer.android.com/ai/adk) pour Android
-
-- [Agent Development Kit](https://adk.dev/) est un framework open-source développé par Google pour construire, lancer et debugger des agents IA
-  - disponible pour Python, TypeScript, Go, Java et Kotlin
-- ADK pour Android permet de créer des agents avancés directement dans l’app Android
-- Alternative à Koog
+</div>
 
 ---
 title: "Kotlin DeepLearning"
