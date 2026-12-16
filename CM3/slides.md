@@ -2415,8 +2415,8 @@ level: 2
 <div class="grid grid-cols-12 gap-6 items-center">
 <div class="col-span-5 space-y-3">
 
-- [Kandy](https://kotlin.github.io/kandy/welcome.html) est une librairie open-source pour la représentation graphique des données pour Kotlin
-- Kandy doit être utilisé à l’intérieur du Notebook Kotlin
+- [Kandy](https://kotlin.github.io/kandy/welcome.html) est une librairie open-source pour la représentation graphique des données pour Kotlin utilisé conjointement avec Dataframe.
+- Utilisable dans **Kotlin Notebook** (rendu interactif) ou en projet **Kotlin/JVM** (export PNG, SVG, HTML via `.save()`)
 
 <div class="code-xs">
 
