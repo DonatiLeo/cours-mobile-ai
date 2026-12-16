@@ -878,6 +878,43 @@ level: 3
   - L’historique du chat devient flux qui distribue des `ChatMessage`
 
 ---
+title: "Agent Development Kit (ADK)"
+level: 3
+---
+
+# [Agent Development Kit (ADK)](https://adk.dev/)
+
+<div class="ppt-cols-wide-code items-start">
+<div class="text-[0.93rem]">
+
+- Framework open-source de Google (*code-first*) pour construire, orchestrer et déboguer des **agents IA** en Kotlin
+- **ADK pour Kotlin / JVM** ([google/adk-kotlin](https://github.com/google/adk-kotlin)) :
+  - Définition d’agents et d’outils (`@Tool` via KSP)
+  - Orchestration multi-agents (séquentiel, parallèle, routeur) et gestion de sessions
+- **ADK pour Android** ([developer.android.com/ai/adk](https://developer.android.com/ai/adk)) :
+  - Exécution locale (*Gemini Nano* / *LiteRT-LM*) ou hybride (*Firebase AI Logic*)
+  - Intégration Gradle/KSP et persistance de session (Room)
+
+</div>
+<div class="code-xs">
+
+```kotlin
+@Tool(description = "Météo d'une ville")
+fun getWeather(city: String): String =
+    "22°C, ensoleillé à $city"
+
+val agent = LlmAgent(
+    name = "weather_assistant",
+    model = "gemini-2.5-flash",
+    instruction = "Réponds avec la météo.",
+    tools = listOf(::getWeather)
+)
+```
+
+</div>
+</div>
+
+---
 title: "LLM via API REST"
 level: 1
 ---
