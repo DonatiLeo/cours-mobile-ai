@@ -2124,7 +2124,10 @@ level: 3
 
 # Bibliothèque [ModelMaker](https://developers.google.com/edge/litert/libraries/modify)
 
-- Bibliothèque TensorFlow Lite qui simplifie le processus d’entraînement du réseau de neurones avec des datasets déjà prêts
+<div class="ppt-cols-wide-code items-start">
+<div>
+
+- Bibliothèque Python qui simplifie le processus d’entraînement du réseau de neurones avec des datasets déjà prêts
 - Liste de Model Tasks
   - image classification
   - object detection
@@ -2133,6 +2136,30 @@ level: 3
   - Audio Classification
   - Recommendation
   - Searcher
+
+</div>
+<div class="code-xs">
+
+```python [Python code]
+from tflite_model_maker import image_classifier
+from tflite_model_maker.image_classifier import DataLoader
+
+# Load input data specific to an on-device ML app.
+data = DataLoader.from_folder('flower_photos/')
+train_data, test_data = data.split(0.9)
+
+# Customize the TensorFlow model.
+model = image_classifier.create(train_data)
+
+# Evaluate the model.
+loss, accuracy = model.evaluate(test_data)
+
+# Export to Tensorflow Lite model and label file in `export_dir`.
+model.export(export_dir='/tmp/')
+```
+
+</div>
+</div>
 
 ---
 title: "Android Studio Model Binding"
@@ -2143,14 +2170,13 @@ level: 3
 
 <v-switch>
 <template #0>
-<div class="text-base space-y-2">
+<div class="text-base space-y-2 items-start">
 
-Pour importer un modèle LiteRT :
-
-1. Effectuez un clic droit sur le module pour lequel vous souhaitez utiliser le modèle LiteRT ou cliquez sur **Fichier > Nouveau > Autre > modèle LiteRT**.
-2. Sélectionnez l'emplacement de votre fichier LiteRT. Notez que l'outil configure la dépendance du module avec une liaison de modèle de ML et ajoute toutes les dépendances requises au fichier `build.gradle` du module Android.
-3. Cliquez sur `Finish` pour lancer le processus d'importation. Une fois l'importation terminée, affiche un écran décrivant le modèle, y compris ses entrées et sorties Tensors.
-4. Pour commencer à utiliser le modèle, sélectionnez Kotlin ou Java, puis copiez et collez le code de la section **Exemple de code**.
+- Pour importer un modèle LiteRT :
+  - Effectuez un clic droit sur le module pour lequel vous souhaitez utiliser le modèle LiteRT ou cliquez sur **Fichier > Nouveau > Autre > modèle LiteRT**.
+  - Sélectionnez l'emplacement de votre fichier LiteRT. Notez que l'outil configure la dépendance du module avec une liaison de modèle de ML et ajoute toutes les dépendances requises au fichier `build.gradle` du module Android.
+  - Cliquez sur `Finish` pour lancer le processus d'importation. Une fois l'importation terminée, affiche un écran décrivant le modèle, y compris ses entrées et sorties Tensors.
+  - Pour commencer à utiliser le modèle, sélectionnez Kotlin ou Java, puis copiez et collez le code de la section **Exemple de code**.
 
 </div>
 </template>
@@ -2278,17 +2304,6 @@ logger.atInfo().log("result: $result")
 </div>
 
 ---
-title: "Google AI Edge Gallery"
-level: 3
----
-
-# [Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)
-
-<div class="flex justify-center mt-2">
-  <img src="./assets/ai-edge-gallery.png" alt="Google AI Edge Gallery" class="ppt-img-card !max-h-92" />
-</div>
-
----
 title: "MediaPipe Studio"
 level: 3
 ---
@@ -2305,6 +2320,17 @@ level: 3
 <div class="col-span-7 flex justify-center">
   <img src="./assets/mediapipe-studio-demos.png" alt="MediaPipe Studio Demos" class="ppt-img-card !max-h-92" />
 </div>
+</div>
+
+---
+title: "Google AI Edge Gallery"
+level: 3
+---
+
+# [Google AI Edge Gallery](https://github.com/google-ai-edge/gallery)
+
+<div class="flex justify-center mt-2">
+  <img src="./assets/ai-edge-gallery.png" alt="Google AI Edge Gallery" class="ppt-img-card !max-h-92" />
 </div>
 
 ---
@@ -2343,22 +2369,19 @@ level: 2
 
 # Kotlin Dataframe
 
-- [https://github.com/Kotlin/dataframe](https://github.com/Kotlin/dataframe)
-- [https://kotlin.github.io/dataframe/overview.html](https://kotlin.github.io/dataframe/overview.html)
-- [https://blog.jetbrains.com/kotlin/2024/04/a-step-by-step-guide-to-performing-data-analysis-with-kotlin-dataframe/](https://blog.jetbrains.com/kotlin/2024/04/a-step-by-step-guide-to-performing-data-analysis-with-kotlin-dataframe/)
+<div class="ppt-cols-wide-code items-start">
+<div>
 
-<div class="mt-8">
-  <img src="./assets/kotlin-dataframe-logo.png" alt="Kotlin DataFrame" class="h-16 object-contain rounded bg-white px-3 py-1.5" />
+- [GitHub — Kotlin/dataframe](https://github.com/Kotlin/dataframe)
+- [Documentation officielle](https://kotlin.github.io/dataframe/overview.html)
+- [Guide d’analyse de données (Blog JetBrains)](https://blog.jetbrains.com/kotlin/2024/04/a-step-by-step-guide-to-performing-data-analysis-with-kotlin-dataframe/)
+
+<div class="mt-6">
+  <img src="./assets/kotlin-dataframe-logo.png" alt="Kotlin DataFrame" class="h-14 object-contain rounded bg-white px-3 py-1.5" />
 </div>
 
----
-title: "Exemple d’utilisation des DataFrame"
-level: 3
----
-
-# Exemple d’utilisation des DataFrame
-
-<div class="compact-code max-w-2xl mt-2">
+</div>
+<div class="code-xs">
 
 ```kotlin {lines:false}
 val df = DataFrame.read("titanic.csv", delimiter = ';')
@@ -2380,6 +2403,7 @@ df.groupBy { pclass }.aggregate {
 ```
 
 </div>
+</div>
 
 ---
 title: "Kandy"
@@ -2389,13 +2413,27 @@ level: 2
 # Kandy
 
 <div class="grid grid-cols-12 gap-6 items-center">
-<div class="col-span-5 space-y-6">
+<div class="col-span-5 space-y-3">
 
 - [Kandy](https://kotlin.github.io/kandy/welcome.html) est une librairie open-source pour la représentation graphique des données pour Kotlin
 - Kandy doit être utilisé à l’intérieur du Notebook Kotlin
 
+<div class="code-xs">
+
+```kotlin
+df.plot {
+    bars {
+        x(month)
+        y(sales)
+    }
+    layout.title = "Ventes mensuelles"
+}
+```
+
+</div>
+
 <div>
-  <img src="./assets/kandy-logo.png" alt="Kandy" class="h-18 object-contain rounded bg-white px-3 py-1.5" />
+  <img src="./assets/kandy-logo.png" alt="Kandy" class="h-12 object-contain rounded bg-white px-3 py-1" />
 </div>
 
 </div>

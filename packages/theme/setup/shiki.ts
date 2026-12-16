@@ -8,6 +8,7 @@ export default defineShikiSetup(() => {
     },
     langs: [
       'kotlin',
+      'python',
       'json',
       'yaml',
       'toml',
