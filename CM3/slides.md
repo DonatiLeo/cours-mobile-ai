@@ -2074,16 +2074,48 @@ level: 2
 </div>
 
 ---
-title: "LiteRT-RM"
+title: "LiteRT-LM"
 level: 3
 ---
 
-# [LiteRT-RM](https://developers.google.com/edge/litert-lm)
+# [LiteRT-LM](https://developers.google.com/edge/litert-lm)
 
-- [LiteRT-LM](https://developers.google.com/edge/litert-lm) est une couche d’orchestration au-dessus de LiteRT qui gère les spécificités des LLM : prompt caching, etc.
+<div class="ppt-cols-wide-code items-start">
+<div>
+
+- [LiteRT-LM](https://developers.google.com/edge/litert-lm) est une couche d’orchestration au-dessus de LiteRT qui gère les spécificités des LLM : *prompt caching*, historique de conversation, streaming
+- [LireRT-LM pour Android](https://developers.google.com/edge/litert-lm/android) pour le code sépcifique à Android en Kotlin :
+  - utilise les coroutines
 - [LiteRT-LM CLI](https://developers.google.com/edge/litert-lm)
   - pour lancer des modèles `.litertlm` sur Linux, macOS, Android, et Raspberry Pi
 - [Exemples LiteRT sur Github](https://github.com/google-ai-edge/litert-samples)
+
+</div>
+<div class="code-xs">
+
+```kotlin
+import com.google.ai.edge.litertlm.*
+
+suspend fun main() {
+  Engine.setNativeMinLogSeverity(LogSeverity.ERROR) // Hide log for TUI app
+
+  val engineConfig = EngineConfig(modelPath = "/path/to/model.litertlm")
+  Engine(engineConfig).use { engine ->
+    engine.initialize()
+
+    engine.createConversation().use { conversation ->
+      while (true) {
+        print("\n>>> ")
+        conversation.sendMessageAsync(readln()).collect { print(it) }
+      }
+    }
+  }
+}
+
+```
+
+</div>
+</div>
 
 ---
 title: "Exemple LiteRT"

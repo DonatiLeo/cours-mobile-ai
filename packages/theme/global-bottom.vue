@@ -76,8 +76,8 @@ const currentChapter = computed(() => {
     </div>
 
     <!-- Slide Number (slides 2+) -->
-    <div v-if="$slidev.nav.currentPage > 1" class="ppt-slide-num">
-      {{ $slidev.nav.currentPage }}
+    <div v-if="currentPage > 1" class="ppt-slide-num">
+      {{ currentPage }}
     </div>
 
     <!-- Master Logo Bottom-Right: MIAGE Nice -->
