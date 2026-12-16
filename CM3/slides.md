@@ -2506,9 +2506,61 @@ level: 2
 </div>
 </div>
 
+<v-switch>
+<template #0>
 <div class="mt-3 flex justify-center">
   <img src="./assets/kotlindl-pose.png" alt="KotlinDL Pose Detection" class="ppt-img-card !max-h-52" />
 </div>
+</template>
+<template #1>
+<div class="ppt-cols-equal code-2xs mt-2">
+<div>
+
+```kotlin {lines:false}
+private val lenet5Classic = Sequential.of(
+    Input(28L, 28L, 1L),
+    Conv2D(filters = 6, kernelSize = intArrayOf(5, 5),
+        activation = Activations.Tanh, padding = ConvPadding.SAME),
+    AvgPool2D(poolSize = intArrayOf(1, 2, 2, 1),
+        strides = intArrayOf(1, 2, 2, 1)),
+    Conv2D(filters = 16, kernelSize = intArrayOf(5, 5),
+        activation = Activations.Tanh, padding = ConvPadding.SAME),
+    AvgPool2D(poolSize = intArrayOf(1, 2, 2, 1),
+        strides = intArrayOf(1, 2, 2, 1)),
+    Flatten(), // 3136
+    Dense(outputSize = 120, activation = Activations.Tanh),
+    Dense(outputSize = 84, activation = Activations.Tanh),
+    Dense(outputSize = 10, activation = Activations.Linear)
+)
+```
+
+</div>
+<div>
+
+```kotlin {lines:false}
+fun main() {
+    val (train, test) = mnist()
+
+    lenet5Classic.use {
+        it.compile(
+            optimizer = Adam(clipGradient = ClipGradientByValue(0.1f)),
+            loss = Losses.SOFT_MAX_CROSS_ENTROPY_WITH_LOGITS,
+            metric = Metrics.ACCURACY
+        )
+        it.logSummary()
+        it.fit(dataset = train, epochs = 3, batchSize = 1000)
+
+        val acc = it.evaluate(dataset = test, batchSize = 1000)
+            .metrics[Metrics.ACCURACY]
+        println("Accuracy: $acc")
+    }
+}
+```
+
+</div>
+</div>
+</template>
+</v-switch>
 
 ---
 title: "LeNet avec KotlinDL"
@@ -2541,25 +2593,41 @@ level: 2
 
 # ONNX Runtime
 
-<div class="grid grid-cols-12 gap-6 items-center">
-<div class="col-span-7">
+<div class="grid grid-cols-12 gap-5 items-start">
+<div class="col-span-5 text-[0.92rem]">
 
 <div class="mb-2">
-  <img src="./assets/onnx-runtime-logo.png" alt="ONNX Runtime" class="h-16 object-contain rounded bg-white px-3 py-1" />
+  <img src="./assets/onnx-runtime-logo.png" alt="ONNX Runtime" class="h-12 object-contain rounded bg-white px-3 py-1" />
 </div>
 
-- Open Neural Network Exchange
-- [ONNX Runtime](https://onnxruntime.ai/) est un accélérateur d’apprentissage et d’inférence multi-plateforme
-  - Origine : Microsoft et Facebook en 2017
-  - Origine Python mais existe sur [mobiles](https://onnxruntime.ai/docs/tutorials/mobile/)
-- Supporte
-  - TensorFlow
-  - Keras
-  - Scikit-Learn
-  - PyTorch
+- **Open Neural Network Exchange**
+- [ONNX Runtime](https://onnxruntime.ai/) : accélérateur d’apprentissage et d’inférence multi-plateforme (Microsoft & Facebook, 2017)
+- Disponible sur [mobiles](https://onnxruntime.ai/docs/tutorials/mobile/) (Android / iOS)
+- Supporte **TensorFlow**, **Keras**, **Scikit-Learn**, **PyTorch**
 
 </div>
-<div class="col-span-5 flex justify-center">
-  <img src="./assets/onnx-mobile-flow.png" alt="ONNX Runtime Mobile" class="ppt-img-card !max-h-72 bg-white p-2" />
+<div class="col-span-7 space-y-3">
+  <div class="flex justify-center">
+    <img src="./assets/onnx-mobile-flow.png" alt="ONNX Runtime Mobile" class="ppt-img-card !max-h-36 bg-white p-1.5" />
+  </div>
+<div class="code-xs">
+
+```kotlin
+val env = OrtEnvironment.getEnvironment()
+// Réseau de neurones exporté au format ONNX (PyTorch / TF)
+val session = env.createSession("mnist.onnx")
+
+// Tenseur d'entrée : 1 image 28x28 en niveaux de gris
+val input = OnnxTensor.createTensor(
+    env, FloatBuffer.wrap(pixels28x28), longArrayOf(1, 1, 28, 28)
+)
+
+session.run(mapOf("input" to input)).use { res ->
+    val probs = (res[0].value as Array<FloatArray>)[0]
+    println("Chiffre prédit : ${probs.indices.maxBy { probs[it] }}")
+}
+```
+
+</div>
 </div>
 </div>
