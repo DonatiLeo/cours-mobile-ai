@@ -872,10 +872,98 @@ level: 3
 
 # ViewModel de chat
 
-- classe `ChatViewModel`
-  - on utilise le modèle génératif pour créer un outil de chat
-  - On initialise le chat
-  - L’historique du chat devient flux qui distribue des `ChatMessage`
+<v-switch>
+<template #0>
+<div class="ppt-cols-wide-code items-start">
+<div>
+
+- Classe `ChatViewModel`
+  - on utilise le modèle génératif (`Firebase.ai`) pour créer un chat avec `startChat()`
+  - le SDK gère automatiquement l’historique de la conversation
+  - l’historique du chat est exposé via un `StateFlow` qui distribue des `ChatMessage` à l’UI
+
+</div>
+<div class="code-xs">
+
+```kotlin
+data class ChatMessage(val text: String, val isUser: Boolean)
+
+class ChatViewModel : ViewModel() {
+    private val model = Firebase.ai(backend = GenerativeBackend.googleAI())
+        .generativeModel(modelName = "gemini-2.5-flash")
+    private val chat = model.startChat()
+
+    private val _messages = MutableStateFlow<List<ChatMessage>>(emptyList())
+    val messages: StateFlow<List<ChatMessage>> = _messages.asStateFlow()
+
+    fun sendMessage(prompt: String) {
+        _messages.update { it + ChatMessage(prompt, isUser = true) }
+        viewModelScope.launch {
+            val reply = chat.sendMessage(prompt).text ?: ""
+            _messages.update { it + ChatMessage(reply, isUser = false) }
+        }
+    }
+}
+```
+
+</div>
+</div>
+</template>
+<template #1>
+<div class="ppt-cols-equal items-start mt-1">
+<div class="code-2xs">
+
+```kotlin
+data class ChatMessage(val text: String, val isUser: Boolean)
+
+class ChatViewModel : ViewModel() {
+    private val model = Firebase.ai(backend = GenerativeBackend.googleAI())
+        .generativeModel(modelName = "gemini-2.5-flash")
+    private val chat = model.startChat()
+
+    private val _messages = MutableStateFlow<List<ChatMessage>>(emptyList())
+    val messages: StateFlow<List<ChatMessage>> = _messages.asStateFlow()
+
+    fun sendMessage(prompt: String) {
+        _messages.update { it + ChatMessage(prompt, isUser = true) }
+        viewModelScope.launch {
+            val reply = chat.sendMessage(prompt).text ?: ""
+            _messages.update { it + ChatMessage(reply, isUser = false) }
+        }
+    }
+}
+```
+
+</div>
+<div class="code-2xs">
+
+```kotlin
+@Composable
+fun ChatScreen(vm: ChatViewModel = viewModel()) {
+    val messages by vm.messages.collectAsState()
+    var input by remember { mutableStateOf("") }
+
+    Column(Modifier.fillMaxSize().padding(12.dp)) {
+        LazyColumn(Modifier.weight(1f)) {
+            items(messages) { msg ->
+                val prefix = if (msg.isUser) "Vous" else "IA"
+                Text("$prefix : ${msg.text}")
+            }
+        }
+        Row {
+            TextField(input, { input = it }, Modifier.weight(1f))
+            Button(onClick = { vm.sendMessage(input); input = "" }) {
+                Text("Envoyer")
+            }
+        }
+    }
+}
+```
+
+</div>
+</div>
+</template>
+</v-switch>
 
 ---
 title: "Agent Development Kit (ADK)"
