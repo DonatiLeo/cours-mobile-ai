@@ -2,7 +2,7 @@
 favicon: ./assets/favicon.svg
 theme: slidev-theme-mobileai
 title: Programmation Mobile et IA — Kotlin Multiplatform
-titleTemplate: '%s — MIAGE Nice'
+titleTemplate: "%s — MIAGE Nice"
 author: Leo Donati
 info: |
   ## Programmation Mobile et IA — Kotlin Multiplatform
@@ -290,6 +290,106 @@ actual fun buildIdentity() = Identity(
 
 
 ---
+title: "Écosystème KMP"
+level: 2
+---
+
+# Écosystème de bibliothèques KMP (`commonMain`)
+
+La plupart des bibliothèques modernes vues en **chapitre 2** fonctionnent directement dans `commonMain` :
+
+<div class="text-[0.82rem] leading-snug mt-2">
+
+| Besoin | Bibliothèque KMP | Rôle |
+| :--- | :--- | :--- |
+| **Asynchrone & Flux** | `kotlinx.coroutines` | Coroutines, `Flow`, `StateFlow` multiplateformes |
+| **Réseau & JSON** | **Ktor Client** + `kotlinx.serialization` | Requêtes HTTP et (dé)sérialisation typée |
+| **Base locale & Préfs** | **Room KMP** / **DataStore** | Persistance SQLite et clé-valeur partagées |
+| **Injection de dép.** | **Koin** | Modules DI et `koinViewModel()` multiplateformes |
+| **Images** | **COIL 3** (`AsyncImage`) | Chargement asynchrone et cache Android / iOS / Desktop / Web |
+| **Logs & Dates** | **Kermit** / `kotlinx.datetime` | Logging multiplateforme et manipulation de dates |
+| **Tests** | `kotlin.test` / **Kotest** | Tests unitaires partagés dans `commonTest` |
+
+</div>
+
+---
+title: "Interopérabilité iOS / Swift"
+level: 2
+---
+
+# Interopérabilité iOS / Swift
+
+<div class="ppt-cols items-start mt-2">
+<div class="text-[0.93rem]">
+
+- Le module partagé Kotlin est compilé via **Kotlin/Native** en **`.xcframework`** consommé par Xcode / Swift
+- **Interop historique via Objective-C** :
+  - Certaines constructions Kotlin (`suspend`, `Flow`, `sealed`, valeurs par défaut) perdent en ergonomie côté Swift
+- **Solutions modernes** :
+  - **Swift Export** (JetBrains) : export direct vers Swift idiomatique
+  - **SKIE** (Touchlab) : transforme `Flow` → `AsyncSequence` et `sealed` → `enum` Swift
+- **Contrainte pratique** : **macOS + Xcode** restent indispensables pour compiler et tester la cible iOS
+
+</div>
+<div class="code-xs">
+
+```kotlin
+// Kotlin (commonMain)
+class GreetingRepository {
+    suspend fun fetchGreeting(): String = "Bonjour KMP"
+}
+```
+
+```swift
+// Swift (iosApp)
+let repo = GreetingRepository()
+Task {
+    let text = try await repo.fetchGreeting()
+    print(text)
+}
+```
+
+</div>
+</div>
+
+
+---
+title: "Tests partagés (commonTest)"
+level: 3
+---
+
+# Tests partagés (`commonTest`)
+
+<div class="ppt-cols-wide-code items-start mt-2">
+<div>
+
+- Comme pour `commonMain`, un source set **`commonTest`** regroupe les tests indépendants de la plateforme
+- Un même test écrit une seule fois est exécuté sur **toutes les targets** configurées (JVM, Android, iOS Simulator, JS/Wasm)
+- Utilise **`kotlin.test`** (inclus), **`kotlinx-coroutines-test`** (`runTest`) ou **Kotest**
+
+</div>
+<div class="code-sm">
+
+```kotlin
+// commonTest/kotlin/GreetingTest.kt
+import kotlin.test.Test
+import kotlin.test.assertTrue
+import kotlinx.coroutines.test.runTest
+
+class GreetingTest {
+    @Test
+    fun greetingContainsKmp() = runTest {
+        val repo = GreetingRepository()
+        assertTrue("KMP" in repo.fetchGreeting())
+    }
+}
+```
+
+</div>
+</div>
+
+
+---
 title: "Cross-platform frameworks"
 level: 2
 ---
@@ -333,6 +433,33 @@ level: 3
   <img src="./assets/usecase-09.png" alt="Use case 9" class="max-h-20 rounded shadow" />
   <img src="./assets/usecase-10.png" alt="Use case 10" class="max-h-20 rounded shadow" />
   <img src="./assets/usecase-11.png" alt="Use case 11" class="max-h-20 rounded shadow" />
+</div>
+
+
+---
+title: "Forces et limites de KMP"
+level: 3
+---
+
+# Forces et limites de KMP
+
+<div class="ppt-cols-equal text-[0.94rem] mt-2">
+<div>
+
+### Forces
+- **Adoption progressive** : on peut ne partager qu’un module métier (réseau, BDD, ViewModel) sans réécrire l’UI
+- **Performance native** : pas de pont JS ni de moteur embarqué lourd (ART sur Android, binaire LLVM sur iOS)
+- **Réutilisation des compétences** : même langage (Kotlin) et même UI (Compose) qu’en Android Moderne
+
+</div>
+<div>
+
+### Limites & compromis
+- **Outillage iOS** : macOS et Xcode restent nécessaires pour compiler et publier sur l’App Store
+- **APIs matérielles spécifiques** (Bluetooth, caméra, capteurs, biométrie) : demandent du code `expect`/`actual`
+- **Cible Web (Wasm)** : encore en maturation (taille du binaire, SEO, intégration DOM)
+
+</div>
 </div>
 
 
@@ -426,6 +553,101 @@ level: 2
 
 
 ---
+title: "Points d’entrée par plateforme"
+level: 2
+---
+
+# Points d’entrée : lancer `App()` sur chaque cible
+
+Un même composable `@Composable fun App()` défini dans `commonMain` est branché sur chaque plateforme :
+
+<div class="grid grid-cols-2 gap-3 code-2xs mt-2">
+<div>
+
+**Android** (`androidMain`) :
+
+```kotlin
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContent { App() }
+    }
+}
+```
+
+**iOS** (`iosMain`) :
+
+```kotlin
+fun MainViewController() = ComposeUIViewController {
+    App()
+}
+```
+
+</div>
+<div>
+
+**Desktop JVM** (`jvmMain`) :
+
+```kotlin
+fun main() = application {
+    Window(onCloseRequest = ::exitApplication, title = "Demo") {
+        App()
+    }
+}
+```
+
+**Web Wasm** (`wasmJsMain`) :
+
+```kotlin
+@OptIn(ExperimentalComposeUiApi::class)
+fun main() {
+    ComposeViewport(document.body!!) { App() }
+}
+```
+
+</div>
+</div>
+
+
+---
+title: "Ressources multiplateformes"
+level: 2
+---
+
+# Ressources multiplateformes (`composeResources`)
+
+<div class="ppt-cols-wide-code items-start mt-2">
+<div class="text-[0.94rem]">
+
+- Dans `commonMain`, la classe Android `R.drawable` / `R.string` **n’existe pas**
+- Compose Multiplatform fournit un dossier **`commonMain/composeResources/`** (`drawable/`, `values/`, `font/`, `files/`)
+- À la compilation, Gradle génère un objet typé **`Res`** utilisable sur **toutes les plateformes** (`painterResource`, `stringResource`, `Font`)
+
+</div>
+<div class="code-sm">
+
+```kotlin
+// commonMain/kotlin/Header.kt
+import org.jetbrains.compose.resources.painterResource
+import org.jetbrains.compose.resources.stringResource
+import myapp.composeapp.generated.resources.Res
+import myapp.composeapp.generated.resources.app_title
+import myapp.composeapp.generated.resources.logo
+
+@Composable
+fun Header() {
+    Row {
+        Image(painterResource(Res.drawable.logo), null)
+        Text(stringResource(Res.string.app_title))
+    }
+}
+```
+
+</div>
+</div>
+
+
+---
 title: "Navigation 3"
 level: 2
 ---
@@ -447,8 +669,32 @@ level: 3
 
 # [ViewModel](https://kotlinlang.org/docs/multiplatform/compose-viewmodel.html)
 
-- Compose Multiplatform propose d’utiliser des **ViewModels** dans le code commun (`commonMain`) et non seulement du côté d’Android
-- Utilise l’injection de dépendances (**DI**) via **Koin**
+<div class="ppt-cols-wide-code items-start mt-2">
+<div>
+
+- Compose Multiplatform permet d’utiliser des **ViewModels** directement dans `commonMain` (avec `viewModelScope` et `StateFlow`)
+- Combiné avec **Koin** (`koinViewModel()`), le même ViewModel est injecté sur Android, iOS, Desktop et Web
+
+</div>
+<div class="code-xs">
+
+```kotlin
+// commonMain
+class CounterViewModel : ViewModel() {
+    private val _count = MutableStateFlow(0)
+    val count: StateFlow<Int> = _count.asStateFlow()
+    fun inc() { _count.value++ }
+}
+
+@Composable
+fun CounterScreen(vm: CounterViewModel = koinViewModel()) {
+    val count by vm.count.collectAsState()
+    Button(onClick = vm::inc) { Text("Compteur : $count") }
+}
+```
+
+</div>
+</div>
 
 
 ---
@@ -479,7 +725,7 @@ title: "Exemples"
 level: 1
 ---
 
-# Programmation Mobile
+# Programmation Mobile et IA
 
 <div class="agenda-grid">
   <div class="agenda-left">
@@ -546,5 +792,45 @@ level: 2
 </div>
 <div class="flex justify-center">
   <img src="./assets/imageviewer-demo.png" alt="Compose Multiplatform ImageViewer Desktop et Web" class="ppt-img-card !max-h-80" />
+</div>
+</div>
+
+
+---
+title: "KMP et IA"
+level: 2
+---
+
+# KMP et Intelligence Artificielle
+
+<div class="ppt-cols-wide-code items-start mt-2">
+<div class="text-[0.93rem]">
+
+- **IA Cloud partagée dans `commonMain`** :
+  - Appels REST vers les LLMs via **Ktor Client** + `kotlinx.serialization`
+  - **Koog** (JetBrains) est nativement multiplateforme : les agents, outils et prompts sont écrits une seule fois
+- **Edge AI abstraite via `expect` / `actual`** :
+  - **Android (`androidMain`)** : Gemini Nano (AICore) ou LiteRT-LM
+  - **iOS (`iosMain`)** : Apple Foundation Models ou CoreML
+
+</div>
+<div class="code-xs">
+
+```kotlin
+// commonMain
+interface LocalAiEngine {
+    suspend fun summarize(text: String): String
+}
+expect fun createLocalAiEngine(): LocalAiEngine
+
+// androidMain -> Gemini Nano / LiteRT-LM
+actual fun createLocalAiEngine(): LocalAiEngine =
+    AndroidLiteRtEngine()
+
+// iosMain -> Apple Foundation Models / CoreML
+actual fun createLocalAiEngine(): LocalAiEngine =
+    IosFoundationModelEngine()
+```
+
 </div>
 </div>
